@@ -233,15 +233,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       },
       {
-        name: "Rashid Huseynov",
-        role: "Developer",
-        image: "./images/profile/rashid.png",
-        social: {
-          linkedin: "https://www.linkedin.com/in/rashid-huseynov-aa37a52a3/",
-          github: "https://github.com/AquaIsUseless"
-        }
-      },
-      {
         name: "Qazanfar Seferov",
         role: "Developer",
         image: "./images/profile/qezenfer.png",
