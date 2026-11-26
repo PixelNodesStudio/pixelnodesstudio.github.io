@@ -30,9 +30,10 @@
         "en": "An epic adventure game based on ancient legends, where players embark on a quest to find the mythical Simurg bird.",
         "az": ""
       },
-      "image": "/images/main_capsule.png",
-      "imageWidth": 1232,
-      "imageHeight": 706,
+      "image": "/images/games/legend-of-the-simurg/cover.webp",
+      "imageFallback": "/images/main_capsule.png",
+      "imageWidth": 960,
+      "imageHeight": 550,
       "steamUrl": "https://store.steampowered.com/app/3796670/Simurg_Efsanesi/",
       "url": "https://store.steampowered.com/app/3796670/Simurg_Efsanesi/",
       "platforms": ["pc", "console"]
@@ -111,9 +112,10 @@
         "en": "Truth and Dare is a word game that you can have fun with your friends. The main idea here is to spin the bottle and after the bottle stops, the person who matches the front of bottle chooses Truth or Dare.",
         "az": ""
       },
-      "image": "/images/truthOrDare.jpeg",
-      "imageWidth": 1232,
-      "imageHeight": 706,
+      "image": "/images/games/truth-or-dare/cover.webp",
+      "imageFallback": "/images/truthOrDare.jpeg",
+      "imageWidth": 960,
+      "imageHeight": 550,
       "url": "https://play.google.com/store/apps/details?id=com.smthGames.DC&pli=1",
       "platforms": ["mobile"]
     }

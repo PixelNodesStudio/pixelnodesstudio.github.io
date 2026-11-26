@@ -124,9 +124,10 @@
         var more;
         if (link) {
           more = el('a', { class: 'learn-more', href: link, target: '_blank', rel: 'noopener noreferrer' }, [
-            el('span', { text: labels[lang] }), icon('arrow')
+            el('span', { text: labels[lang] }),
+            el('span', { class: 'sr-only', text: (lang === 'az' ? ' — ' : ' about ') + game.title }),
+            icon('arrow')
           ]);
-          more.setAttribute('aria-label', labels[lang] + ': ' + game.title);
         } else {
           // TODO(steam-url) / no link yet: show a disabled label instead of a broken link
           more = el('span', { class: 'learn-more is-disabled', 'aria-disabled': 'true', title: lang === 'az' ? 'Link tezliklə' : 'Link coming soon' }, [
