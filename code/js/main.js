@@ -374,6 +374,8 @@
     });
   });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(positionIndicator);
+  // Late font swaps change the link widths; keep the indicator glued to the active link.
+  if ('ResizeObserver' in window && $('.nav-list')) new ResizeObserver(positionIndicator).observe($('.nav-list'));
   onLangChange.push(function () { requestAnimationFrame(positionIndicator); });
 
   // Initial state
