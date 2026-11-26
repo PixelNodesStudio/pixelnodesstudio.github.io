@@ -1,0 +1,15 @@
+# Dependencies and local-only files (never commit)
+node_modules/
+.env
+local-data/
+dist/
+
+# Very large original video (over GitHub's 100MB limit). Compressed copies live in docs/video/.
+resource/ck-trailer-20.11.2026-5.mp4
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+
+# Local Claude Code tool settings (machine-specific)
+.claude/

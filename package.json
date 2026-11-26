@@ -1,0 +1,17 @@
+{
+  "name": "pixelnodessite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PixelNodes studio website (static site + small local dev server).",
+  "scripts": {
+    "dev": "node code/backend/dev-server.js",
+    "start": "node code/backend/dev-server.js",
+    "test": "node code/backend/test-contact.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
