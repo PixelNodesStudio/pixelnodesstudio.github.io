@@ -1,225 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link href = "./images/pixelnodes.png" rel = "icon" type = "image/x-icon">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PixelNodes</title>
-  <link rel="stylesheet" href="css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PixelNodes | Video game studio from Baku, Azerbaijan</title>
+  <meta name="description" content="PixelNodes is a video game studio based in Baku, Azerbaijan. Discover Card Kingdom and our other games, meet the team and get in touch.">
+  <link rel="canonical" href="https://www.pixelnodesgames.com/">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PixelNodes">
+  <meta property="og:title" content="PixelNodes | Video game studio">
+  <meta property="og:description" content="Every connection creates a world. Games from PixelNodes, Baku, Azerbaijan.">
+  <meta property="og:url" content="https://www.pixelnodesgames.com/">
+  <meta property="og:image" content="https://www.pixelnodesgames.com/images/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PixelNodes | Video game studio">
+  <meta name="twitter:description" content="Every connection creates a world. Games from PixelNodes, Baku, Azerbaijan.">
+  <meta name="twitter:image" content="https://www.pixelnodesgames.com/images/brand/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="/images/brand/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="/images/brand/apple-touch-icon.png">
+
+  <!-- Fonts are self-hosted (no Google Fonts). Heading fallback font is preloaded. -->
+  <link rel="preload" href="/fonts/oswald/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
-<body class="no-js">
-  <!-- Preloader -->
-  
-  <div class="cursor"></div>
-  <div class="cursor-follower"></div>
-  
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-az="Məzmuna keç">Skip to content</a>
+
+  <!-- Icon sprite (inline SVG, colours follow currentColor) -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zm0 1.8c-3.15 0-3.5.01-4.76.07-2.34.11-3.42 1.2-3.53 3.53C3.65 8.86 3.64 9.24 3.64 12s.01 3.14.07 4.4c.11 2.32 1.19 3.42 3.53 3.53 1.26.06 1.61.07 4.76.07s3.5-.01 4.76-.07c2.33-.11 3.42-1.21 3.53-3.53.06-1.26.07-1.64.07-4.4s-.01-3.14-.07-4.4c-.11-2.32-1.2-3.42-3.53-3.53C15.5 4.01 15.15 4 12 4zm0 3.13a4.87 4.87 0 1 1 0 9.74 4.87 4.87 0 0 1 0-9.74zm0 1.8a3.07 3.07 0 1 0 0 6.14 3.07 3.07 0 0 0 0-6.14zm5.07-3.18a1.14 1.14 0 1 1 0 2.28 1.14 1.14 0 0 1 0-2.28z"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 5.3A16.4 16.4 0 0 0 15.5 4l-.52 1.06a15.2 15.2 0 0 0-5.96 0L8.5 4a16.4 16.4 0 0 0-4.1 1.3C1.8 9.2 1.08 13 1.44 16.76A16.6 16.6 0 0 0 6.48 19.3l1.08-1.75c-.6-.22-1.17-.5-1.7-.83l.42-.32a11.8 11.8 0 0 0 11.44 0l.42.32c-.53.33-1.1.61-1.7.83l1.08 1.75a16.6 16.6 0 0 0 5.04-2.54c.43-4.36-.72-8.13-2.96-11.46zM8.68 14.5c-1 0-1.82-.92-1.82-2.05s.8-2.05 1.82-2.05 1.83.92 1.82 2.05c0 1.13-.8 2.05-1.82 2.05zm6.64 0c-1 0-1.82-.92-1.82-2.05s.8-2.05 1.82-2.05 1.83.92 1.82 2.05c0 1.13-.8 2.05-1.82 2.05z"/></symbol>
+    <symbol id="i-artstation" viewBox="0 0 24 24"><path fill="currentColor" d="M1 17.2l2.1 3.6A2.5 2.5 0 0 0 5.3 22h13.9l-2.9-4.8H1zM23 17.3c0-.5-.15-.96-.4-1.36L14.5 2.1A2.5 2.5 0 0 0 12.3 1H8.1l12.3 21.3 1.9-3.4c.37-.62.7-.97.7-1.6zM12.9 14.7L7.4 5.2l-5.5 9.5h11z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4.5h18A1.5 1.5 0 0 1 22.5 6v.6L12 13.1 1.5 6.6V6A1.5 1.5 0 0 1 3 4.5zm-1.5 4.4L12 15.4l10.5-6.5V18A1.5 1.5 0 0 1 21 19.5H3A1.5 1.5 0 0 1 1.5 18z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  </svg>
+
   <header class="site-header">
-    <div class="container">
-      <nav class="main-nav">
-        <div class="logo">
-          <a href="#home">
-            <img src="images/pixelnodes.png" alt="PixelNodes" class="logo-img">
-            </a>
+    <div class="site-header__inner">
+      <a class="logo" href="/" aria-label="PixelNodes, back to top" data-logo>
+        <img src="/images/brand/pixelnodes-logo-160.png" width="80" height="80" alt="PixelNodes">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-en-label="Open menu" data-az-label="Menyunu aç">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="main-nav" id="primary-nav" aria-label="Main">
+        <div class="nav-track">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#home" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a></li>
+            <li><a class="nav-link" href="#games" data-nav="games" data-en="Games" data-az="Oyunlar">Games</a></li>
+            <li><a class="nav-link" href="#about" data-nav="about" data-en="About" data-az="Haqqımızda">About</a></li>
+            <li><a class="nav-link" href="#contact" data-nav="contact" data-en="Contact" data-az="Əlaqə">Contact</a></li>
+          </ul>
+          <span class="nav-indicator" aria-hidden="true"></span>
         </div>
-        <div class="menu-toggle" id="mobile-menu">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </div>
-        <ul class="nav-menu">
-          <li><a href="#home" class="nav-link" data-en="Home" data-az="Ana səhifə">Home</a></li>
-          <li><a href="#games" class="nav-link" data-en="Games" data-az="Oyunlar">Games</a></li>
-          <li><a href="#team" class="nav-link" data-en="Team" data-az="Komanda">Team</a></li>
-          <li><a href="#contact" class="nav-link" data-en="Contact" data-az="Əlaqə">Contact</a></li>
-          <li class="lang-switcher" onclick="toggleLanguage()"><span>EN / AZ</span></li>
-        </ul>
+        <button class="lang-switch" type="button" data-lang-toggle aria-label="Language: English. Switch to Azerbaijani" data-en-label="Language: English. Switch to Azerbaijani" data-az-label="Dil: Azərbaycanca. İngiliscəyə keç">
+          <span data-lang-code="en">EN</span><span aria-hidden="true"> / </span><span data-lang-code="az">AZ</span>
+        </button>
       </nav>
     </div>
   </header>
 
-  <section id="home" class="hero">
-    <div class="particles-container" id="particles-js"></div>
-    <div class="container">
-
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1 class="animate-on-scroll">
-            <span class="line">Crafting Epic</span>
-            <span class="line highlight">Gaming Experiences</span>
+  <main id="main">
+    <!-- HOME: Connect to our worlds -->
+    <section id="home" class="hero-connect" aria-labelledby="home-title" data-nav-section="home">
+      <div class="wrap hero-connect__inner">
+        <div class="hero-connect__text">
+          <h1 id="home-title" class="title">
+            <span data-en="Connect to our" data-az="Dünyalarımıza">Connect to our</span>
+            <span class="accent" data-en="Worlds" data-az="qoşul">Worlds</span>
           </h1>
-          <p class="animate-on-scroll" id="hero-text">We tell stories through games. Inspired by culture, powered by imagination.</p>
-          <div class="hero-buttons animate-on-scroll">
-            <a href="#games" class="btn primary-btn" id="explore-btn" data-en="Explore Our Games" data-az="Oyunları Kəşf Et">Explore Our Games</a>
-            <a href="#contact" class="btn secondary-btn" id="contact-btn" data-en="Get in Touch" data-az="Əlaqə Saxla">Get in Touch</a>
+          <p class="hero-connect__sub" data-en="Every Connection Creates a World." data-az="Hər bağlantı bir dünya yaradır.">Every Connection Creates a World.</p>
+          <div class="btn-row">
+            <a class="btn btn--lift" href="#games" data-en="Games" data-az="Oyunlar">Games</a>
+            <a class="btn btn--lift" href="#contact" data-en="Get in touch" data-az="Bizimlə əlaqə">Get in touch</a>
           </div>
         </div>
-        <div class="hero-image animate-on-scroll">
-          <!-- <div class="floating-element" data-speed="0.3">
-            <img src="images/legend_of_the_simurg_xsolla.png" alt="Legend of the Simurg">
-          </div> -->
-
+        <div class="hero-connect__art">
+          <img src="/images/home/constellation.png" width="625" height="556" alt="" decoding="async">
         </div>
       </div>
-    </div>
-    <div class="scroll-down">
-      <span class="mouse">
-        <span class="wheel"></span>
-      </span>
-      <span class="arrow">
-        <span></span>
-        <span></span>
-      </span>
-    </div>
-  </section>
+    </section>
 
-  <section id="games" class="games-section">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-tag">Portfolio</span>
-        <h2 data-en="Our Games" data-az="Oyunlarımız">Our Games</h2>
-        <p>Innovative games that push boundaries and create memorable experiences</p>
+    <!-- HOME (continued): Card Kingdom hero -->
+    <section id="card-kingdom" class="ck-hero" aria-labelledby="ck-title" data-nav-section="home">
+      <div class="ck-hero__media" aria-hidden="true">
+        <picture>
+          <source type="image/webp"
+                  srcset="/images/games/card-kingdom/hero-poster-1280.webp 1280w, /images/games/card-kingdom/hero-poster-1920.webp 1920w, /images/games/card-kingdom/hero-poster-2560.webp 2560w"
+                  sizes="100vw">
+          <img class="ck-hero__poster" src="/images/games/card-kingdom/hero-poster.jpg" width="2560" height="1440" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <!-- Two trailer parts play one after the other in a loop (see md-files/md-front/home-and-card-kingdom.md).
+             Sources are attached by JS so nothing downloads for reduced-motion / Save-Data visitors. -->
+        <video class="ck-hero__video" data-part="1" muted playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1"
+               data-src="/video/card-kingdom/hero-trailer-part-1.mp4" data-src-small="/video/card-kingdom/hero-trailer-part-1-720.mp4"></video>
+        <video class="ck-hero__video" data-part="2" muted playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1"
+               data-src="/video/card-kingdom/hero-trailer-part-2.mp4" data-src-small="/video/card-kingdom/hero-trailer-part-2-720.mp4"></video>
+        <div class="ck-hero__shade"></div>
+        <div class="ck-hero__fade"></div>
       </div>
-      <div class="games-filter animate-on-scroll">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="mobile">Mobile</button>
-        <button class="filter-btn" data-filter="pc">PC</button>
-        <button class="filter-btn" data-filter="console">Console</button>
+      <div class="ck-hero__content">
+        <h2 id="ck-title" class="ck-hero__title">
+          <img src="/images/games/card-kingdom/logo.png" width="562" height="199" alt="Card Kingdom" decoding="async">
+        </h2>
+        <p class="ck-hero__text" data-en="Stack cards, merge them and grow your kingdom during the day, and protect your land against waves of bandits at night. A survival micro-RTS card game that takes you from survival to ruler of the island." data-az="Gündüz kartları üst-üstə qoy, birləşdir və krallığını böyüt, gecə isə torpağını quldur dalğalarından qoru. Səni sağ qalmaqdan adanın hökmdarlığına aparan survival micro-RTS kart oyunu.">Stack cards, merge them and grow your kingdom during the day, and protect your land against waves of bandits at night. A survival micro-RTS card game that takes you from survival to ruler of the island.</p>
+        <!-- TODO(steam-url): the link is filled from code/content/games.json (card-kingdom.steamUrl) -->
+        <a class="btn" href="#" data-wishlist aria-disabled="true" data-en="Wishlist now!" data-az="İstək siyahısına əlavə et!">Wishlist now!</a>
       </div>
-      <div class="games-grid">
-        <!-- Games will be loaded by JavaScript -->
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="team" class="team-section">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="section-tag">People</span>
-        <h2 data-en="Meet the Team" data-az="Komandamızla tanış olun">Meet the Team</h2>
-        <p>Creative minds and talented individuals who bring our visions to life</p>
+    <!-- FEATURED GAMES -->
+    <section id="games" class="games section" aria-labelledby="games-title" data-nav-section="games">
+      <div class="wrap">
+        <h2 id="games-title" class="title">
+          <span data-en="Featured" data-az="Seçilmiş">Featured</span>
+          <span class="accent" data-en="Games" data-az="oyunlar">Games</span>
+        </h2>
       </div>
-      <div class="team-grid">
-        <!-- Team members will be loaded by JavaScript -->
+      <div class="container">
+        <ul class="games-grid" data-games-grid aria-live="polite">
+          <!-- Cards are rendered by code/js/main.js from code/content/games.json -->
+        </ul>
+        <noscript><p class="noscript-note">Turn on JavaScript to see our games.</p></noscript>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="contact-wrapper">
-        <div class="contact-info animate-on-scroll">
-          <div class="section-header left-align">
-            <span class="section-tag">Connect</span>
-            <h2 data-en="Get in Touch" data-az="Əlaqə">Get in Touch</h2>
-            <p>Have a question or want to work with us? Send us a message!</p>
-          </div>
-          
-          <div class="contact-cards">
-            <div class="contact-card">
-              <i class="fas fa-envelope"></i>
-              <div>
-                <h3 data-en="Email" data-az="Elektron Poçt">Email</h3>
-                <a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a>
-              </div>
-            </div>
-            
-            <div class="contact-card">
-              <i class="fab fa-linkedin"></i>
-              <div>
-                <h3 data-en="LinkedIn" data-az="LinkedIn">LinkedIn</h3>
-                <a href="https://www.linkedin.com/company/pixelnodes/" target="_blank">linkedin.com/company/pixelnodes</a>
-              </div>
-            </div>
-            
-            <div class="contact-card">
-              <i class="fas fa-globe"></i>
-              <div>
-                <h3 data-en="Website" data-az="Vebsayt">Website</h3>
-                <a href="https://www.pixelnodesgames.com/" target="_blank">https://www.pixelnodesgames.com/</a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="social-media">
-            <h3 data-en="Follow Us" data-az="Bizi İzləyin">Follow Us</h3>
-            <div class="social-icons">
-              <a href="https://www.instagram.com/pixelnodes.official" target="_blank" aria-label="Instagram" class="social-icon">
-                <i class="fab fa-instagram"></i>
-              </a>
-              <!-- <a href="HELEKI YOXDU" target="_blank" aria-label="Facebook" class="social-icon">
-                <i class="fab fa-facebook-f"></i>
-              </a> -->
-              <a href="https://discord.gg/zfEabCmwTz" target="_blank" aria-label="Discord" class="social-icon">
-                <i class="fab fa-discord"></i>
-              </a>
-              <!-- <a href="HELEKI YOXDU" target="_blank" aria-label="Reddit" class="social-icon">
-                <i class="fab fa-reddit-alien"></i>
-              </a> -->
-            </div>
-          </div>
+    <!-- ABOUT + TEAM -->
+    <section id="about" class="about section" aria-labelledby="about-title" data-nav-section="about">
+      <div class="wrap about__intro">
+        <h2 id="about-title" class="title">
+          <span class="accent" data-about="titleAccent">PixelNodes</span>
+          <span data-about="titleRest">Team</span>
+        </h2>
+        <p class="about__tagline" data-about="tagline">Connect. Create. Expand.</p>
+      </div>
+
+      <div class="about__body">
+        <h3 class="title title--center accent" data-about="heading">About us</h3>
+        <p class="about__statement" data-about="statement">PixelNodes is a video game studio located in Baku, Azerbaijan.</p>
+        <div class="about__text">
+          <p class="about__lead" data-about="lead">Pixel Nodes is a video game studio founded in 2025, based in Baku, Azerbaijan.</p>
+          <div data-about-paragraphs></div>
         </div>
-        
-        <div class="contact-form animate-on-scroll">
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="team">
+        <p class="team__intro" data-about="teamIntro">Creative minds and talented individuals who bring our visions to life</p>
+        <ul class="team-grid container" data-team-grid>
+          <!-- Cards are rendered by code/js/main.js from code/content/team.json -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section" aria-labelledby="contact-title" data-nav-section="contact">
+      <div class="wrap contact__grid">
+        <div class="contact__info">
+          <h2 id="contact-title" class="title">
+            <span data-en="Get in" data-az="Bizimlə">Get in</span>
+            <span class="accent" data-en="Touch" data-az="əlaqə">Touch</span>
+          </h2>
+          <p class="contact__lead" data-en="Have a question or want to work with us? Send us a message!" data-az="Sualın var və ya bizimlə işləmək istəyirsən? Bizə mesaj göndər!">Have a question or want to work with us? Send us a message!</p>
+
+          <ul class="contact__list">
+            <li class="contact__item">
+              <svg class="contact__icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
+              <div>
+                <p class="contact__label" data-en="Email" data-az="E-poçt">Email</p>
+                <a class="contact__value" href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a>
+              </div>
+            </li>
+          </ul>
+
+          <p class="contact__follow" data-en="Follow us" data-az="Bizi izlə">Follow us</p>
+          <!-- TODO(user-snippet): replace with the structure from resource/instagram-button.html and resource/discord-button.html when provided -->
+          <ul class="icon-row" aria-label="Social media">
+            <li><a class="icon-btn icon-btn--lg" href="https://www.instagram.com/pixelnodes.official" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+            <li><a class="icon-btn icon-btn--lg" href="https://discord.gg/zfEabCmwTz" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg aria-hidden="true" focusable="false"><use href="#i-discord"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="contact__card">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="cf-name" data-en="Name" data-az="Ad">Name</label>
+              <input class="field__input" id="cf-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="cf-name-error">
+              <p class="field__error" id="cf-name-error"></p>
             </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
+            <div class="field">
+              <label class="field__label" for="cf-email" data-en="Email" data-az="E-poçt">Email</label>
+              <input class="field__input" id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="cf-email-error">
+              <p class="field__error" id="cf-email-error"></p>
             </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" required>
+            <div class="field">
+              <label class="field__label" for="cf-subject" data-en="Subject" data-az="Mövzu">Subject</label>
+              <input class="field__input" id="cf-subject" name="subject" type="text" required minlength="3" maxlength="120" aria-describedby="cf-subject-error">
+              <p class="field__error" id="cf-subject-error"></p>
             </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="field">
+              <label class="field__label" for="cf-message" data-en="Message" data-az="Mesaj">Message</label>
+              <textarea class="field__input field__input--area" id="cf-message" name="message" rows="5" required minlength="10" maxlength="3000" aria-describedby="cf-message-error"></textarea>
+              <p class="field__error" id="cf-message-error"></p>
             </div>
-            <button type="submit" class="btn primary-btn">Send Message</button>
+            <!-- Honeypot: hidden from people, bots fill it in -->
+            <div class="hp" aria-hidden="true">
+              <label for="cf-website">Website</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <!-- TODO(user-snippet): replace with the structure from resource/send-button.html when provided -->
+            <button class="btn btn--on-light" type="submit" data-en="Send" data-az="Göndər">Send</button>
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
           </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <img src="images/pixelnodes.png" alt="PixelNodes">
-          <p>Creating games that matter</p>
-        </div>
-        <div class="footer-links">
-          <div class="footer-nav">
-            <h3>Navigation</h3>
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#games">Games</a></li>
-              <li><a href="#team">Team</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </div>
-          <div class="footer-legal">
-            <h3>Legal</h3>
-            <ul>
-              <li><a href="#">Privacy Policy</a></li>
-              <li><a href="#">Terms of Service</a></li>
-              <li><a href="#">Cookies Policy</a></li>
-            </ul>
-          </div>
-        </div>
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="logo logo--footer" href="/" aria-label="PixelNodes, back to top" data-logo>
+          <img src="/images/brand/pixelnodes-logo-160.png" width="100" height="100" alt="PixelNodes" loading="lazy">
+        </a>
+        <p data-en="Creating games that matter" data-az="Önəmli oyunlar yaradırıq">Creating games that matter</p>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 PixelNodes <span data-en="All rights reserved." data-az="Bütün hüquqlar qorunur.">All rights reserved.</span></p>
-      </div>
+      <nav class="site-footer__col" aria-labelledby="footer-nav-title">
+        <h2 class="site-footer__heading" id="footer-nav-title" data-en="Navigation" data-az="Naviqasiya">Navigation</h2>
+        <ul>
+          <li><a href="#home" data-en="Home" data-az="Ana səhifə">Home</a></li>
+          <li><a href="#games" data-en="Games" data-az="Oyunlar">Games</a></li>
+          <li><a href="#about" data-en="About" data-az="Haqqımızda">About</a></li>
+          <li><a href="#contact" data-en="Contact" data-az="Əlaqə">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="site-footer__col" aria-labelledby="footer-legal-title">
+        <h2 class="site-footer__heading" id="footer-legal-title" data-en="Legal" data-az="Hüquqi">Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy/" data-en="Privacy Policy" data-az="Məxfilik siyasəti">Privacy Policy</a></li>
+          <li><a href="/terms-of-service/" data-en="Terms of Service" data-az="İstifadə şərtləri">Terms of Service</a></li>
+          <li><a href="/cookies-policy/" data-en="Cookies Policy" data-az="Kuki siyasəti">Cookies Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> PixelNodes. <span data-en="All rights reserved." data-az="Bütün hüquqlar qorunur.">All rights reserved.</span></p>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-  <script src="js/script.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/contact-validation.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
