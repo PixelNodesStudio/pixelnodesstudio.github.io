@@ -1,0 +1,24 @@
+# Hüquqi səhifələr və cookie
+Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Əhatə etdiyi fayllar: `code/privacy-policy/index.html`, `code/terms-of-service/index.html`, `code/cookies-policy/index.html`, `code/sitemap.xml`
+Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın həqiqətən etdiyini yazır. Hüquqşünas yoxlamalıdır; hüquqi qərar tələb edən yerlər boş saxlanılıb.
+
+## Cookie auditi (2026-11-26, kod yoxlanılıb)
+- Cookie: **yoxdur**. Analitika, reklam, izləmə: **yoxdur**.
+- Üçüncü tərəf yükləmələri: **yoxdur** (köhnə saytdakı Google Fonts və particles.js CDN çıxarıldı; fontlar özümüzdə). Avtomatik test bunu təsdiqləyir ("no third-party requests").
+- Brauzerdə saxlanan: yalnız `localStorage['pn-lang']` (dil seçimi, düyməyə basanda). Funksionaldır → razılıq banneri lazım deyil, Cookies Policy-də cədvəldə yazılıb.
+- Nəticə: **cookie banner əlavə olunmadı.** Gələcəkdə analitika əlavə olunsa, banner (Accept/Decline, razılıqsız skript yüklənməsin) lazım olacaq.
+
+## Rekvizitlər
+"Pixelnodes Studio" MMC, pixelnodesofficial@gmail.com.
+
+## TODO(legal) siyahısı (hüquqşünas qərar verməlidir)
+Privacy: qeydiyyat ünvanı/nömrəsi və məlumat qoruma kontaktı; canlıda form xidmətinin adı; hosting provayderi (ehtimal GitHub Pages) və onun siyasəti; mesajların saxlanma müddəti; tətbiq olunan qanun (AR fərdi məlumatlar qanunu, AB ziyarətçiləri üçün GDPR) və şikayət hüququ.
+Terms: ekran görüntüləri/trailerin mətbuat/fan istifadəsi; məsuliyyətin məhdudlaşdırılması; tətbiq olunan hüquq və yurisdiksiya.
+Cookies: razılıq tələbləri barədə ifadənin təsdiqi.
+
+## Digər
+- Hər səhifənin HTML başında görünməz "DRAFT: hüquqşünas tərəfindən yoxlanmalıdır" şərhi var.
+- Səhifələr yalnız EN (TODO(copy-az)); başda bunu deyən qeyd var.
+- Hər üçü footer-də və `sitemap.xml`-dədir.
+- Form canlı xidmətə bağlananda Privacy Policy-də həmin xidmətin adı yazılmalıdır.

@@ -1,0 +1,15 @@
+# CHANGELOG
+Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
+Əhatə etdiyi fayllar: bütün repo
+Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
+
+- 2026-11-26 — Menyu indikatoru gec yüklənən fontda da düzgün yerində (ResizeObserver) — `code/js/main.js`
+- 2026-11-26 — Böyük oyun örtükləri üçün yüngül WebP (köhnə fayllar fallback), "Learn more" linklərinə gizli oyun adı (SEO 100) — `docs/images/games/`, `code/content/games.json`, `code/js/main.js`, `code/css/style.css`
+- 2026-11-26 — md-fayl sistemi, CLAUDE.md, hesabatlar yazıldı — `md-files/`, `CLAUDE.md`
+- 2026-11-26 — Poster kadrı yazısız kadrla əvəz olundu; CK mətn bloku bir az yuxarı (videonun öz yazıları ilə üst-üstə düşməsin) — `docs/images/games/card-kingdom/`, `code/css/style.css`
+- 2026-11-26 — Köhnə `#team` linki `#about`-a yönləndirilir (hashchange da) — `code/js/main.js`
+- 2026-11-26 — Hüquqi səhifələr (qaralama), 404, sitemap, robots — `code/privacy-policy/`, `code/terms-of-service/`, `code/cookies-policy/`, `code/404.html`, `code/sitemap.xml`, `code/robots.txt`
+- 2026-11-26 — Yeni dizayn: header/indikator/scroll-spy, Home, CK video hero, Featured Games, About+Team, Contact, Footer; kursor bug-ı düzəldi — `code/index.html`, `code/css/style.css`, `code/css/fonts.css`, `code/js/main.js` (köhnə `script.js` əvəzinə)
+- 2026-11-26 — Oyunlar, komanda, About mətni JSON-a köçdü; form testləri — `code/content/`, `code/js/config.js`, `code/backend/test-contact.js`
+- 2026-11-26 — Yeni assetlər: loqo, favicon, constellation, CK art, sıxılmış trailer, Inter/Oswald — `docs/images/*`, `docs/video/`, `docs/fonts/inter|oswald`
+- 2026-11-26 — Qovluqlar köçdü (görünüş dəyişmədi), lokal server, START-LOCAL.bat, .gitignore, .env.example — `code/`, `docs/`, kök
