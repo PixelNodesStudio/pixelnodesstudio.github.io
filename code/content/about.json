@@ -1,0 +1,32 @@
+{
+  "_help": "About bölməsinin mətni. 'en' ingiliscə, 'az' azərbaycanca. Hər abzas 'paragraphs' siyahısında ayrıca sətirdir. Ətraflı: md-files/md-back/content-data.md",
+  "_source": "EN mətn dizayn PDF-indən (resource/pixel-nodes-website.pdf) götürülüb. AZ mətn Claude tərəfindən tərcümə olunub, TODO(copy): yoxlanmalıdır.",
+  "en": {
+    "titleAccent": "PixelNodes",
+    "titleRest": "Team",
+    "tagline": "Connect. Create. Expand.",
+    "heading": "About us",
+    "statement": "PixelNodes is a video game studio located in Baku, Azerbaijan.",
+    "lead": "Pixel Nodes is a video game studio founded in 2025, based in Baku, Azerbaijan.",
+    "paragraphs": [
+      "We believe that creativity thrives through connection. Every idea, every perspective, and every collaboration creates a new node in an ever-expanding network of possibilities.",
+      "At Pixel Nodes, we bring these connections together to transform ideas into interactive worlds and unique gaming experiences. Our ambition is to create games that resonate with players worldwide and establish our presence in the global gaming industry.",
+      "Every connection creates another node. Every node creates another world."
+    ],
+    "teamIntro": "Creative minds and talented individuals who bring our visions to life"
+  },
+  "az": {
+    "titleAccent": "PixelNodes",
+    "titleRest": "komandası",
+    "tagline": "Bağlan. Yarat. Genişlən.",
+    "heading": "Haqqımızda",
+    "statement": "PixelNodes Bakıda, Azərbaycanda yerləşən video oyun studiyasıdır.",
+    "lead": "Pixel Nodes 2025-ci ildə qurulmuş, Bakıda, Azərbaycanda fəaliyyət göstərən video oyun studiyasıdır.",
+    "paragraphs": [
+      "Biz inanırıq ki, yaradıcılıq bağlantılar sayəsində çiçəklənir. Hər ideya, hər baxış və hər əməkdaşlıq sonsuz genişlənən imkanlar şəbəkəsində yeni bir düyün yaradır.",
+      "Pixel Nodes-da biz bu bağlantıları bir araya gətirərək ideyaları interaktiv dünyalara və bənzərsiz oyun təcrübələrinə çeviririk. Məqsədimiz bütün dünyada oyunçulara toxunan oyunlar yaratmaq və qlobal oyun sənayesində öz yerimizi tutmaqdır.",
+      "Hər bağlantı yeni bir düyün yaradır. Hər düyün yeni bir dünya yaradır."
+    ],
+    "teamIntro": "Vizyonlarımızı həyata keçirən yaradıcı və istedadlı insanlar"
+  }
+}

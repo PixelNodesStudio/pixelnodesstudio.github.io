@@ -1,0 +1,76 @@
+{
+  "_help": "Komanda. 'visible': true saytda göstərir, false gizlədir (məlumat silinmir). Sıra 'order' ilə. Şəkil docs/images/team/ qovluğunda olmalıdır. Link boşdursa həmin ikon göstərilmir. Ətraflı: md-files/md-back/content-data.md",
+  "members": [
+    {
+      "id": "nurlan-osmanov",
+      "order": 1,
+      "visible": true,
+      "name": "Nurlan Osmanov",
+      "role": { "en": "Team Lead", "az": "Komanda rəhbəri" },
+      "photo": "/images/team/nurlan-osmanov.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/nurlan-osmanov-30a8a7227/",
+        "github": "https://github.com/NurlanOsmanov"
+      }
+    },
+    {
+      "id": "tahir-yaqubov",
+      "order": 2,
+      "visible": true,
+      "name": "Tahir Yaqubov",
+      "role": { "en": "Game Designer", "az": "Oyun dizayneri" },
+      "photo": "/images/team/tahir-yaqubov.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/tahir-yaqubov-7914b8295/"
+      }
+    },
+    {
+      "id": "qazanfar-seferov",
+      "order": 3,
+      "visible": true,
+      "name": "Qazanfar Seferov",
+      "role": { "en": "Developer", "az": "Proqramçı" },
+      "photo": "/images/team/qazanfar-seferov.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/qezenfer-seferov-628072207/",
+        "github": "https://github.com/Qezenfer10"
+      }
+    },
+    {
+      "id": "nijat-aliyev",
+      "order": 4,
+      "visible": true,
+      "name": "Nijat Aliyev",
+      "role": { "en": "Game Artist", "az": "Oyun rəssamı" },
+      "photo": "/images/team/nijat-aliyev.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/nicat-aliyev-6a091a243/",
+        "instagram": "https://www.instagram.com/havensnicho/"
+      }
+    },
+    {
+      "id": "amina-islam",
+      "order": 5,
+      "visible": false,
+      "name": "Amina Islam",
+      "role": { "en": "2D Artist", "az": "2D rəssam" },
+      "photo": "/images/team/amina-islam.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/amina-islam-232338273",
+        "artstation": "https://www.artstation.com/ammonia"
+      }
+    },
+    {
+      "id": "riad-veliyev",
+      "order": 6,
+      "visible": false,
+      "name": "Riad Veliyev",
+      "role": { "en": "Developer", "az": "Proqramçı" },
+      "photo": "/images/team/riad-veliyev.png",
+      "links": {
+        "linkedin": "https://www.linkedin.com/in/riad-veliyev-8ba04814b/",
+        "github": "https://github.com/Roronoa1331"
+      }
+    }
+  ]
+}
