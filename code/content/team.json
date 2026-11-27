@@ -1,11 +1,11 @@
 {
-  "_help": "Komanda. 'visible': true saytda göstərir, false gizlədir (məlumat silinmir). Sıra 'order' ilə. Şəkil docs/images/team/ qovluğunda olmalıdır. Link boşdursa həmin ikon göstərilmir. Ətraflı: md-files/md-back/content-data.md",
+  "_help": "Komanda. 'visible': true saytda göstərir, false gizlədir (məlumat silinmir). Sıra 'order' ilə. Ad 'name' içində ingiliscə (en) və azərbaycanca (az) yazılır. Şəkil docs/images/team/ qovluğunda olmalıdır. Link boşdursa həmin ikon göstərilmir. Ətraflı: md-files/md-back/content-data.md",
   "members": [
     {
       "id": "nurlan-osmanov",
       "order": 1,
       "visible": true,
-      "name": "Nurlan Osmanov",
+      "name": { "en": "Nurlan Osmanov", "az": "Nurlan Osmanov" },
       "role": { "en": "Team Lead", "az": "Komanda rəhbəri" },
       "photo": "/images/team/nurlan-osmanov.png",
       "links": {
@@ -17,7 +17,7 @@
       "id": "tahir-yaqubov",
       "order": 2,
       "visible": true,
-      "name": "Tahir Yaqubov",
+      "name": { "en": "Tahir Yagubov", "az": "Tahir Yaqubov" },
       "role": { "en": "Game Designer", "az": "Oyun dizayneri" },
       "photo": "/images/team/tahir-yaqubov.png",
       "links": {
@@ -28,7 +28,7 @@
       "id": "qazanfar-seferov",
       "order": 3,
       "visible": true,
-      "name": "Qazanfar Seferov",
+      "name": { "en": "Gazanfar Safarov", "az": "Qəzənfər Səfərov" },
       "role": { "en": "Developer", "az": "Proqramçı" },
       "photo": "/images/team/qazanfar-seferov.png",
       "links": {
@@ -40,7 +40,7 @@
       "id": "nijat-aliyev",
       "order": 4,
       "visible": true,
-      "name": "Nijat Aliyev",
+      "name": { "en": "Nijat Aliyev", "az": "Nicat Əliyev" },
       "role": { "en": "Game Artist", "az": "Oyun rəssamı" },
       "photo": "/images/team/nijat-aliyev.png",
       "links": {
@@ -52,7 +52,7 @@
       "id": "amina-islam",
       "order": 5,
       "visible": false,
-      "name": "Amina Islam",
+      "name": { "en": "Amina Islam", "az": "Amina İslam" },
       "role": { "en": "2D Artist", "az": "2D rəssam" },
       "photo": "/images/team/amina-islam.png",
       "links": {
@@ -64,7 +64,7 @@
       "id": "riad-veliyev",
       "order": 6,
       "visible": false,
-      "name": "Riad Veliyev",
+      "name": { "en": "Riad Veliyev", "az": "Riad Vəliyev" },
       "role": { "en": "Developer", "az": "Proqramçı" },
       "photo": "/images/team/riad-veliyev.png",
       "links": {

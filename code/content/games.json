@@ -15,10 +15,9 @@
       "imageFallback": "/images/games/card-kingdom/cover.jpg",
       "imageWidth": 642,
       "imageHeight": 367,
-      "steamUrl": "",
-      "url": "",
-      "platforms": ["pc"],
-      "_todo": "TODO(steam-url): Steam səhifəsinin ünvanını steamUrl sahəsinə yaz. Bu ünvan həm 'Wishlist now!' düyməsində, həm də kartdakı 'Learn more' linkində işlənir."
+      "steamUrl": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
+      "url": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
+      "platforms": ["pc"]
     },
     {
       "id": "legend-of-the-simurg",

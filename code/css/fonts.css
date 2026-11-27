@@ -1,48 +1,28 @@
 /*
- * Self-hosted fonts (no Google Fonts CDN).
+ * Self-hosted fonts (no Google Fonts CDN). All three are SIL Open Font License (OFL.txt next to the files).
  * Docs: md-files/md-front/design-system.md
- *
- * 1) Gill Sans MT Ext Condensed Bold (headings) and Gill Sans MT Condensed (nav, footer headings)
- *    are commercial Monotype fonts. TODO(asset): web font files are not in the repo yet.
- *    Until they are added (after the licence is checked), visitors who have the font installed
- *    (e.g. with Microsoft Office) see it via local(); everyone else gets the Oswald fallback below.
- *    When licensed files arrive, add url('/fonts/gill-sans/....woff2') to the src lists.
- * 2) Oswald (SIL OFL) is a temporary fallback. size-adjust makes its width closer to Gill Sans,
- *    so the layout does not jump when the real font is present.
- * 3) Inter (SIL OFL) for all body text, buttons and forms.
+ *   Saira Extra Condensed ExtraBold (800) - headings ("CONNECT TO OUR WORLDS", "FEATURED GAMES" ...)
+ *   Oswald Regular (400)                   - menu (HOME, GAMES ...) and footer headings
+ *   Inter 400/500/600/700                  - all other text, buttons, forms
+ * latin + latin-ext subsets: latin-ext contains the Azerbaijani letters (ə, ğ, ş, İ ...).
+ * Gill Sans MT is no longer used (owner decision 2026-11-27: licence + Azerbaijani letters).
  */
-@font-face {
-  font-family: 'Gill Sans MT Ext Condensed Bold';
-  src: local('Gill Sans MT Ext Condensed Bold'), local('GillSansMTExtCondensedBold'), local('GillSansMT-ExtCondensedBold');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Gill Sans MT Condensed';
-  src: local('Gill Sans MT Condensed'), local('GillSansMT-Condensed');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
 
 @font-face {
-  font-family: 'Oswald';
-  src: url('/fonts/oswald/oswald-latin-700-normal.woff2') format('woff2'), url('/fonts/oswald/oswald-latin-700-normal.woff') format('woff');
-  font-weight: 700;
+  font-family: 'Saira Extra Condensed';
+  src: url('/fonts/saira-extra-condensed/saira-extra-condensed-latin-800-normal.woff2') format('woff2'), url('/fonts/saira-extra-condensed/saira-extra-condensed-latin-800-normal.woff') format('woff');
+  font-weight: 800;
   font-style: normal;
   font-display: swap;
-  size-adjust: 66%; /* display: Gill Ext Cond is ~55% of Oswald width; 66% balances width vs. height */
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Oswald';
-  src: url('/fonts/oswald/oswald-latin-ext-700-normal.woff2') format('woff2'), url('/fonts/oswald/oswald-latin-ext-700-normal.woff') format('woff');
-  font-weight: 700;
+  font-family: 'Saira Extra Condensed';
+  src: url('/fonts/saira-extra-condensed/saira-extra-condensed-latin-ext-800-normal.woff2') format('woff2'), url('/fonts/saira-extra-condensed/saira-extra-condensed-latin-ext-800-normal.woff') format('woff');
+  font-weight: 800;
   font-style: normal;
   font-display: swap;
-  size-adjust: 66%; /* display: Gill Ext Cond is ~55% of Oswald width; 66% balances width vs. height */
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
@@ -52,7 +32,6 @@
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  size-adjust: 80%; /* nav: Gill Condensed is ~78% of Oswald width */
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -62,7 +41,6 @@
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  size-adjust: 80%; /* nav: Gill Condensed is ~78% of Oswald width */
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 

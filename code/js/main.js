@@ -177,20 +177,21 @@
     if (!teamGrid || !content.team) return;
     var frag = document.createDocumentFragment();
     visibleSorted(content.team.members).forEach(function (m) {
-      var links = el('ul', { class: 'icon-row', 'aria-label': m.name + ' links' });
+      var name = pick(m.name);
+      var links = el('ul', { class: 'icon-row', 'aria-label': name + ' links' });
       SOCIAL.forEach(function (s) {
         var url = m.links && m.links[s.key];
         if (!isSafeUrl(url)) return;
         links.appendChild(el('li', null, [
-          el('a', { class: 'icon-btn', href: url, target: '_blank', rel: 'noopener noreferrer', 'aria-label': s.label + ': ' + m.name }, [icon(s.key)])
+          el('a', { class: 'icon-btn', href: url, target: '_blank', rel: 'noopener noreferrer', 'aria-label': s.label + ': ' + name }, [icon(s.key)])
         ]));
       });
       frag.appendChild(el('li', { class: 'team-card' }, [
         el('div', { class: 'team-card__photo' }, [
-          el('img', { src: m.photo, alt: m.name, width: 855, height: 779, loading: 'lazy', decoding: 'async' })
+          el('img', { src: m.photo, alt: name, width: 855, height: 779, loading: 'lazy', decoding: 'async' })
         ]),
         el('div', { class: 'team-card__info' }, [
-          el('h3', { class: 'team-card__name', text: m.name }),
+          el('h3', { class: 'team-card__name', text: name }),
           el('p', { class: 'team-card__role', text: pick(m.role) }),
           links.children.length ? links : null
         ])
