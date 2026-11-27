@@ -3,7 +3,8 @@
   DRAFT: hüquqşünas tərəfindən yoxlanmalıdır (must be reviewed by a lawyer before going live).
   Items marked TODO(legal) need a legal decision. Facts here describe only what the site really does
   (checked in the code on 2026-11-26). Docs: md-files/md-back/legal-and-cookies.md
-  Header and footer are copies of the ones in code/index.html: change all four pages together.
+  Each page has an English and an Azerbaijani version (data-lang-block); the EN/AZ button switches them.
+  Keep both versions in sync. Header and footer are copies of the ones in code/index.html.
 -->
 <html lang="en">
 <head>
@@ -52,10 +53,10 @@
   </header>
 
   <main id="main">
-    <article class="legal">
+    <article class="legal" lang="en" data-lang-block="en" data-title="Cookies Policy | PixelNodes">
       <div class="legal__inner">
         <h1 class="title">Cookies <span class="accent">Policy</span></h1>
-      <p class="legal__updated">Last updated: 26 November 2026. This page is available in English only for now. <span lang="az">Bu səhifə hələlik yalnız ingilis dilindədir.</span></p>
+        <p class="legal__updated">Last updated: 26 November 2026</p>
 
         <h2>Short version</h2>
         <p>This website does not use cookies. It has no analytics, advertising or tracking scripts, and it does not load fonts or scripts from other companies. That is why you do not see a cookie banner.</p>
@@ -76,6 +77,31 @@
         <h2>Changes</h2>
         <p>If we ever add cookies or analytics, we will update this page and ask for your consent first where the law requires it.</p>
         <!-- TODO(legal): confirm the wording about consent requirements. -->
+      </div>
+    </article>
+    <article class="legal" lang="az" data-lang-block="az" data-title="Kuki siyasəti | PixelNodes" hidden>
+      <div class="legal__inner">
+        <h1 class="title">Kuki <span class="accent">siyasəti</span></h1>
+        <p class="legal__updated">Son yenilənmə: 26 noyabr 2026</p>
+
+        <h2>Qısaca</h2>
+        <p>Bu vebsayt kukilərdən (cookies) istifadə etmir. Burada analitika, reklam və ya izləmə skriptləri yoxdur, şriftlər və skriptlər başqa şirkətlərin serverlərindən yüklənmir. Buna görə də kuki bildirişi görmürsünüz.</p>
+
+        <h2>Brauzerinizdə nə saxlanılır</h2>
+        <p>EN / AZ düyməsi ilə dili dəyişdikdə brauzeriniz seçiminizi öz yerli yaddaşında (local storage) saxlayır ki, sayt növbəti dəfə eyni dildə açılsın. Bizə heç nə göndərilmir.</p>
+        <table>
+          <thead><tr><th>Ad</th><th>Növ</th><th>Məqsəd</th><th>Müddət</th></tr></thead>
+          <tbody>
+            <tr><td>pn-lang</td><td>Yerli yaddaş (kuki deyil)</td><td>Seçdiyiniz dili (en və ya az) yadda saxlayır</td><td>Brauzer məlumatlarını silənə qədər</td></tr>
+          </tbody>
+        </table>
+        <p>Brauzer ayarlarında bu saytın məlumatlarını silməklə onu istənilən vaxt silə bilərsiniz.</p>
+
+        <h2>Digər vebsaytlar</h2>
+        <p>Başqa xidmətə (məsələn, Steam, Instagram və ya Discord) keçid etdikdə həmin xidmət öz siyasətinə uyğun olaraq öz kukilərindən istifadə edə bilər.</p>
+
+        <h2>Dəyişikliklər</h2>
+        <p>Gələcəkdə kuki və ya analitika əlavə etsək, bu səhifəni yeniləyəcək və qanunun tələb etdiyi hallarda əvvəlcə razılığınızı soruşacağıq.</p>
       </div>
     </article>
   </main>

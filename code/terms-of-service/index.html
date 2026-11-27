@@ -3,7 +3,8 @@
   DRAFT: hüquqşünas tərəfindən yoxlanmalıdır (must be reviewed by a lawyer before going live).
   Items marked TODO(legal) need a legal decision. Facts here describe only what the site really does
   (checked in the code on 2026-11-26). Docs: md-files/md-back/legal-and-cookies.md
-  Header and footer are copies of the ones in code/index.html: change all four pages together.
+  Each page has an English and an Azerbaijani version (data-lang-block); the EN/AZ button switches them.
+  Keep both versions in sync. Header and footer are copies of the ones in code/index.html.
 -->
 <html lang="en">
 <head>
@@ -52,10 +53,10 @@
   </header>
 
   <main id="main">
-    <article class="legal">
+    <article class="legal" lang="en" data-lang-block="en" data-title="Terms of Service | PixelNodes">
       <div class="legal__inner">
         <h1 class="title">Terms of <span class="accent">Service</span></h1>
-      <p class="legal__updated">Last updated: 26 November 2026. This page is available in English only for now. <span lang="az">Bu səhifə hələlik yalnız ingilis dilindədir.</span></p>
+        <p class="legal__updated">Last updated: 26 November 2026</p>
 
         <h2>About these terms</h2>
         <p>These terms apply to your use of www.pixelnodesgames.com, run by "Pixelnodes Studio" MMC ("PixelNodes", "we", "us"). By using the website you agree to them. Questions: <a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a>.</p>
@@ -81,6 +82,33 @@
 
         <h2>Changes</h2>
         <p>If we change these terms, we will update the date at the top of this page.</p>
+      </div>
+    </article>
+    <article class="legal" lang="az" data-lang-block="az" data-title="İstifadə şərtləri | PixelNodes" hidden>
+      <div class="legal__inner">
+        <h1 class="title">İstifadə <span class="accent">şərtləri</span></h1>
+        <p class="legal__updated">Son yenilənmə: 26 noyabr 2026</p>
+
+        <h2>Bu şərtlər haqqında</h2>
+        <p>Bu şərtlər "Pixelnodes Studio" MMC ("PixelNodes", "biz") tərəfindən idarə olunan www.pixelnodesgames.com vebsaytından istifadənizə şamil olunur. Vebsaytdan istifadə etməklə bu şərtləri qəbul etmiş olursunuz. Suallarınız üçün: <a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a>.</p>
+
+        <h2>Vebsayt nə üçündür</h2>
+        <p>Vebsayt studiyamızı, oyunlarımızı və komandamızı təqdim edir və bizimlə əlaqə saxlamağa imkan verir. Oyunlarımızın özü digər platformalarda (məsələn, Steam, itch.io və Google Play) satılır və ya yayımlanır və onlara həmin platformaların şərtləri tətbiq olunur.</p>
+
+        <h2>Məzmun və əmtəə nişanları</h2>
+        <p>Bu vebsaytdakı mətnlər, şəkillər, videolar, loqolar və oyun təsvirləri PixelNodes-a və ya onların müvafiq sahiblərinə məxsusdur. Zəhmət olmasa, icazəmiz olmadan onları köçürməyin və təkrar istifadə etməyin.</p>
+
+        <h2>Əlaqə formasından istifadə</h2>
+        <p>Əlaqə formasından yalnız həqiqi mesajlar göndərmək üçün istifadə edin. Spam, zərərli məzmun və ya başqalarının şəxsi məlumatlarını onların razılığı olmadan göndərməyin.</p>
+
+        <h2>Digər vebsaytlara keçidlər</h2>
+        <p>Vebsaytımızda nəzarət etmədiyimiz saytlara keçidlər var. Onların məzmununa görə məsuliyyət daşımırıq.</p>
+
+        <h2>Vebsaytın fəaliyyəti</h2>
+        <p>Vebsaytın işlək və düzgün olması üçün çalışırıq, lakin istənilən vaxt onun hissələrini dəyişə və ya silə bilərik.</p>
+
+        <h2>Dəyişikliklər</h2>
+        <p>Bu şərtləri dəyişdikdə səhifənin yuxarısındakı tarixi yeniləyəcəyik.</p>
       </div>
     </article>
   </main>

@@ -1,5 +1,5 @@
 # Hüquqi səhifələr və cookie
-Son yeniləmə: 2026-11-27, nə dəyişdi: görünən şablon cümlələri silindi
+Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələr EN + AZ
 Əhatə etdiyi fayllar: `code/privacy-policy/index.html`, `code/terms-of-service/index.html`, `code/cookies-policy/index.html`, `code/sitemap.xml`
 Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın həqiqətən etdiyini yazır. Hüquqşünas yoxlamalıdır; hüquqi qərar tələb edən yerlər boş saxlanılıb.
 
@@ -22,6 +22,6 @@ Saytda şablon/boş hissə görünməsin. Ona görə Liability və Governing law
 
 ## Digər
 - Hər səhifənin HTML başında görünməz "DRAFT: hüquqşünas tərəfindən yoxlanmalıdır" şərhi var.
-- Səhifələr yalnız EN (TODO(copy-az)); başda bunu deyən qeyd var.
+- Hər səhifədə iki versiya var: `<article lang="en" data-lang-block="en">` və `<article lang="az" data-lang-block="az" hidden>`. EN/AZ düyməsi onları dəyişir (`main.js` → `applyLanguage`), səhifə başlığı da `data-title`-dan dəyişir. Hər blokun öz `lang`-ı var: EN-də böyük hərf "I", AZ-da "İ". **Mətni dəyişəndə hər iki versiyanı birlikdə dəyiş.** TODO(legal) şərhləri EN blokundadır, eyni bəndlər AZ-a da aiddir.
 - Hər üçü footer-də və `sitemap.xml`-dədir.
 - Form canlı xidmətə bağlananda Privacy Policy-də həmin xidmətin adı yazılmalıdır.

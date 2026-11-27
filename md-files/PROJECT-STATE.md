@@ -1,5 +1,5 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-27, nə dəyişdi: PixelNodes yazılışı; biletlər git tarixçəsindən silindi (lokal)
+Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələr Azərbaycan dilinə tərcümə olundu
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
@@ -39,7 +39,7 @@ Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fon
 
 ## Placeholder / qalan işlər (gizlətmə!)
 - TODO(legal): hüquqi səhifələrdə hüquqşünas qərarı tələb edən bəndlər yalnız HTML şərhi kimi qalır, saytda görünmür (istifadəçi: "səliqəli olsun, şablon görünməsin").
-- Oyun təsvirlərinin AZ versiyası yoxdur (EN göstərilir). Hüquqi səhifələr yalnız EN.
+- Oyun təsvirlərinin AZ versiyası yoxdur (EN göstərilir; böyük hərflə yazılmır, ona görə I/İ problemi yaratmır). Hüquqi səhifələr EN + AZ (2026-11-27).
 - Komanda portretləri 855x779 (kvadrat deyil), constellation 625x556, CK loqosu 562px — ekranda yaxşıdır, retina üçün böyük versiya yaxşı olardı.
 - Poster kadrında oyunun siçan oxu görünür. WebM video yoxdur.
 - Safari/iOS və Firefox real cihazda yoxlanmayıb (yalnız Edge/Chromium).

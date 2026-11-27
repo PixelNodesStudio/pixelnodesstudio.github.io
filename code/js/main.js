@@ -101,6 +101,18 @@
     $all('[data-lang-code]').forEach(function (node) {
       node.classList.toggle('is-current', node.getAttribute('data-lang-code') === lang);
     });
+    // Whole-page translations (legal pages): one block per language, each with its own lang attribute,
+    // so capital letters follow the right language rules (English I, Azerbaijani İ).
+    var blocks = $all('[data-lang-block]');
+    if (blocks.length) {
+      var hasLang = blocks.some(function (b) { return b.getAttribute('data-lang-block') === lang; });
+      var shown = hasLang ? lang : 'en';
+      blocks.forEach(function (b) {
+        var on = b.getAttribute('data-lang-block') === shown;
+        b.hidden = !on;
+        if (on && b.getAttribute('data-title')) document.title = b.getAttribute('data-title');
+      });
+    }
     onLangChange.forEach(function (fn) { fn(); });
     protectBrand(document.body);
   }

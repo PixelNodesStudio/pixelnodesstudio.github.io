@@ -3,7 +3,8 @@
   DRAFT: hüquqşünas tərəfindən yoxlanmalıdır (must be reviewed by a lawyer before going live).
   Items marked TODO(legal) need a legal decision. Facts here describe only what the site really does
   (checked in the code on 2026-11-26). Docs: md-files/md-back/legal-and-cookies.md
-  Header and footer are copies of the ones in code/index.html: change all four pages together.
+  Each page has an English and an Azerbaijani version (data-lang-block); the EN/AZ button switches them.
+  Keep both versions in sync. Header and footer are copies of the ones in code/index.html.
 -->
 <html lang="en">
 <head>
@@ -52,10 +53,10 @@
   </header>
 
   <main id="main">
-    <article class="legal">
+    <article class="legal" lang="en" data-lang-block="en" data-title="Privacy Policy | PixelNodes">
       <div class="legal__inner">
         <h1 class="title">Privacy <span class="accent">Policy</span></h1>
-      <p class="legal__updated">Last updated: 26 November 2026. This page is available in English only for now. <span lang="az">Bu səhifə hələlik yalnız ingilis dilindədir.</span></p>
+        <p class="legal__updated">Last updated: 26 November 2026</p>
 
         <h2>Who we are</h2>
         <p>This website (www.pixelnodesgames.com) is run by "Pixelnodes Studio" MMC ("PixelNodes", "we", "us"). You can contact us about privacy at <a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a>.</p>
@@ -96,6 +97,48 @@
 
         <h2>Changes</h2>
         <p>If we change this policy, we will update the date at the top of this page.</p>
+      </div>
+    </article>
+    <article class="legal" lang="az" data-lang-block="az" data-title="Məxfilik siyasəti | PixelNodes" hidden>
+      <div class="legal__inner">
+        <h1 class="title">Məxfilik <span class="accent">siyasəti</span></h1>
+        <p class="legal__updated">Son yenilənmə: 26 noyabr 2026</p>
+
+        <h2>Biz kimik</h2>
+        <p>Bu vebsayt (www.pixelnodesgames.com) "Pixelnodes Studio" MMC ("PixelNodes", "biz") tərəfindən idarə olunur. Məxfiliklə bağlı suallarınız üçün bizə <a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a> ünvanına yaza bilərsiniz.</p>
+
+        <h2>Hansı məlumatları toplayırıq</h2>
+        <p>Şəxsi məlumatları yalnız siz əlaqə forması vasitəsilə bizə mesaj göndərməyi seçdikdə toplayırıq. Forma aşağıdakıları soruşur:</p>
+        <ul>
+          <li>adınız,</li>
+          <li>e-poçt ünvanınız,</li>
+          <li>mesajınızın mövzusu,</li>
+          <li>mesajınız.</li>
+        </ul>
+        <p>Bu məlumatlardan yalnız mesajınızı oxumaq və ona cavab vermək üçün istifadə edirik. Mesaj bizə e-poçt vasitəsilə çatdırılır.</p>
+        <p>Formanı spamdan qorumaq üçün mesajı qəbul edən server qısa müddət ərzində IP ünvanınızdan istifadə edir ki, qısa vaxtda göndərilə bilən mesajların sayını məhdudlaşdırsın. Biz onu başqa heç bir məqsədlə saxlamırıq.</p>
+
+        <h2>Nə etmirik</h2>
+        <ul>
+          <li>Bu vebsaytda analitika və ya reklam alətlərindən istifadə etmirik.</li>
+          <li>Kukilərdən (cookies) istifadə etmirik. Ətraflı: <a href="/cookies-policy/">Kuki siyasəti</a>.</li>
+          <li>Məlumatlarınızı satmırıq və marketinq məqsədilə başqaları ilə paylaşmırıq.</li>
+        </ul>
+
+        <h2>Hostinq</h2>
+        <p>Hər vebsaytda olduğu kimi, hostinq provayderimiz siz sayta daxil olduqda IP ünvanınız və brauzerinizin növü kimi texniki məlumatları server jurnallarında qeydə ala bilər.</p>
+
+        <h2>Digər vebsaytlara keçidlər</h2>
+        <p>Səhifələrimizdə digər xidmətlərə, məsələn, Steam, itch.io, Google Play, Instagram, Discord, LinkedIn və GitHub-a keçidlər var. Bu keçidləri açdıqda həmin xidmətlərin öz məxfilik siyasətləri tətbiq olunur.</p>
+
+        <h2>Mesajınızı nə qədər saxlayırıq</h2>
+        <p>Mesajları yalnız onlara cavab vermək üçün lazım olan müddət ərzində saxlayırıq.</p>
+
+        <h2>Hüquqlarınız</h2>
+        <p><a href="mailto:pixelnodesofficial@gmail.com">pixelnodesofficial@gmail.com</a> ünvanına yazaraq haqqınızda hansı şəxsi məlumatları saxladığımızı soruşa, onların düzəldilməsini və ya silinməsini tələb edə bilərsiniz.</p>
+
+        <h2>Dəyişikliklər</h2>
+        <p>Bu siyasəti dəyişdikdə səhifənin yuxarısındakı tarixi yeniləyəcəyik.</p>
       </div>
     </article>
   </main>

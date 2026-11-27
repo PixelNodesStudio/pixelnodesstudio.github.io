@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-11-27, nə dəyişdi: PixelNodes yazılışı, tarixçə təmizliyi
+Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələrin tərcüməsi
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -29,6 +29,11 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 |---|---|---|
 | Brend adı | Hər yerdə bitişik "PixelNodes"; böyük hərflə AZ-da da "PIXELNODES" (İ yox) | Mətnlər düzəldi; JS `protectBrand()` adı `<span lang="en" class="brand">` ilə qoruyur |
 | Biletlər | Git tarixçəsindən sil | `git filter-branch` ilə `main` + `redesign/2026-11` yenidən yazıldı; ehtiyat bundle müvəqqəti qovluqda |
+
+## İstifadəçinin cavabları (2026-11-27, üçüncü tur)
+| Mövzu | Cavab | Nəticə |
+|---|---|---|
+| Hüquqi səhifələr AZ-a keçmirdi, ingiliscə başlıqlarda "İ" çıxırdı | Ya ingiliscə qalsın (I ilə), ya da tam düzgün tərcümə olunsun | Tam tərcümə olundu (rəsmi "siz" müraciəti); hər dilin öz bloku və `lang`-ı var |
 
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).
