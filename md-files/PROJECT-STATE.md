@@ -1,10 +1,11 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələr Azərbaycan dilinə tərcümə olundu
+Son yeniləmə: 2026-11-27, nə dəyişdi: canlıya çıxış hazırlığı: GitHub Actions + build.js, form canlıda mailto
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
 ## Qovluq xəritəsi
 ```
+.github/workflows/deploy.yml GitHub Pages-ə avtomatik yayım
 CNAME, README.md            kökdə, toxunulmur
 CLAUDE.md                   Claude üçün qısa qaydalar
 START-LOCAL.bat             iki klik: paketlər + server + brauzer
@@ -18,7 +19,7 @@ code/                       saytın kodu (URL kökü "/")
   js/config.js              CONTACT_ENDPOINT
   js/contact-validation.js  form qaydaları (brauzer + server ortaq)
   content/*.json            oyunlar, komanda, About mətni
-  backend/                  dev-server.js, contact-handler.js, test-contact.js (kənardan açılmır)
+  backend/                  dev-server.js, contact-handler.js, test-contact.js, build.js (kənardan açılmır, sayta düşmür)
   privacy-policy/ terms-of-service/ cookies-policy/  hüquqi səhifələr (qaralama)
   404.html, sitemap.xml, robots.txt
 docs/                       incəsənət (URL: /images, /fonts, /video)
@@ -28,6 +29,7 @@ docs/                       incəsənət (URL: /images, /fonts, /video)
 resource/                   istifadəçinin materialları (yalnız oxumaq; git-dədir, 116MB orijinal video xaric)
 md-files/                   sənədlər
 local-data/                 dry-run mesajları (gitignore)
+dist/                       yığılmış canlı sayt (gitignore; build.js yaradır)
 ```
 
 ## resource/ siyahısı (2026-11-27)
@@ -48,8 +50,11 @@ Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fon
 ## Həll olunanlar (2026-11-27)
 Steam linki; adlar EN/AZ; Gill Sans əvəzinə Saira Extra Condensed (başlıq) + Oswald (menyu); düymələr olduğu kimi qalır; lazımsız fayllar silindi; About AZ tərcüməsi təsdiqləndi; resource/ commit olundu; LinkedIn əlavə olundu.
 
+## Canlıya çıxış (2026-11-27)
+Domen artıq GitHub Pages-ə bağlıdır. Yayım GitHub Actions ilədir (`md-back/deploy-notes.md`). Form canlıda e-poçt proqramını açır (istifadəçi seçimi). İlk push `main` üçün force push (tarixçə yenidən yazılıb).
+
 ## Açıq suallar istifadəçiyə
-1. Canlı form xidməti seçimi (`md-back/deploy-notes.md`).
+1. Gələcəkdə form xidməti qoşulsunmu (indi mailto).
 
 ## Dizayndan əvvəlki vəziyyət (2026-11-26, commit d35aa74)
 - Stack: statik `index.html` + `css/style.css` + `js/script.js`, Font Awesome (lokal), Poppins (Google Fonts CDN), particles.js (jsdelivr CDN, yüklənirdi amma heç vaxt işə salınmırdı). `package-lock.json` boş idi. Hosting: GitHub Pages (`CNAME`).

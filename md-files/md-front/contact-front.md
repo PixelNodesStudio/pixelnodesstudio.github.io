@@ -1,5 +1,5 @@
 # Contact (görünüş və brauzer tərəfi)
-Son yeniləmə: 2026-11-27, nə dəyişdi: LinkedIn əlavə olundu, düymələr təsdiqləndi
+Son yeniləmə: 2026-11-27, nə dəyişdi: canlıda mailto rejimi
 Əhatə etdiyi fayllar: `code/index.html` (`#contact`), `code/js/main.js` (bölmə 5), `code/js/contact-validation.js`, `code/js/config.js`, `code/css/style.css` (bölmə 14)
 Xülasə: Solda "GET IN TOUCH", qısa mətn, e-poçt, Instagram/Discord; sağda ağ form kartı (Name, Email, Subject, Message, Send). Form səhifəni yeniləmədən göndərir.
 
@@ -7,6 +7,7 @@ Xülasə: Solda "GET IN TOUCH", qısa mətn, e-poçt, Instagram/Discord; sağda 
 - `novalidate` + öz yoxlamamız (`ContactValidation.validate`, serverlə eyni qaydalar): boş/səhv sahədə sahənin altında qırmızı mesaj, `aria-invalid`, ilk səhv sahəyə fokus. Yazmağa başlayanda mesaj silinir.
 - Göndərmə: düymə `disabled` + "Sending…", `fetch(PN_CONFIG.CONTACT_ENDPOINT)` JSON ilə (`name, email, subject, message, website, lang`).
 - Nəticə `role=status aria-live=polite` sahəsində: 200 → uğur + form sıfırlanır; 400 → sahə xətaları; 429 → "çox mesaj"; digər/şəbəkə xətası → üzr + hazır doldurulmuş `mailto:` linki (köhnə saytın mailto funksiyası itməsin deyə).
+- **Canlı saytda** (`CONTACT_ENDPOINT` boş): yoxlamadan sonra ziyarətçinin e-poçt proqramı mesaj hazır şəkildə açılır, status sahəsində izah + e-poçt linki görünür, form sıfırlanmır. Lokalda server rejimi qalır.
 - Honeypot: gizli `website` sahəsi (`.hp`, `tabindex=-1`, `aria-hidden`).
 - Mesajlar EN/AZ.
 

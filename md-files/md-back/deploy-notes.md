@@ -1,32 +1,27 @@
-# Canlıya çıxış planı (YALNIZ PLAN — icra olunmur)
-Son yeniləmə: 2026-11-27, nə dəyişdi: tarixçə yenidən yazıldı: force push lazımdır
-Əhatə etdiyi fayllar: `CNAME`, `code/`, `docs/`, `code/js/config.js`
-Xülasə: Yeni saytı canlıya çıxarmaq üçün iki məsələ həll olunmalıdır: (1) faylların düzülüşü, (2) əlaqə formasının canlıda işləməsi. Bunu istifadəçi deyəndə edəcəyik. Push və deploy yalnız istifadəçinin icazəsi ilə.
+# Canlıya çıxış (yayım)
+Son yeniləmə: 2026-11-27, nə dəyişdi: GitHub Actions ilə yayım quruldu; form canlıda e-poçt rejimində
+Əhatə etdiyi fayllar: `.github/workflows/deploy.yml`, `code/backend/build.js`, `code/js/config.js`, `CNAME`
+Xülasə: Sayt GitHub Pages-də işləyir, domen (www.pixelnodesgames.com) artıq ona bağlıdır. Hər dəfə `main` branch-ına push olunanda GitHub saytı özü yığıb yayımlayır. Push yalnız istifadəçinin açıq icazəsi ilə.
 
-## Mühüm xəbərdarlıq
-`CNAME` faylı saytın **GitHub Pages**-də olduğunu göstərir. GitHub Pages `index.html`-i repo kökündə axtarır. İndi isə sayt `code/` qovluğundadır, şəkillər `docs/`-dadır. **Bu branch-ı olduğu kimi push etsək canlı sayt sınar** (boş səhifə və ya 404). Ona görə əvvəl "yayım addımı" lazımdır.
+## Necə işləyir
+1. `main`-ə push → GitHub Actions "Deploy site to GitHub Pages" işə düşür.
+2. Addımlar: form testi (`test-contact.js`) → `node code/backend/build.js` → `dist/` → Pages-ə yükləmə → yayım.
+3. `build.js`: `code/` (backend-siz) → `dist/`, `docs/images|fonts|video` → `dist/images|fonts|video`, `CNAME` + `.nojekyll`, və `dist/js/config.js`-də `CONTACT_ENDPOINT: ''` (form canlıda e-poçt proqramını açır).
+4. `resource/`, `md-files/`, `code/backend/` sayta düşmür.
+Lokal yoxlama: `npm run build`, sonra `dist/` qovluğunu istənilən statik serverlə aç.
 
-## 0. Tarixçə yenidən yazılıb (2026-11-27) — push zamanı diqqət
-Biletlər bütün git tarixçəsindən silindiyi üçün lokal `main` və `redesign/2026-11` GitHub-dakı versiyadan ayrılıb.
-- `main`-də **"Pull origin" BASMA** — köhnə tarixçəni (biletlərlə) geri qaytarar.
-- `main` üçün **force push** lazımdır (GitHub Desktop: Repository menyusu → "Force push origin"). `main`-in məzmunu dəyişməyib (yalnız biletlər çıxıb) → canlı sayt sınmır.
-- `redesign/2026-11` yeni branch kimi "Publish branch" ilə göndərilir (canlı sayt `main`-dən işləyir, ona təsir etmir).
-- Komandada kimsə repo-nu klonlayıbsa, yenidən klonlamalıdır. Fork-larda köhnə nüsxə qala bilər; GitHub-da köhnə commit-lər kodla bir müddət açıla bilər — tam silinmə üçün GitHub Support-a müraciət etmək olar.
-- Ehtiyat nüsxə (bundle, biletlər daxil) Claude-un müvəqqəti qovluğundadır; push uğurlu olandan sonra lazım deyil.
+## Bir dəfəlik GitHub ayarı (istifadəçi edir)
+Repo → Settings → Pages → "Build and deployment" → Source: **GitHub Actions**. "Custom domain" sahəsində `www.pixelnodesgames.com` qalmalıdır, "Enforce HTTPS" işarəli olsun.
+Diqqət: Source hələ "Deploy from a branch" ikən yeni `main` push olunsa, sayt sınar (kökdə `index.html` yoxdur). Ona görə əvvəl ayar, sonra push.
 
-## 1. Yayım addımı (faylların birləşdirilməsi)
-Canlı saytda URL-lər belə olmalıdır: `/` → `code/`, `/images` → `docs/images`, `/fonts` → `docs/fonts`, `/video` → `docs/video`. Variantlar:
-- **A. GitHub Actions ilə avtomatik yığım (tövsiyə).** Hər push-da GitHub özü `code/` + `docs/images|fonts|video` + `CNAME`-i bir `dist/` qovluğuna yığıb Pages-ə qoyur. Pulsuz. Bir dəfə Pages ayarında "Source: GitHub Actions" seçmək lazımdır. Risk: az; ilk dəfə 10-15 dəqiqəlik qurulum.
-- **B. Əl ilə yığım skripti.** Lokal `npm run build` `dist/` yaradır, onu ayrıca `gh-pages` branch-ına qoyuruq. Pulsuz, amma hər dəfə əl ilə.
-- **C. Hosting dəyişmək (Netlify/Cloudflare Pages).** Qovluq yönləndirmələri və form/serverless dəstəyi var. Pulsuz planları var, amma yeni hesab və domen DNS dəyişikliyi lazımdır.
-Diqqət: `.nojekyll` faylı lazım ola bilər; `resource/` və `md-files/` sayta yüklənməməlidir.
+## Tarixçə yenidən yazılıb (2026-11-27)
+Biletlər tarixçədən silindiyi üçün ilk push `main` üçün **force push** olmalıdır (`git push --force-with-lease origin main`). Sonrakı push-lar adi olacaq. Komandada repo-nu klonlayanlar yenidən klonlamalıdır.
 
-## 2. Əlaqə formu canlıda
-GitHub Pages server kodu işlətmir. `config.js` → `CONTACT_ENDPOINT` canlıda xarici ünvana dəyişməlidir. Hazırda xidmət olmasa form xəta verir və istifadəçiyə hazır e-poçt linki göstərir (sayt sınmır).
-- **A. Hazır form xidməti (Formspree, Web3Forms, Getform və s.)** — ən sadəsi: 10-15 dəqiqəlik qurulum, pulsuz planda ayda məhdud mesaj (adətən 50-250), hesab lazımdır. Mesajları xidmət saxlayır → Privacy Policy-də adı yazılmalıdır. Honeypot dəstəklənir. **Tövsiyə: başlanğıc üçün bu.**
-- **B. Öz serverless funksiyamız (Cloudflare Workers / Netlify Functions / Vercel)** — `contact-handler.js` olduğu kimi işlənir, tam nəzarət, rate limit; e-poçt üçün SMTP və ya e-poçt API (məs. Resend). Pulsuz planlar kifayətdir, qurulum 1-2 saat, hesab + açar lazımdır.
-- **C. Yalnız mailto** — heç bir xidmət yox, form e-poçt proqramını açır (köhnə sayt kimi). Pulsuz, amma istifadəçi təcrübəsi zəif.
-Hər seçim A3-ə görə istifadəçi ilə razılaşdırılmalıdır.
+## Əlaqə formu canlıda
+İstifadəçi seçimi (2026-11-27): **hələlik e-poçt proqramı açılsın** (mailto). Sayt serversiz işləyir; mesaj ziyarətçinin öz e-poçt hesabından gedir. Privacy Policy buna uyğun yazılıb.
+Sonra xidmət qoşmaq istəsək:
+- **A. Hazır form xidməti (Web3Forms, Formspree)** — 10-15 dəqiqə, pulsuz planda ayda məhdud mesaj, istifadəçi hesab/açar alır. Sonra `build.js`-də `LIVE_CONTACT_ENDPOINT` (və ya workflow-da env) və form göndərmə formatı uyğunlaşdırılır, Privacy Policy-də xidmət adı yazılır.
+- **B. Öz serverless funksiyamız** — `contact-handler.js` təkrar istifadə olunur, 1-2 saat, hesab lazımdır.
 
-## 3. Yayımdan əvvəl yoxlama siyahısı
-Hüquqi mətnlər hüquqşünasdan keçib (istəyə görə); `resource/` 116MB videosu repoya düşmür (`.gitignore`); silinmiş biletlərin git tarixçəsində qalması barədə qərar; `resource/` və `md-files/` sayta yüklənmir; Lighthouse ölçülüb; canlı form test olunub; `CNAME` dəyişməyib.
+## Yoxlama siyahısı (hər böyük yayımdan əvvəl)
+`npm test` keçir; `npm run build` xətasız; `dist/` statik serverdə açılır; `CNAME` dəyişməyib; böyük fayllar <25MB; sirr yoxdur. Yayımdan sonra: canlı saytda ana səhifə, video, hüquqi səhifələr, EN/AZ.

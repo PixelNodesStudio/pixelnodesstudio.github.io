@@ -1,5 +1,5 @@
 # HOW TO RUN (saytı öz kompüterində açmaq)
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: build əmri
 Əhatə etdiyi fayllar: `START-LOCAL.bat`, `package.json`, `code/backend/dev-server.js`
 Xülasə: Saytı açmaq üçün bir faylı iki dəfə klikləmək kifayətdir. Sayt yalnız sənin kompüterində açılır, internetə heç nə getmir.
 
@@ -27,4 +27,4 @@ Sayt oyunları, komandanı və About mətnini ayrıca fayllardan oxuyur. Brauzer
 - Əlaqə formu lokalda real e-poçt GÖNDƏRMİR. Mesajlar `local-data/messages.log` faylına yazılır (yoxlamaq üçün).
 
 ## Claude üçün texniki qeyd
-`npm run dev` = `node code/backend/dev-server.js` (127.0.0.1:3000). `npm test` = form məntiqinin testi. `OPEN_BROWSER=1` brauzeri açır. Port `PORT` dəyişəni ilə dəyişir.
+`npm run dev` = `node code/backend/dev-server.js` (127.0.0.1:3000). `npm test` = form məntiqinin testi. `npm run build` = canlı sayt nüsxəsi `dist/`-ə (bax `md-back/deploy-notes.md`). `OPEN_BROWSER=1` brauzeri açır. Port `PORT` dəyişəni ilə dəyişir.

@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələrin tərcüməsi
+Son yeniləmə: 2026-11-27, nə dəyişdi: canlıya çıxış qərarları
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -35,6 +35,13 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 |---|---|---|
 | Hüquqi səhifələr AZ-a keçmirdi, ingiliscə başlıqlarda "İ" çıxırdı | Ya ingiliscə qalsın (I ilə), ya da tam düzgün tərcümə olunsun | Tam tərcümə olundu (rəsmi "siz" müraciəti); hər dilin öz bloku və `lang`-ı var |
 
+## İstifadəçinin cavabları (2026-11-27, canlıya çıxış)
+| Sual | Cavab | Nəticə |
+|---|---|---|
+| Yayım yolu | GitHub özü yığsın | `.github/workflows/deploy.yml` + `code/backend/build.js`; istifadəçi Pages Source-u "GitHub Actions" edir |
+| Canlı form | Hələlik e-poçt proqramı açılsın | `build.js` canlı `config.js`-də `CONTACT_ENDPOINT: ''` edir → mailto; lokalda `/api/contact` qalır |
+| Push kim etsin | Claude etsin, istifadəçi izləsin | Bu yayım üçün push-a açıq icazə (A1 istisnası, yalnız bu tapşırıq üçün) |
+
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).
 - **Dil seçimi (EN/AZ)** saxlanıldı, menyunun sağ ucunda kiçik. Seçim brauzerdə yadda qalır (`pn-lang`). PDF-də yox idi.
@@ -56,4 +63,7 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 - **Xətalı köhnə linklər** (Nurlan GitHub, Nijat LinkedIn) düzəldildi.
 - **Köhnə Font Awesome faylları** 2026-11-27-də istifadəçinin icazəsi ilə silindi.
 - **Hüquqi şirkət adı** "Pixelnodes Studio" MMC olaraq qaldı (ilk tapşırıqda belə verilmişdi, bitişikdir; qeydiyyatdakı yazılış fərqlidirsə, istifadəçi deyəcək).
+- **Canlı/lokal fərqi build zamanı**: `config.js` hostname-ə baxmır; `build.js` canlı nüsxəni dəyişir. Belə yığılmış sayt lokalda da canlıdakı kimi işləyir (sınamaq asandır).
+- **Mailto rejimində form sıfırlanmır**: e-poçt proqramı açılmasa, yazılan mətn itməsin.
+- **Privacy Policy** mailto rejiminə uyğunlaşdırıldı (serverin IP ilə limit cümləsi canlıda doğru olmadığı üçün çıxarıldı, şərhdə saxlanıldı).
 - **Brend qoruması niyə span ilə**: `lang="az"`-da CSS `uppercase` "i"-ni "İ" edir (AZ sözlər üçün düzgün). Bütün elementi `lang="en"` etmək AZ sözləri pozardı, ona görə yalnız ad sarılır.

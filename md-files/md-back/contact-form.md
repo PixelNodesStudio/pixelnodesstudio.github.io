@@ -1,5 +1,5 @@
 # Contact form (server tərəfi)
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: canlıda mailto
 Əhatə etdiyi fayllar: `code/backend/contact-handler.js`, `code/backend/dev-server.js`, `code/js/contact-validation.js`, `code/backend/test-contact.js`, `.env.example`
 Xülasə: Form mesajı lokal serverə gedir. Default rejimdə heç bir e-poçt getmir, mesaj yalnız `local-data/messages.log` faylına yazılır. Real göndərmə yalnız istifadəçi `.env` faylını doldurub istəsə.
 
@@ -26,4 +26,4 @@ trim; `name` 2-80, `email` ≤254 + format, `subject` 3-120, `message` 10-3000; 
 `npm test` (7 qrup yoxlama, server lazım deyil). Curl ilə yoxlanılıb: düzgün → 200 + log; səhv → 400 + sahə xətaları; honeypot → 200, log yazılmır; 6-cı sorğu → 429; JSON olmayan → 415; 20KB → 413; GET → 405.
 
 ## Canlıda
-GitHub Pages server kodu işlətmir → canlı üçün xarici xidmət lazımdır (bax `deploy-notes.md`). `handleContact` saf funksiyadır, serverless funksiyada təkrar istifadə oluna bilər. Captcha yoxdur (əlavə etməzdən əvvəl istifadəçidən soruş).
+GitHub Pages server kodu işlətmir. İstifadəçi seçimi: hələlik form e-poçt proqramını açır (mailto, `build.js` canlı `config.js`-i belə yazır). Xidmət variantları `deploy-notes.md`-də. `handleContact` saf funksiyadır, serverless funksiyada təkrar istifadə oluna bilər. Captcha yoxdur (əlavə etməzdən əvvəl istifadəçidən soruş).
