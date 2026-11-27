@@ -57,6 +57,38 @@
     return value || '';
   }
 
+  /*
+   * Brand name protection: "PixelNodes" is always written as one word. In Azerbaijani,
+   * CSS text-transform: uppercase turns "i" into "İ" (correct for Azerbaijani words, wrong
+   * for the brand). Wrapping the brand in <span lang="en"> keeps it "PIXELNODES" in capitals.
+   */
+  var BRAND_RE = /PixelNodes/gi;
+  function protectBrand(root) {
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        var p = n.parentNode;
+        if (!p || /^(SCRIPT|STYLE|TEXTAREA|TITLE)$/.test(p.nodeName) || (p.classList && p.classList.contains('brand'))) return NodeFilter.FILTER_REJECT;
+        BRAND_RE.lastIndex = 0;
+        return BRAND_RE.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      }
+    });
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (n) {
+      var frag = document.createDocumentFragment();
+      var text = n.nodeValue;
+      var last = 0;
+      text.replace(BRAND_RE, function (match, offset) {
+        if (offset > last) frag.appendChild(document.createTextNode(text.slice(last, offset)));
+        frag.appendChild(el('span', { class: 'brand', lang: 'en', text: match }));
+        last = offset + match.length;
+        return match;
+      });
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      n.parentNode.replaceChild(frag, n);
+    });
+  }
+
   function applyLanguage() {
     document.documentElement.lang = lang;
     $all('[data-en][data-az]').forEach(function (node) {
@@ -70,6 +102,7 @@
       node.classList.toggle('is-current', node.getAttribute('data-lang-code') === lang);
     });
     onLangChange.forEach(function (fn) { fn(); });
+    protectBrand(document.body);
   }
 
   $all('[data-lang-toggle]').forEach(function (btn) {
@@ -219,6 +252,7 @@
     renderWishlist();
     renderTeam();
     renderAbout();
+    protectBrand(document.body);
   }
   onLangChange.push(renderAll);
 
