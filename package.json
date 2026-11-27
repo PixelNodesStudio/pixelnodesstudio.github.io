@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node code/backend/dev-server.js",
     "start": "node code/backend/dev-server.js",
-    "test": "node code/backend/test-contact.js"
+    "test": "node code/backend/test-contact.js",
+    "build": "node code/backend/build.js"
   },
   "engines": {
     "node": ">=18"

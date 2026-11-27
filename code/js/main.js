@@ -554,6 +554,7 @@
         fix: 'Please check the highlighted fields.',
         rate: 'You have sent several messages in a short time. Please try again later.',
         fail: 'Sorry, the message could not be sent right now. You can email us directly at ',
+        mailto: 'Your email app should open with your message ready to send. If it does not open, write to us at ',
         send: 'Send'
       },
       az: {
@@ -562,6 +563,7 @@
         fix: 'Zəhmət olmasa qeyd olunan sahələri yoxla.',
         rate: 'Qısa müddətdə bir neçə mesaj göndərmisən. Bir az sonra yenidən yoxla.',
         fail: 'Bağışla, mesajı indi göndərmək alınmadı. Bizə birbaşa yaza bilərsən: ',
+        mailto: 'E-poçt proqramın mesajın hazır şəkildə açılmalıdır, sadəcə göndər. Açılmasa, bizə bu ünvana yaz: ',
         send: 'Göndər'
       }
     };
@@ -613,6 +615,15 @@
         setStatus('error', T[lang].fix);
         var first = FIELDS.filter(function (n) { return check.errors[n]; })[0];
         if (first) field(first).focus();
+        return;
+      }
+
+      // Live site without a form service (CONTACT_ENDPOINT empty): open the visitor's email app,
+      // like the old site did. The text stays in the form in case the app does not open.
+      if (!CONFIG.CONTACT_ENDPOINT) {
+        if (v.website) return; // honeypot
+        setStatus('success', T[lang].mailto, mailtoFor(v));
+        window.location.href = mailtoFor(v);
         return;
       }
 
