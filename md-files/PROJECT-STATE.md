@@ -1,5 +1,5 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-27, nə dəyişdi: canlıya çıxış hazırlığı: GitHub Actions + build.js, form canlıda mailto
+Son yeniləmə: 2026-11-27, nə dəyişdi: sayt canlıdadır (GitHub Actions)
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
@@ -51,7 +51,7 @@ Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fon
 Steam linki; adlar EN/AZ; Gill Sans əvəzinə Saira Extra Condensed (başlıq) + Oswald (menyu); düymələr olduğu kimi qalır; lazımsız fayllar silindi; About AZ tərcüməsi təsdiqləndi; resource/ commit olundu; LinkedIn əlavə olundu.
 
 ## Canlıya çıxış (2026-11-27)
-Domen artıq GitHub Pages-ə bağlıdır. Yayım GitHub Actions ilədir (`md-back/deploy-notes.md`). Form canlıda e-poçt proqramını açır (istifadəçi seçimi). İlk push `main` üçün force push (tarixçə yenidən yazılıb).
+**Sayt canlıdadır** (2026-11-27, 18:15): www.pixelnodesgames.com. Pages Source = GitHub Actions (Claude istifadəçinin icazəsi ilə dəyişdi), custom domain toxunulmayıb. `main` force push olundu (tarixçə yenidən yazılmışdı); sonrakı push-lar adi. Form canlıda mailto. Canlı Lighthouse 100/100/100/100. Canlı yoxlama: 60/62 (2 fərq mailto rejimindən), hüquqi səhifələr hamısı keçdi.
 
 ## Açıq suallar istifadəçiyə
 1. Gələcəkdə form xidməti qoşulsunmu (indi mailto).

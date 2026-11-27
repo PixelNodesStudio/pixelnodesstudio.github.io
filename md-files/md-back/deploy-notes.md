@@ -1,5 +1,5 @@
 # Canlıya çıxış (yayım)
-Son yeniləmə: 2026-11-27, nə dəyişdi: GitHub Actions ilə yayım quruldu; form canlıda e-poçt rejimində
+Son yeniləmə: 2026-11-27, nə dəyişdi: ilk canlı yayım edildi
 Əhatə etdiyi fayllar: `.github/workflows/deploy.yml`, `code/backend/build.js`, `code/js/config.js`, `CNAME`
 Xülasə: Sayt GitHub Pages-də işləyir, domen (www.pixelnodesgames.com) artıq ona bağlıdır. Hər dəfə `main` branch-ına push olunanda GitHub saytı özü yığıb yayımlayır. Push yalnız istifadəçinin açıq icazəsi ilə.
 
@@ -14,8 +14,12 @@ Lokal yoxlama: `npm run build`, sonra `dist/` qovluğunu istənilən statik serv
 Repo → Settings → Pages → "Build and deployment" → Source: **GitHub Actions**. "Custom domain" sahəsində `www.pixelnodesgames.com` qalmalıdır, "Enforce HTTPS" işarəli olsun.
 Diqqət: Source hələ "Deploy from a branch" ikən yeni `main` push olunsa, sayt sınar (kökdə `index.html` yoxdur). Ona görə əvvəl ayar, sonra push.
 
-## Tarixçə yenidən yazılıb (2026-11-27)
-Biletlər tarixçədən silindiyi üçün ilk push `main` üçün **force push** olmalıdır (`git push --force-with-lease origin main`). Sonrakı push-lar adi olacaq. Komandada repo-nu klonlayanlar yenidən klonlamalıdır.
+## İlk canlı yayım (2026-11-27) — nə baş verdi
+- `main` force push olundu (biletlər tarixçədən silinmişdi). Sonrakı push-lar adi olacaq. Komandada repo-nu klonlayanlar yenidən klonlamalıdır.
+- Push vaxtı Pages Source hələ "Deploy from a branch" idi: köhnə Jekyll yayımı bizim yayımın üstünə yazdı və ~20 dəqiqə README göründü. Source "GitHub Actions" edildi, workflow "Re-run all jobs" ilə təkrarlandı → sayt düzəldi.
+- Push üçün giriş: Git Credential Manager, cihaz kodu (`git credential-manager github login --device --no-ui`), hesab PixelNodesStudio.
+- Yayımdan sonra bəzi CDN serverləri köhnə səhifəni ~10 dəqiqə saxlaya bilər (max-age 600).
+- Gələcək dərs: Source-u həmişə push-dan ƏVVƏL yoxla (Settings → Pages-də "GitHub Actions" yazılmalıdır).
 
 ## Əlaqə formu canlıda
 İstifadəçi seçimi (2026-11-27): **hələlik e-poçt proqramı açılsın** (mailto). Sayt serversiz işləyir; mesaj ziyarətçinin öz e-poçt hesabından gedir. Privacy Policy buna uyğun yazılıb.
