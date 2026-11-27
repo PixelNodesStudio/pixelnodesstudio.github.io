@@ -1,5 +1,5 @@
 # Design system
-Son yeniləmə: 2026-11-27, nə dəyişdi: Gill Sans çıxdı: başlıqlar Saira Extra Condensed 800, menyu Oswald 400
+Son yeniləmə: 2026-11-27, nə dəyişdi: brend adı qaydası
 Əhatə etdiyi fayllar: `code/css/style.css` (bölmə 1-8, 17-18), `code/css/fonts.css`
 Xülasə: Bütün rənglər, ölçülər və fontlar CSS dəyişənlərindədir. 1920px enində dəyərlər PDF-in piksel ölçülərinə bərabərdir, `clamp()` kiçik ekranlarda kiçildir.
 
@@ -17,6 +17,9 @@ Xülasə: Bütün rənglər, ölçülər və fontlar CSS dəyişənlərindədir.
 
 ## Ölçülər
 `--fs-title` 96px · `--fs-statement` 128px · `--fs-nav` 28px · `--fs-btn` 32px · `--fs-lg` 24px · `--fs-md` 20px · `--fs-sm` 18px (hamısı @1920). `--header-h` clamp(64px, 5.6vw, 108px). `--gutter` clamp(16px, 6.25vw, 120px). `--container` 1470px (kartlar). Radius kart 16px, input 10px.
+
+## Brend adı
+Həmişə "PixelNodes" (bitişik). Böyük hərflə həm EN, həm AZ-da "PIXELNODES" — `protectBrand()` (`main.js`) bunu avtomatik təmin edir; yeni mətndə yalnız bitişik yazmaq kifayətdir.
 
 ## Başlıq üslubu
 `.title` + son söz `<span class="accent">`. Nümunə: `Featured <span class="accent">Games</span>`. About-da istisna: `PIXELNODES` sarı, `TEAM` ağ (PDF).

@@ -1,10 +1,18 @@
 # Canlıya çıxış planı (YALNIZ PLAN — icra olunmur)
-Son yeniləmə: 2026-11-27, nə dəyişdi: yoxlama siyahısı yeniləndi
+Son yeniləmə: 2026-11-27, nə dəyişdi: tarixçə yenidən yazıldı: force push lazımdır
 Əhatə etdiyi fayllar: `CNAME`, `code/`, `docs/`, `code/js/config.js`
 Xülasə: Yeni saytı canlıya çıxarmaq üçün iki məsələ həll olunmalıdır: (1) faylların düzülüşü, (2) əlaqə formasının canlıda işləməsi. Bunu istifadəçi deyəndə edəcəyik. Push və deploy yalnız istifadəçinin icazəsi ilə.
 
 ## Mühüm xəbərdarlıq
 `CNAME` faylı saytın **GitHub Pages**-də olduğunu göstərir. GitHub Pages `index.html`-i repo kökündə axtarır. İndi isə sayt `code/` qovluğundadır, şəkillər `docs/`-dadır. **Bu branch-ı olduğu kimi push etsək canlı sayt sınar** (boş səhifə və ya 404). Ona görə əvvəl "yayım addımı" lazımdır.
+
+## 0. Tarixçə yenidən yazılıb (2026-11-27) — push zamanı diqqət
+Biletlər bütün git tarixçəsindən silindiyi üçün lokal `main` və `redesign/2026-11` GitHub-dakı versiyadan ayrılıb.
+- `main`-də **"Pull origin" BASMA** — köhnə tarixçəni (biletlərlə) geri qaytarar.
+- `main` üçün **force push** lazımdır (GitHub Desktop: Repository menyusu → "Force push origin"). `main`-in məzmunu dəyişməyib (yalnız biletlər çıxıb) → canlı sayt sınmır.
+- `redesign/2026-11` yeni branch kimi "Publish branch" ilə göndərilir (canlı sayt `main`-dən işləyir, ona təsir etmir).
+- Komandada kimsə repo-nu klonlayıbsa, yenidən klonlamalıdır. Fork-larda köhnə nüsxə qala bilər; GitHub-da köhnə commit-lər kodla bir müddət açıla bilər — tam silinmə üçün GitHub Support-a müraciət etmək olar.
+- Ehtiyat nüsxə (bundle, biletlər daxil) Claude-un müvəqqəti qovluğundadır; push uğurlu olandan sonra lazım deyil.
 
 ## 1. Yayım addımı (faylların birləşdirilməsi)
 Canlı saytda URL-lər belə olmalıdır: `/` → `code/`, `/images` → `docs/images`, `/fonts` → `docs/fonts`, `/video` → `docs/video`. Variantlar:

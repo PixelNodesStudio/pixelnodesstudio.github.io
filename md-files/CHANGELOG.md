@@ -3,6 +3,8 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-11-27 — Bilet PDF-ləri bütün lokal git tarixçəsindən silindi (`main` + `redesign/2026-11` yenidən yazıldı, commit kodları dəyişdi); GitHub üçün force push lazımdır — git tarixçəsi
+- 2026-11-27 — "Pixel Nodes" → "PixelNodes"; AZ böyük hərfdə "PIXELNODES" (brend `<span lang="en">` ilə qorunur) — `code/content/about.json`, `code/index.html`, `code/js/main.js`
 - 2026-11-27 — resource/ commit olundu (116MB orijinal xaric) — `resource/`
 - 2026-11-27 — Silindi: köhnə istifadəsiz şəkillər, bilet PDF-ləri, `images/profile/` (surətlər `team/`-da), Font Awesome, Oswald 700, `hero-poster.webp` dublikatı — `docs/`, `code/css/all.min.css`
 - 2026-11-27 — Hüquqi səhifələrdə görünən şablon cümlələri silindi (TODO şərhdə qalır) — `code/privacy-policy/`, `code/terms-of-service/`

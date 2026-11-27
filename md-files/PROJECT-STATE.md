@@ -1,5 +1,5 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-27, nə dəyişdi: Steam linki, EN/AZ adlar, Saira/Oswald fontları, LinkedIn, təmizlik, resource/ commit olundu
+Son yeniləmə: 2026-11-27, nə dəyişdi: PixelNodes yazılışı; biletlər git tarixçəsindən silindi (lokal)
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
@@ -43,13 +43,13 @@ Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fon
 - Komanda portretləri 855x779 (kvadrat deyil), constellation 625x556, CK loqosu 562px — ekranda yaxşıdır, retina üçün böyük versiya yaxşı olardı.
 - Poster kadrında oyunun siçan oxu görünür. WebM video yoxdur.
 - Safari/iOS və Firefox real cihazda yoxlanmayıb (yalnız Edge/Chromium).
-- Silinmiş fayllar (biletlər daxil) git tarixçəsində qalır; tarixçədən tam silmək üçün tarixçəni yenidən yazmaq və force push lazımdır (A3 — istifadəçi ilə danışılmalı).
+- **Biletlər git tarixçəsindən lokal silindi** (2026-11-27, istifadəçinin istəyi ilə, `main` və `redesign/2026-11` yenidən yazıldı). GitHub-dakı `origin/main`-də hələ var: istifadəçi `main`-i **force push** etməlidir (bax `md-back/deploy-notes.md`). Fork-larda/klonlarda köhnə nüsxə qala bilər.
 
 ## Həll olunanlar (2026-11-27)
 Steam linki; adlar EN/AZ; Gill Sans əvəzinə Saira Extra Condensed (başlıq) + Oswald (menyu); düymələr olduğu kimi qalır; lazımsız fayllar silindi; About AZ tərcüməsi təsdiqləndi; resource/ commit olundu; LinkedIn əlavə olundu.
 
 ## Açıq suallar istifadəçiyə
-1. Canlı form xidməti seçimi (`md-back/deploy-notes.md`). 2. Silinmiş biletlərin git tarixçəsindən də silinməsi lazımdırmı.
+1. Canlı form xidməti seçimi (`md-back/deploy-notes.md`).
 
 ## Dizayndan əvvəlki vəziyyət (2026-11-26, commit d35aa74)
 - Stack: statik `index.html` + `css/style.css` + `js/script.js`, Font Awesome (lokal), Poppins (Google Fonts CDN), particles.js (jsdelivr CDN, yüklənirdi amma heç vaxt işə salınmırdı). `package-lock.json` boş idi. Hosting: GitHub Pages (`CNAME`).

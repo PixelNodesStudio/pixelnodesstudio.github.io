@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-11-27, nə dəyişdi: istifadəçinin 2026-11-27 cavabları
+Son yeniləmə: 2026-11-27, nə dəyişdi: PixelNodes yazılışı, tarixçə təmizliyi
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -24,6 +24,12 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 | resource/ | GitHub-a əlavə et, 116MB lazım deyil | commit olundu, 116MB `.gitignore`-da |
 | LinkedIn | E-poçtun altına əlavə et (köhnə saytdakı kimi) | Contact-da ikinci sətir |
 
+## İstifadəçinin cavabları (2026-11-27, ikinci tur)
+| Mövzu | Cavab | Nəticə |
+|---|---|---|
+| Brend adı | Hər yerdə bitişik "PixelNodes"; böyük hərflə AZ-da da "PIXELNODES" (İ yox) | Mətnlər düzəldi; JS `protectBrand()` adı `<span lang="en" class="brand">` ilə qoruyur |
+| Biletlər | Git tarixçəsindən sil | `git filter-branch` ilə `main` + `redesign/2026-11` yenidən yazıldı; ehtiyat bundle müvəqqəti qovluqda |
+
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).
 - **Dil seçimi (EN/AZ)** saxlanıldı, menyunun sağ ucunda kiçik. Seçim brauzerdə yadda qalır (`pn-lang`). PDF-də yox idi.
@@ -44,3 +50,5 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 - **Cookie banner yoxdur**: sayt cookie, analitika, üçüncü tərəf skripti işlətmir (Google Fonts və particles.js CDN çıxarıldı).
 - **Xətalı köhnə linklər** (Nurlan GitHub, Nijat LinkedIn) düzəldildi.
 - **Köhnə Font Awesome faylları** 2026-11-27-də istifadəçinin icazəsi ilə silindi.
+- **Hüquqi şirkət adı** "Pixelnodes Studio" MMC olaraq qaldı (ilk tapşırıqda belə verilmişdi, bitişikdir; qeydiyyatdakı yazılış fərqlidirsə, istifadəçi deyəcək).
+- **Brend qoruması niyə span ilə**: `lang="az"`-da CSS `uppercase` "i"-ni "İ" edir (AZ sözlər üçün düzgün). Bütün elementi `lang="en"` etmək AZ sözləri pozardı, ona görə yalnız ad sarılır.
