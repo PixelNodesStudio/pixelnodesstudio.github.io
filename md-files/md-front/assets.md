@@ -1,5 +1,5 @@
 # Assets
-Son yeniləmə: 2026-11-27, nə dəyişdi: yeni fontlar, silinən fayllar
+Son yeniləmə: 2026-11-27, nə dəyişdi: favicon dəsti (kök favicon.ico, 96, 192)
 Əhatə etdiyi fayllar: `docs/images/`, `docs/fonts/`, `docs/video/`, `resource/` (yalnız oxumaq)
 Xülasə: Saytın işlətdiyi hər şəkil, font və video; haradan gəldiyi və vəziyyəti. `resource/`-dakı orijinallara toxunulmayıb, surətlər `docs/`-dadır.
 
@@ -8,7 +8,8 @@ Xülasə: Saytın işlətdiyi hər şəkil, font və video; haradan gəldiyi və
 |---|---|---|
 | images/brand/pixelnodes-logo.png (512) | resource/favicon-512x512.png | var |
 | images/brand/pixelnodes-logo-160.png | yuxarıdakından kiçildilib | var (header/footer) |
-| images/brand/favicon.ico (48), favicon-32.png | favicon-512x512.png-dən | var |
+| `code/favicon.ico` (kök, /favicon.ico) + images/brand/favicon.ico — 16/32/48 bir faylda | favicon-512x512.png-dən | var (Google ilk olaraq /favicon.ico axtarır) |
+| images/brand/favicon-32.png, favicon-96.png, favicon-192.png | favicon-512x512.png-dən | var (Google 48-in qatı ölçü tövsiyə edir) |
 | images/brand/apple-touch-icon.png (180) | resource/favicon-180x180.png | var |
 | images/brand/og-image.jpg (1200x630) | ck-video-part-1.mp4, 9-cu saniyə | var (ixtiyari) |
 | images/home/constellation.png (625x556) | resource/big-pixel-nodes-constellation.png | var, tələbdən kiçik (min 1040x920) |

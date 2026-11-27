@@ -3,6 +3,7 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-11-27 — Favicon: kökdə /favicon.ico (16/32/48), 96 və 192px PNG, bütün səhifələrdə link-lər; Google axtarışındakı köhnə ikonun yenilənməsi üçün — `code/favicon.ico`, `docs/images/brand/`, `code/index.html`, hüquqi səhifələr, `code/404.html`
 - 2026-11-27 — **Sayt canlıya çıxdı**: `main` force push, Pages Source → GitHub Actions, workflow uğurlu; canlı Lighthouse 100×4 — GitHub
 - 2026-11-27 — Canlıya çıxış hazırlığı: `build.js` (code/+docs/ → dist/), GitHub Actions yayımı, `npm run build`; canlı form mailto rejimi; Privacy Policy formun real işləməsinə uyğunlaşdı — `.github/workflows/deploy.yml`, `code/backend/build.js`, `code/js/config.js`, `code/js/main.js`, `code/privacy-policy/`, `package.json`
 - 2026-11-27 — Hüquqi səhifələr Azərbaycan dilinə tərcümə olundu (EN/AZ blokları, səhifə başlığı da dəyişir); 404 başlığı tərcümə olundu; EN-də "İ" problemi aradan qalxdı — `code/privacy-policy/`, `code/terms-of-service/`, `code/cookies-policy/`, `code/404.html`, `code/js/main.js`
