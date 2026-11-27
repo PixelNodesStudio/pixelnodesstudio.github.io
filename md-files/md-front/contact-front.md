@@ -1,5 +1,5 @@
 # Contact (görünüş və brauzer tərəfi)
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: LinkedIn əlavə olundu, düymələr təsdiqləndi
 Əhatə etdiyi fayllar: `code/index.html` (`#contact`), `code/js/main.js` (bölmə 5), `code/js/contact-validation.js`, `code/js/config.js`, `code/css/style.css` (bölmə 14)
 Xülasə: Solda "GET IN TOUCH", qısa mətn, e-poçt, Instagram/Discord; sağda ağ form kartı (Name, Email, Subject, Message, Send). Form səhifəni yeniləmədən göndərir.
 
@@ -12,10 +12,10 @@ Xülasə: Solda "GET IN TOUCH", qısa mətn, e-poçt, Instagram/Discord; sağda 
 
 ## Görünüş
 Kart: ağ, radius 16, yuxarıda daxili boz kölgə (PDF). Etiketlər #333 600; inputlar 62px, 1px #c9c9c9, radius 10; fokusda sarı çərçivə + halo. Send: `.btn--on-light` (tünd-boz çərçivə, hover sarı fon + qara yazı, qalxma yox).
-Sol: e-poçt ikonu + "Email" + ünvan (`mailto:`), "Follow us" + 50px ikon düymələr.
+Sol: e-poçt ikonu + "Email" + ünvan (`mailto:`); altında LinkedIn ikonu + "LinkedIn" + linkedin.com/company/pixelnodes (yeni tab); "Follow us" + 50px ikon düymələr. 1023px-dən aşağı tək sütun (ünvanlar bölünməsin).
 
-## TODO(user-snippet)
-`resource/send-button.html`, `instagram-button.html`, `discord-button.html` gəlməyib → müvəqqəti versiyalar. Gələndə strukturu olduğu kimi götür, yalnız 4.1-4.3 qaydalarını (kursor, hover, fokus, currentColor) üstünə tətbiq et.
+## Düymələr
+Send, Instagram, Discord düymələri bizim versiyadır; istifadəçi 2026-11-27-də "elə belə qalsın" dedi (düymə faylları gözlənilmir).
 
 ## Tez dəyişiklik üçün
-E-poçt ünvanı → `index.html` (mailto) + `config.js` (`CONTACT_EMAIL`). Göndərmə ünvanı → `config.js` (`CONTACT_ENDPOINT`). Qaydalar → `contact-validation.js` (`LIMITS`).
+E-poçt ünvanı → `index.html` (mailto) + `config.js` (`CONTACT_EMAIL`). LinkedIn → `index.html`, `.contact__list` ikinci `li`. Göndərmə ünvanı → `config.js` (`CONTACT_ENDPOINT`). Qaydalar → `contact-validation.js` (`LIMITS`).

@@ -1,5 +1,5 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-26, nə dəyişdi: redesign tətbiq olundu (branch `redesign/2026-11`)
+Son yeniləmə: 2026-11-27, nə dəyişdi: Steam linki, EN/AZ adlar, Saira/Oswald fontları, LinkedIn, təmizlik, resource/ commit olundu
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
@@ -14,7 +14,6 @@ package.json / -lock        npm (yalnız nodemailer asılılığı)
 code/                       saytın kodu (URL kökü "/")
   index.html                ana səhifə
   css/style.css, fonts.css  dizayn + font bəyannamələri
-  css/all.min.css           köhnə Font Awesome (artıq istifadə olunmur, silinməyib)
   js/main.js                bütün davranış
   js/config.js              CONTACT_ENDPOINT
   js/contact-validation.js  form qaydaları (brauzer + server ortaq)
@@ -23,36 +22,34 @@ code/                       saytın kodu (URL kökü "/")
   privacy-policy/ terms-of-service/ cookies-policy/  hüquqi səhifələr (qaralama)
   404.html, sitemap.xml, robots.txt
 docs/                       incəsənət (URL: /images, /fonts, /video)
-  images/ (köhnə şəkillər + brand/ home/ team/ games/card-kingdom/)
-  fonts/ (köhnə fa-*, inter/, oswald/)
+  images/ (brand/ home/ team/ games/ + işlənən köhnə oyun örtükləri)
+  fonts/ (saira-extra-condensed/, oswald/, inter/)
   video/card-kingdom/       sıxılmış trailer (2 hissə x 1080p/720p)
-resource/                   istifadəçinin materialları (yalnız oxumaq; git-də deyil)
+resource/                   istifadəçinin materialları (yalnız oxumaq; git-dədir, 116MB orijinal video xaric)
 md-files/                   sənədlər
 local-data/                 dry-run mesajları (gitignore)
 ```
 
-## resource/ siyahısı (2026-11-26)
-pixel-nodes-website.pdf (dizayn), big-pixel-nodes-constellation.png, card-kingdom-header-capsule.webp, card-kingdom-text-and-crown.png, favicon-180x180.png, favicon-512x512.png, ck-video-part-1.mp4 (44MB), ck-video-part-2.mp4 (35MB), ck-trailer-20.11.2026-5.mp4 (116MB, `.gitignore`-da). **Yoxdur:** send-button.html, instagram-button.html, discord-button.html, Gill Sans font faylları.
+## resource/ siyahısı (2026-11-27)
+pixel-nodes-website.pdf (dizayn), big-pixel-nodes-constellation.png, card-kingdom-header-capsule.webp, card-kingdom-text-and-crown.png, favicon-180x180.png, favicon-512x512.png, ck-video-part-1.mp4 (44MB), ck-video-part-2.mp4 (35MB), Saira_Extra_Condensed/ (+zip), Oswald/ (+zip), ck-trailer-20.11.2026-5.mp4 (116MB, `.gitignore`-da, commit olunmur). Düymə faylları yoxdur — istifadəçi indiki düymələri təsdiqlədi.
 
 ## Hazırkı vəziyyət
 Hazır: header (sabit, sarı indikator, scroll-spy, mobil menyu, EN/AZ), Home, Card Kingdom video hero, Featured Games (JSON-dan, CK birinci), About + komanda (JSON-dan, gizlət/göstər), Contact (validasiya, dry-run backend, honeypot, rate limit), footer, 3 hüquqi səhifə, 404, SEO meta, sitemap, robots, kursor düzəlişi.
-Yoxlanıb: 58 avtomatik brauzer yoxlaması + 7 backend testi + curl testləri; START-LOCAL.bat sıfırdan; Lighthouse mobil 91/100/100/100 (bax `reports/2026-11-26_2046_yekun-redesign.md`).
+Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fontlar, LinkedIn daxil) + 7 backend testi; Lighthouse mobil 92/100/100/100. Əvvəlki: curl testləri, START-LOCAL.bat sıfırdan (bax `reports/`).
 
-## Placeholder / çatışmayanlar (gizlətmə!)
-- TODO(steam-url): Card Kingdom Steam ünvanı yoxdur → "Wishlist now!" və CK kartında "Learn more" deaktivdir. Yer: `code/content/games.json` → `steamUrl`.
-- TODO(asset): Gill Sans MT veb-font faylları yoxdur. Gill Sans quraşdırılmış kompüterdə (bu PC-də var, Office ilə gəlir) düzgün görünür, digərlərində Oswald ehtiyat fontu. Lisenziya yoxlanmalıdır.
-- TODO(user-snippet): Send, Instagram, Discord düymələri müvəqqəti versiyadır (istifadəçi faylları gəlməyib).
-- TODO(copy): About AZ tərcüməsi Claude-undur, yoxlanmalıdır. Oyun təsvirlərinin AZ versiyası yoxdur (EN göstərilir). Hüquqi səhifələr yalnız EN.
-- TODO(legal): hüquqi səhifələrdə hüquqşünas qərarı tələb edən bəndlər (bax `md-back/legal-and-cookies.md`).
-- Komanda adlarının yazılışı (Tahir Yaqubov, Qazanfar Seferov, Nijat Aliyev) PDF-dən götürülüb, təsdiq gözləyir.
-- Komanda portretləri 855x779-dur (tələb: kvadrat, min 800x800) — kartda yaxşı görünür, amma yeni versiya istənə bilər.
-- Constellation şəkli 625x556-dır (tələb min 1040x920), CK loqosu 562px endədir (tələb min 1200). Böyük ekranda kifayət edir, retina üçün böyük versiya yaxşı olar.
-- Poster kadrında oyunun siçan oxu görünür (videodan götürülüb). Yazısız ayrıca poster istənə bilər.
-- WebM video versiyası hazırlanmayıb (H.264 MP4 bütün brauzerlərdə işləyir).
+## Placeholder / qalan işlər (gizlətmə!)
+- TODO(legal): hüquqi səhifələrdə hüquqşünas qərarı tələb edən bəndlər yalnız HTML şərhi kimi qalır, saytda görünmür (istifadəçi: "səliqəli olsun, şablon görünməsin").
+- Oyun təsvirlərinin AZ versiyası yoxdur (EN göstərilir). Hüquqi səhifələr yalnız EN.
+- Komanda portretləri 855x779 (kvadrat deyil), constellation 625x556, CK loqosu 562px — ekranda yaxşıdır, retina üçün böyük versiya yaxşı olardı.
+- Poster kadrında oyunun siçan oxu görünür. WebM video yoxdur.
 - Safari/iOS və Firefox real cihazda yoxlanmayıb (yalnız Edge/Chromium).
+- Silinmiş fayllar (biletlər daxil) git tarixçəsində qalır; tarixçədən tam silmək üçün tarixçəni yenidən yazmaq və force push lazımdır (A3 — istifadəçi ilə danışılmalı).
+
+## Həll olunanlar (2026-11-27)
+Steam linki; adlar EN/AZ; Gill Sans əvəzinə Saira Extra Condensed (başlıq) + Oswald (menyu); düymələr olduğu kimi qalır; lazımsız fayllar silindi; About AZ tərcüməsi təsdiqləndi; resource/ commit olundu; LinkedIn əlavə olundu.
 
 ## Açıq suallar istifadəçiyə
-1. Card Kingdom Steam linki. 2. Gill Sans veb lisenziyası + fayllar. 3. Düymə fayllarını (`send-button.html` və s.) göndərəcəkmi. 4. Adların yazılışı. 5. Canlı form xidməti seçimi (`md-back/deploy-notes.md`). 6. `docs/images/bilet.pdf`, `biletGANJA.pdf` şəxsi bilet ola bilər — public repoda qalmasını istəyirmi.
+1. Canlı form xidməti seçimi (`md-back/deploy-notes.md`). 2. Silinmiş biletlərin git tarixçəsindən də silinməsi lazımdırmı.
 
 ## Dizayndan əvvəlki vəziyyət (2026-11-26, commit d35aa74)
 - Stack: statik `index.html` + `css/style.css` + `js/script.js`, Font Awesome (lokal), Poppins (Google Fonts CDN), particles.js (jsdelivr CDN, yüklənirdi amma heç vaxt işə salınmırdı). `package-lock.json` boş idi. Hosting: GitHub Pages (`CNAME`).

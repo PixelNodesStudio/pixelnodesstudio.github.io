@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk qərarlar
+Son yeniləmə: 2026-11-27, nə dəyişdi: istifadəçinin 2026-11-27 cavabları
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -11,11 +11,24 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 | 6 nəfər var, dizaynda 4 | 2-si gizli, istədiyim vaxt aç/bağla, ad/şəkil əlavə/sil edə bilim, necə edəcəyimi izah et | `team.json`-da `visible` sahəsi; izah `md-back/content-data.md` |
 | 116MB video GitHub-a sığmır | İki hissə (`ck-video-part-1/2`) verdim; birincidən sonra ikinci, dövrə ilə | İki hissə ayrıca sıxıldı, JS ardıcıl oynadır; 116MB fayl `.gitignore`-da |
 
+## İstifadəçinin cavabları (2026-11-27)
+| Mövzu | Cavab | Nəticə |
+|---|---|---|
+| Steam | https://store.steampowered.com/app/4115910/Card_Kingdom/ | `games.json` steamUrl + url |
+| Adlar | EN: Tahir Yagubov, Gazanfar Safarov, Nijat Aliyev; AZ: Tahir Yaqubov, Qəzənfər Səfərov, Nicat Əliyev | `team.json` `name: {en, az}` |
+| Fontlar | Gill Sans olmaz (lisenziya + AZ hərfləri). Başlıqlar: Saira Extra Condensed ExtraBold. Menyu: Oswald qalsın | Gill Sans tam çıxarıldı |
+| Düymələr | İndiki düymələr qalsın | TODO(user-snippet) bağlandı |
+| Təmizlik | Lazımsız hər şeyi sil, biletlər də | 31 fayl silindi (bax CHANGELOG) |
+| About AZ | Düzgündür | — |
+| Hüquqi | Səliqəli olsun, şablon görünməsin | Görünən "əlavə olunacaq" cümlələri silindi, TODO-lar HTML şərhində |
+| resource/ | GitHub-a əlavə et, 116MB lazım deyil | commit olundu, 116MB `.gitignore`-da |
+| LinkedIn | E-poçtun altına əlavə et (köhnə saytdakı kimi) | Contact-da ikinci sətir |
+
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).
 - **Dil seçimi (EN/AZ)** saxlanıldı, menyunun sağ ucunda kiçik. Seçim brauzerdə yadda qalır (`pn-lang`). PDF-də yox idi.
 - **Filtr (All/Mobile/PC/Console)** vizual çıxarıldı, `platforms` sahəsi JSON-da saxlanıldı (tapşırığa uyğun).
-- **LinkedIn şirkət linki və "Website" kartı** Contact-dan çıxdı (yeni dizaynda yoxdur). PDF-dəki ikinci e-poçt sətri təkrar idi, bir dənə saxlanıldı.
+- **"Website" kartı** Contact-dan çıxdı. LinkedIn əvvəl çıxarılmışdı, 2026-11-27-də istifadəçinin istəyi ilə qaytarıldı. PDF-dəki ikinci e-poçt sətri təkrar idi, bir dənə saxlanıldı.
 - **"Team" → "About"** (menyu + footer). `#team` → `#about`.
 - **Yeni About strukturu PDF-dən**: "PIXELNODES TEAM" (PIXELNODES sarı), "Connect. Create. Expand.", "ABOUT US", böyük cümlə, mətn — hamısı PDF-in görünməyən ağ mətnindən çıxarıldı (`about.json`).
 - **Home başlığı** PDF-dəki kimi digər başlıqlarla eyni ölçüdədir (96px @1920), tapşırıqdakı "daha böyük" yerinə PDF-ə üstünlük verildi.
@@ -25,8 +38,9 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 - **Card Kingdom mətn bloku** ekranın aşağısından ~23% (telefonda 25%) yuxarıda: videonun öz yazıları ("Wake up my Prince!", "Defend by Night" və s. ~85% hündürlükdə) üstünə düşməsin. PDF-də blok banner üstünə düşürdü.
 - **Video**: iki hissə ayrı fayllar, iki `<video>` üst-üstə, hissə 1 bitəndə hissə 2 (kəsintisiz), hissə 2 bitəndə 400ms qara keçid və yenidən hissə 1. Mənbələr JS ilə qoşulur ki, reduced-motion/Save-Data-da heç nə yüklənməsin. WebM yoxdur.
 - **Poster** videonun 9-cu saniyəsindən yazısız kadrdır (ilk kadrda banner var idi).
-- **Oswald ehtiyat fontu** `size-adjust` 66% (başlıq) və 80% (menyu): Gill Sans olmayan kompüterdə sətirlər çox enli olmasın.
+- **Saira woff2 faylları**: istifadəçinin TTF-i ilə eyni font, @fontsource/saira-extra-condensed paketindən (woff2, latin + latin-ext alt dəstləri) götürüldü — daha yüngül. Menyu ölçüsü 28px (@1920), çünki Oswald PDF-dəki fontdan enlidir.
+- **E-poçt/LinkedIn sətri planşetdə bölünməsin** deyə Contact 1023px-dən aşağı tək sütundur.
 - **Form canlıda işləməsə** (server yoxdur) istifadəçiyə hazır doldurulmuş e-poçt linki göstərilir — köhnə `mailto` funksiyası itmir.
 - **Cookie banner yoxdur**: sayt cookie, analitika, üçüncü tərəf skripti işlətmir (Google Fonts və particles.js CDN çıxarıldı).
 - **Xətalı köhnə linklər** (Nurlan GitHub, Nijat LinkedIn) düzəldildi.
-- **Köhnə Font Awesome faylları** (`code/css/all.min.css`, `docs/fonts/fa-*`) artıq işlənmir, amma silinmədi (silmək A3-ə görə soruşulmalıdır).
+- **Köhnə Font Awesome faylları** 2026-11-27-də istifadəçinin icazəsi ilə silindi.

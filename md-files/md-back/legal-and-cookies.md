@@ -1,5 +1,5 @@
 # Hüquqi səhifələr və cookie
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: görünən şablon cümlələri silindi
 Əhatə etdiyi fayllar: `code/privacy-policy/index.html`, `code/terms-of-service/index.html`, `code/cookies-policy/index.html`, `code/sitemap.xml`
 Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın həqiqətən etdiyini yazır. Hüquqşünas yoxlamalıdır; hüquqi qərar tələb edən yerlər boş saxlanılıb.
 
@@ -16,6 +16,9 @@ Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın 
 Privacy: qeydiyyat ünvanı/nömrəsi və məlumat qoruma kontaktı; canlıda form xidmətinin adı; hosting provayderi (ehtimal GitHub Pages) və onun siyasəti; mesajların saxlanma müddəti; tətbiq olunan qanun (AR fərdi məlumatlar qanunu, AB ziyarətçiləri üçün GDPR) və şikayət hüququ.
 Terms: ekran görüntüləri/trailerin mətbuat/fan istifadəsi; məsuliyyətin məhdudlaşdırılması; tətbiq olunan hüquq və yurisdiksiya.
 Cookies: razılıq tələbləri barədə ifadənin təsdiqi.
+
+## Görünüş qaydası (istifadəçi, 2026-11-27)
+Saytda şablon/boş hissə görünməsin. Ona görə Liability və Governing law bölmələri, qeydiyyat rekvizitləri, hosting adı, form xidməti və qanun bəndləri hələlik yalnız `<!-- TODO(legal) -->` şərhləridir. Qərar veriləndə mətn həmin şərhlərin yerinə yazılır.
 
 ## Digər
 - Hər səhifənin HTML başında görünməz "DRAFT: hüquqşünas tərəfindən yoxlanmalıdır" şərhi var.

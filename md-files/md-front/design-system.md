@@ -1,21 +1,22 @@
 # Design system
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: Gill Sans çıxdı: başlıqlar Saira Extra Condensed 800, menyu Oswald 400
 Əhatə etdiyi fayllar: `code/css/style.css` (bölmə 1-8, 17-18), `code/css/fonts.css`
 Xülasə: Bütün rənglər, ölçülər və fontlar CSS dəyişənlərindədir. 1920px enində dəyərlər PDF-in piksel ölçülərinə bərabərdir, `clamp()` kiçik ekranlarda kiçildir.
 
 ## Rənglər (`:root`)
 `--color-bg #000` · `--color-bg-alt #0a0a0a` (komanda zolağı, footer) · `--color-accent #FFB700` · `--color-text #FFF` · `--color-text-muted #858585` (nav default, ikinci dərəcəli mətn; qara fonda 5.9:1) · `--color-text-soft #c9c9c9` · `--color-card-dark #1f1f1f` · `--color-icon-btn #3a3a3a` · `--color-card-light #FFF` · `--color-ink #111` / `--color-ink-muted #4d4d4d` (ağ kartda mətn; #858585 ağda istifadə olunmur) · `--color-error #c62828` · `--color-success #1b7a3a`.
 
-## Fontlar
-- Başlıqlar: `--font-display` = 'Gill Sans MT Ext Condensed Bold', 'Oswald', 'Arial Narrow', sans-serif (700, `font-synthesis: none`).
-- Menyu + footer başlıqları: `--font-nav` = 'Gill Sans MT Condensed', 'Oswald', ...
-- Qalan hər şey: Inter 400/500/600/700 (self-host, latin + latin-ext → Azərbaycan hərfləri var).
-- Gill Sans fayl yoxdur (TODO(asset)): `fonts.css` yalnız `local()` istifadə edir. Fayllar gələndə `src`-ə `url('/fonts/gill-sans/...woff2')` əlavə et, preload-u Oswald-dan Gill-ə dəyiş (`code/index.html` head). **Commit-dən əvvəl istifadəçiyə lisenziyanı xatırlat.**
-- Oswald `size-adjust`: başlıq 66%, menyu 80% (ölçmə: Gill Ext Cond eni Oswald-ın ~55%-i, Gill Cond ~78%-i).
-- Google Fonts yoxdur. Preload: `oswald-latin-700`, `inter-latin-400`.
+## Fontlar (hamısı SIL OFL, özümüzdə)
+- Başlıqlar: `--font-display` = 'Saira Extra Condensed', 'Arial Narrow', sans-serif — **ExtraBold 800** (`.title`, `.about__statement`, `.legal h2`).
+- Menyu + footer başlıqları + dil düyməsi: `--font-nav` = 'Oswald', 'Arial Narrow', sans-serif — **Regular 400**.
+- Qalan hər şey: Inter 400/500/600/700.
+- Hər font latin + latin-ext alt dəsti ilə (Azərbaycan hərfləri ə, ğ, ş, İ, ı — AZ rejimində yoxlanıb).
+- Gill Sans MT istifadə olunmur (istifadəçi qərarı 2026-11-27: lisenziya + AZ hərfləri).
+- Preload: `saira-extra-condensed-latin-800`, `inter-latin-400`. Google Fonts yoxdur.
+- Mənbə: istifadəçi `resource/Saira_Extra_Condensed/` və `resource/Oswald/` verdi; woff2 versiyalar eyni fontun @fontsource paketlərindən.
 
 ## Ölçülər
-`--fs-title` 96px · `--fs-statement` 128px · `--fs-nav` 32px · `--fs-btn` 32px · `--fs-lg` 24px · `--fs-md` 20px · `--fs-sm` 18px (hamısı @1920). `--header-h` clamp(64px, 5.6vw, 108px). `--gutter` clamp(16px, 6.25vw, 120px). `--container` 1470px (kartlar). Radius kart 16px, input 10px.
+`--fs-title` 96px · `--fs-statement` 128px · `--fs-nav` 28px · `--fs-btn` 32px · `--fs-lg` 24px · `--fs-md` 20px · `--fs-sm` 18px (hamısı @1920). `--header-h` clamp(64px, 5.6vw, 108px). `--gutter` clamp(16px, 6.25vw, 120px). `--container` 1470px (kartlar). Radius kart 16px, input 10px.
 
 ## Başlıq üslubu
 `.title` + son söz `<span class="accent">`. Nümunə: `Featured <span class="accent">Games</span>`. About-da istisna: `PIXELNODES` sarı, `TEAM` ağ (PDF).
@@ -39,4 +40,4 @@ Aydın seçicilər: bütün link/düymə/label[for]/ikon/nav → `pointer`; mət
 Rəng → `:root`. Başlıq ölçüsü → `--fs-title`. Düymə görünüşü → `.btn` blokları (bölmə 7).
 
 ## Açıq məsələlər
-Gill Sans faylları; PDF-dəki düymə çərçivəsi qalınlığı (2px seçildi).
+PDF-dəki düymə çərçivəsi qalınlığı (2px seçildi; istifadəçi düymələri təsdiqlədi).

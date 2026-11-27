@@ -1,5 +1,5 @@
 # Canlıya çıxış planı (YALNIZ PLAN — icra olunmur)
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: yoxlama siyahısı yeniləndi
 Əhatə etdiyi fayllar: `CNAME`, `code/`, `docs/`, `code/js/config.js`
 Xülasə: Yeni saytı canlıya çıxarmaq üçün iki məsələ həll olunmalıdır: (1) faylların düzülüşü, (2) əlaqə formasının canlıda işləməsi. Bunu istifadəçi deyəndə edəcəyik. Push və deploy yalnız istifadəçinin icazəsi ilə.
 
@@ -21,4 +21,4 @@ GitHub Pages server kodu işlətmir. `config.js` → `CONTACT_ENDPOINT` canlıda
 Hər seçim A3-ə görə istifadəçi ilə razılaşdırılmalıdır.
 
 ## 3. Yayımdan əvvəl yoxlama siyahısı
-Steam URL doldurulub; Gill Sans lisenziyası və faylları (və ya Oswald ilə razılaşma); hüquqi mətnlər hüquqşünasdan keçib; `resource/` böyük videosu repoya düşmür; `bilet*.pdf` faylları barədə qərar; Lighthouse ölçülüb; canlı form test olunub; `CNAME` dəyişməyib.
+Hüquqi mətnlər hüquqşünasdan keçib (istəyə görə); `resource/` 116MB videosu repoya düşmür (`.gitignore`); silinmiş biletlərin git tarixçəsində qalması barədə qərar; `resource/` və `md-files/` sayta yüklənmir; Lighthouse ölçülüb; canlı form test olunub; `CNAME` dəyişməyib.

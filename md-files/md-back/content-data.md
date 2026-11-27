@@ -1,5 +1,5 @@
 # Məzmun faylları (oyunlar, komanda, About)
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: adlar en/az
 Əhatə etdiyi fayllar: `code/content/games.json`, `code/content/team.json`, `code/content/about.json`, `docs/images/team/`, `docs/images/games/`
 Xülasə: Saytdakı oyunlar, komanda üzvləri və About mətni kodda deyil, üç sadə mətn faylındadır. Onları Notepad ilə açıb dəyişmək olar, sayt avtomatik yenilənir.
 
@@ -16,14 +16,14 @@ Qaydalar: dırnaqları (`"`) və vergülləri silmə; mətndə dırnaq lazımdı
 ## Yeni üzv əlavə etmək
 1. Portreti (kvadrata yaxın, ağ fonda, ən azı 800x800) `docs/images/team/` qovluğuna at, adı kiçik hərflə və tire ilə olsun: məs. `ali-mammadov.png`.
 2. `team.json`-da bir üzvün blokunu (`{` ilə `}` arası) kopyala, sonuncu `}`-dan sonra vergül qoy və yapışdır.
-3. Dəyiş: `"id"` (təkrarsız ad), `"order"` (sıra rəqəmi), `"name"`, `"role"` (`"en"` və `"az"`), `"photo": "/images/team/ali-mammadov.png"`, `"links"` (LinkedIn, GitHub, Instagram, ArtStation; olmayanı sil). Linklər `https://` ilə başlamalıdır.
+3. Dəyiş: `"id"` (təkrarsız ad), `"order"` (sıra rəqəmi), `"name"` (`"en"` ingiliscə, `"az"` azərbaycanca yazılış), `"role"` (`"en"` və `"az"`), `"photo": "/images/team/ali-mammadov.png"`, `"links"` (LinkedIn, GitHub, Instagram, ArtStation; olmayanı sil). Linklər `https://` ilə başlamalıdır.
 
 ## Üzvü silmək
 Ən rahatı: `"visible": false`. Tam silmək üçün onun blokunu (və qarşısındakı vergülü) sil; şəkil faylını da silə bilərsən.
 
 ## Oyunlar (`games.json`)
 Eyni məntiq: `"order"` (kiçik = əvvəl; Card Kingdom 0-dır), `"visible"`, `"title"`, `"description"` (`en`/`az`, boş `az` → ingiliscə göstərilir), `"image"` (`docs/images/...` → `/images/...`), `"url"` (Learn more linki), `"steamUrl"`, `"platforms"` (pc/mobile/console; gələcək filtr üçün).
-**Card Kingdom Steam linki**: `card-kingdom` blokunda `"steamUrl": ""` içinə ünvanı yaz. Bu, həm "Wishlist now!" düyməsini, həm də kartdakı "Learn more"-u işə salır.
+**Card Kingdom Steam linki** `card-kingdom` blokunda `"steamUrl"`-dadır (həm "Wishlist now!", həm kartdakı "Learn more" bunu işlədir). Dəyişmək üçün yalnız ünvanı dəyiş.
 
 ## About mətni (`about.json`)
 `"en"` və `"az"` bölmələri: `titleAccent` (sarı söz), `titleRest`, `tagline`, `heading`, `statement` (böyük cümlə), `lead`, `paragraphs` (hər abzas ayrıca dırnaqda, aralarında vergül), `teamIntro`.

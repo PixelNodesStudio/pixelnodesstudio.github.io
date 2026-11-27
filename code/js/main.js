@@ -129,7 +129,7 @@
             icon('arrow')
           ]);
         } else {
-          // TODO(steam-url) / no link yet: show a disabled label instead of a broken link
+          // No link: show a disabled label instead of a broken link
           more = el('span', { class: 'learn-more is-disabled', 'aria-disabled': 'true', title: lang === 'az' ? 'Link tezliklə' : 'Link coming soon' }, [
             el('span', { text: labels[lang] }), icon('arrow')
           ]);
@@ -158,7 +158,7 @@
       btn.removeAttribute('aria-disabled');
       btn.removeAttribute('tabindex');
     } else {
-      // TODO(steam-url): no Steam link yet, keep the button visibly disabled
+      // No Steam link in games.json: keep the button visibly disabled
       btn.setAttribute('aria-disabled', 'true');
       btn.removeAttribute('href');
       btn.setAttribute('role', 'link');

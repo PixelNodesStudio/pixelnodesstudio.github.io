@@ -1,5 +1,5 @@
 # Header və naviqasiya
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: menyu fontu Oswald 400, 28px
 Əhatə etdiyi fayllar: `code/index.html` (`<header>`), `code/js/main.js` (bölmə 1 və 3), `code/css/style.css` (bölmə 9, 17)
 Xülasə: Qara header həmişə yuxarıda qalır. Menyunun altında bir sarı xətt basılan/görünən bölməyə sürüşür. Telefonda hamburger menyu.
 
@@ -10,6 +10,7 @@ Xülasə: Qara header həmişə yuxarıda qalır. Menyunun altında bir sarı x�
 - Klik: `setActive()` dərhal sarı rəng + indikatoru köçürür (`transform: translateX` + `width`, 300ms), sonra `window.scrollTo({behavior:'smooth'})` (reduced-motion-da `auto`). Scroll-spy klikdən sonra `scrollend` gələnə qədər bloklanır (yoxdursa 160ms "sakitlik" timeout, ehtiyat 1.2-1.6s).
 - Scroll-spy: `IntersectionObserver`, `rootMargin: -40% 0px -59% 0px` (ekranın 40%-dəki nazik xətti kəsən bölmə aktivdir). Səhifənin ən aşağısında Contact aktiv olur.
 - İndikator mövqeyi `resize`, `document.fonts.ready` və dil dəyişəndə yenidən hesablanır. Eni = link eni − 2×8%.
+- Font: Oswald 400, `--fs-nav` (28px @1920), böyük hərf.
 - Rənglər: default #858585, hover #fff, aktiv #FFB700 (aktiv + hover da sarı). Aktiv linkdə `aria-current="true"`.
 - Köhnə `#team` linki (səhifə açılanda və `hashchange`) `#about`-a çevrilir.
 - Hash ilə açılış (`/#games`): JSON məzmun yüklənəndən sonra bölməyə atlanır (hündürlük dəyişdiyi üçün).

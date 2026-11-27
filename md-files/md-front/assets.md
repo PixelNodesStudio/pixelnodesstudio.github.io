@@ -1,5 +1,5 @@
 # Assets
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: yeni fontlar, silinən fayllar
 Əhatə etdiyi fayllar: `docs/images/`, `docs/fonts/`, `docs/video/`, `resource/` (yalnız oxumaq)
 Xülasə: Saytın işlətdiyi hər şəkil, font və video; haradan gəldiyi və vəziyyəti. `resource/`-dakı orijinallara toxunulmayıb, surətlər `docs/`-dadır.
 
@@ -21,17 +21,16 @@ Xülasə: Saytın işlətdiyi hər şəkil, font və video; haradan gəldiyi və
 | images/team/nurlan-osmanov.png, tahir-yaqubov.png, qazanfar-seferov.png, nijat-aliyev.png | köhnə images/profile/ (nurlan, tahir, qezenfer, nicat) | var, 855x779 (kvadrat deyil) |
 | images/team/amina-islam.png, riad-veliyev.png | köhnə profile/ami.png, roroma.png | var (gizli üzvlər) |
 | fonts/inter/*.woff2/.woff (400/500/600/700, latin+latin-ext) + OFL.txt | @fontsource/inter 5.1.1 (SIL OFL) | var |
-| fonts/oswald/*.woff2/.woff (400/700) + OFL.txt | @fontsource/oswald 5.1.1 (SIL OFL) | var (müvəqqəti ehtiyat) |
-| fonts/gill-sans/... | istifadəçi verməlidir | **çatışmır** TODO(asset), lisenziya yoxlanmalı |
+| fonts/oswald/*.woff2/.woff (400) + OFL.txt | resource/Oswald/ (eyni font; woff2 @fontsource/oswald 5.1.1) | var (menyu) |
+| fonts/saira-extra-condensed/*.woff2/.woff (800) + OFL.txt | resource/Saira_Extra_Condensed/ (ExtraBold; woff2 @fontsource 5.1.1) | var (başlıqlar) |
 | video/card-kingdom/hero-trailer.webm | — | yoxdur (ixtiyari) |
 
-## Köhnə assetlər (adları dəyişmədən köçürülüb)
-`docs/images/` — köhnə oyun örtükləri (main_capsule.png, rhytmQardas.png, error404.png, towerOfSeveb.png, snakeOnTheLine.png, truthOrDare.jpeg), pixelnodes.png (köhnə loqo), profile/*, və istifadə olunmayan şəkillər (steering*, smoke*, Nouvelle-France…, anim_1.gif və s.).
-Diqqət: `docs/images/bilet.pdf`, `biletGANJA.pdf` — bilet faylları, şəxsi məlumat ola bilər; repo public-dirsə istifadəçidən soruş.
-`docs/fonts/fa-*` — köhnə Font Awesome, artıq istifadə olunmur.
+## Köhnə assetlər
+Saxlanılan (hələ işlənir): `docs/images/` — rhytmQardas.png, error404.png, towerOfSeveb.png, snakeOnTheLine.png, main_capsule.png və truthOrDare.jpeg (WebP örtüklərin fallback-i).
+2026-11-27-də silindi (istifadəçi icazəsi): istifadəsiz şəkillər (steering*, smoke*, Nouvelle-France…, anim_1.gif, xsolla bannerləri və s.), `bilet.pdf`, `biletGANJA.pdf`, köhnə loqo `pixelnodes.png`, `images/profile/` (surətlər `team/`-da), Font Awesome (`fa-*`, `all.min.css`), Oswald 700, `hero-poster.webp` dublikatı. Diqqət: git tarixçəsində qalırlar.
 
 ## resource/-da olub istifadə olunmayan
-ck-trailer-20.11.2026-5.mp4 (116MB, `.gitignore`-da; əvəzinə part-1/part-2 istifadə olunub), pixel-nodes-website.pdf (yalnız istinad).
+ck-trailer-20.11.2026-5.mp4 (116MB, `.gitignore`-da; əvəzinə part-1/part-2 istifadə olunub), pixel-nodes-website.pdf (yalnız istinad), Oswald.zip və Saira_Extra_Condensed.zip (açılmış versiyaları da var).
 
-## Gözlənilən fayllar (istifadəçi `resource/`-a atmalıdır)
-Gill Sans MT Ext Condensed Bold + Gill Sans MT Condensed (woff2, veb lisenziyası ilə); send-button.html, instagram-button.html, discord-button.html; (istəyə görə) daha böyük constellation, CK loqosu, kvadrat portretlər, yazısız poster.
+## Gözlənilən fayllar
+Heç biri məcburi deyil. İstəyə görə: daha böyük constellation, CK loqosu, kvadrat portretlər, yazısız poster.

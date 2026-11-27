@@ -3,6 +3,13 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-11-27 — resource/ commit olundu (116MB orijinal xaric) — `resource/`
+- 2026-11-27 — Silindi: köhnə istifadəsiz şəkillər, bilet PDF-ləri, `images/profile/` (surətlər `team/`-da), Font Awesome, Oswald 700, `hero-poster.webp` dublikatı — `docs/`, `code/css/all.min.css`
+- 2026-11-27 — Hüquqi səhifələrdə görünən şablon cümlələri silindi (TODO şərhdə qalır) — `code/privacy-policy/`, `code/terms-of-service/`
+- 2026-11-27 — Contact: LinkedIn e-poçtun altında; 1023px-dən aşağı tək sütun — `code/index.html`, `code/css/style.css`
+- 2026-11-27 — Başlıqlar Saira Extra Condensed 800, menyu/footer başlıqları Oswald 400 (Gill Sans çıxarıldı), menyu 28px — `code/css/fonts.css`, `code/css/style.css`, `docs/fonts/saira-extra-condensed/`
+- 2026-11-27 — Komanda adları dilə görə (en/az) — `code/content/team.json`, `code/js/main.js`
+- 2026-11-27 — Card Kingdom Steam linki (Wishlist + Learn more) — `code/content/games.json`
 - 2026-11-26 — Menyu indikatoru gec yüklənən fontda da düzgün yerində (ResizeObserver) — `code/js/main.js`
 - 2026-11-26 — Böyük oyun örtükləri üçün yüngül WebP (köhnə fayllar fallback), "Learn more" linklərinə gizli oyun adı (SEO 100) — `docs/images/games/`, `code/content/games.json`, `code/js/main.js`, `code/css/style.css`
 - 2026-11-26 — md-fayl sistemi, CLAUDE.md, hesabatlar yazıldı — `md-files/`, `CLAUDE.md`

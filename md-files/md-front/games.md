@@ -1,5 +1,5 @@
 # Featured Games
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: CK Steam linki
 Əhatə etdiyi fayllar: `code/index.html` (`#games`), `code/js/main.js` (`renderGames`), `code/css/style.css` (bölmə 12), `code/content/games.json`
 Xülasə: Ağ oyun kartları JSON faylından qurulur. Card Kingdom həmişə birincidir (`order: 0`), sonra köhnə saytın 6 oyunu.
 
@@ -17,4 +17,4 @@ Xülasə: Ağ oyun kartları JSON faylından qurulur. Card Kingdom həmişə bir
 Oyun əlavə et/gizlət/sırala → `md-back/content-data.md`. Kart görünüşü → `.game-card*` CSS.
 
 ## Açıq məsələlər
-TODO(steam-url) CK üçün. Köhnə oyun şəkilləri kiçikdir (315x250) və 2:1-ə kəsilir; daha böyük örtüklər yaxşı olardı. Oyun təsvirlərinin AZ tərcüməsi yoxdur.
+CK Steam linki var (2026-11-27). Köhnə oyun şəkilləri kiçikdir (315x250) və 2:1-ə kəsilir; daha böyük örtüklər yaxşı olardı. Oyun təsvirlərinin AZ tərcüməsi yoxdur.

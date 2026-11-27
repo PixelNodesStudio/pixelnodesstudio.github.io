@@ -1,5 +1,5 @@
 # Home + Card Kingdom hero
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-11-27, nə dəyişdi: Steam linki qoşuldu
 Əhatə etdiyi fayllar: `code/index.html` (`#home`, `#card-kingdom`), `code/js/main.js` (bölmə 4), `code/css/style.css` (bölmə 10-11), `docs/video/card-kingdom/`, `docs/images/games/card-kingdom/`
 Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli. Aşağıda tam ekran Card Kingdom: trailer videosu fonda, ortada loqo, təsvir, "Wishlist now!".
 
@@ -11,7 +11,7 @@ Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli.
 
 ## Card Kingdom hero
 - Loqo şəkli `logo.png` `h2` içində (alt="Card Kingdom"). Təsvir mətni sabit (`data-en`/`data-az`).
-- "Wishlist now!" → `games.json` → `card-kingdom.steamUrl`. Boşdursa düymə deaktivdir (TODO(steam-url)).
+- "Wishlist now!" → `games.json` → `card-kingdom.steamUrl` (https://store.steampowered.com/app/4115910/Card_Kingdom/), yeni tabda. Boş olsa düymə deaktiv görünür.
 - Fon qatları: `<picture>` poster (webp 1280/1920/2560 + jpg, `fetchpriority="high"`) → 2 `<video>` → qaranlıq qradiyent → 400ms qara "fade" qatı.
 - Mətn bloku `bottom: 23%` (mobil 25%): videonun öz yazıları (~85% hündürlükdə) ilə üst-üstə düşməsin.
 
@@ -46,4 +46,4 @@ Qeyd: bu faylda `-ss` `-i`-dən əvvəl qoyulanda səhv kadr gəlir (təcrübəd
 Mətn bloku hündürlüyü → `.ck-hero__content { bottom }`. Qaranlıq → `.ck-hero__shade`. Video faylları → `index.html`-də `data-src` / `data-src-small`.
 
 ## Açıq məsələlər
-Steam URL. Posterdə oyunun siçan oxu var. Video loop tikişi fade ilə gizlədilir; tam kəsintisiz dövrə üçün istifadəçi son/ilk kadrı uyğunlaşdıra bilər.
+Posterdə oyunun siçan oxu var. Video loop tikişi fade ilə gizlədilir; tam kəsintisiz dövrə üçün istifadəçi son/ilk kadrı uyğunlaşdıra bilər.
