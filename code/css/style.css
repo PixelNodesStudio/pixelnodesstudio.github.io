@@ -401,8 +401,7 @@ main { padding-top: var(--header-h); }
   box-shadow: var(--glow);
   transition: transform var(--dur) var(--ease), background-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
-/* the triangle's visual centre sits left of its box, so nudge it right */
-.trailer__play svg { width: 38%; height: 38%; transform: translateX(8%); }
+.trailer__play svg { width: 42%; height: 42%; }   /* the play path is already drawn slightly right of centre */
 .trailer__play:focus-visible { transform: scale(1.08); }
 @media (hover: hover) { .trailer__play:not(:disabled):hover { transform: scale(1.08); background: var(--color-accent-hover); box-shadow: 0 12px 36px rgba(255, 183, 0, .5); } }
 .trailer__play:disabled { opacity: .55; box-shadow: none; }

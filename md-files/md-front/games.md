@@ -8,6 +8,7 @@ Xülasə: Ağ oyun kartları JSON faylından qurulur. Card Kingdom həmişə bir
 - Altda "GAME JAM & PROTOTYPES" (`.subtitle`) və `group: "jam"` olan 6 köhnə oyun: tünd kartlar, ağ başlıq, boz mətn, sarı "Learn more →".
 - Kartlar yarımşəffaf tünd (`rgba(22,20,30,.9)`) — bənövşəyi fon üstündə.
 - Render: `main.js` → `renderFeatured()` + `renderGames()`.
+- Oyun adları (`featured__title`, `game-card__title`) `lang="en"` daşıyır: ad bütün dillərdə eynidir, böyük hərfdə "I" qalır (istifadəçi tələbi, 2026-12-04).
 
 ## v1 qeydləri
 ## Necə işləyir

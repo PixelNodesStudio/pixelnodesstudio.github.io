@@ -9,7 +9,7 @@ Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli.
 - Düymələr: **Wishlist now!** (`.btn--primary`: dolu sarı, Steam ikonu, hover-də 4px qalxır + sarı parıltı) və **Watch trailer** (`.btn`: ağ çərçivə, play ikonu, hover-də sarı dolur) → `#trailer`.
 - **Yumru ox** (`.scroll-cue`): aşağı-mərkəzdə, 2.8s-lik yavaş yuxarı-aşağı hərəkət (`cue-float`), basanda `#trailer`-ə. Reduced-motion-da hərəkətsiz.
 - **Trailer bölməsi** (`#trailer`, nav-da Home sayılır): "GAMEPLAY TRAILER" + 16:9 yuvarlaq çərçivə. Video **YouTube**-dadır (istifadəçi seçimi, 2026-12-04): kod `games.json` → `card-kingdom.trailerYoutubeId` (`9pjha0FE4EY`). "Facade": əvvəl yalnız bizim poster + sarı play düyməsi + kiçik qeyd ("Plays from YouTube…"); YouTube-a heç bir sorğu getmir. Play basılanda `youtube-nocookie.com/embed/ID?autoplay=1&rel=0` iframe yaranır. ID boşdursa düymə deaktiv, "Trailer coming soon" görünür. Kod: `main.js` → `renderTrailer()` + klik handler.
-- Play düyməsi əvvəl sadəcə şəkil idi (basanda heç nə olmurdu) — indi əsl `<button>`-dur, üçbucaq vizual olaraq mərkəzə çəkilib, hover-də böyüyür və parlayır.
+- Play düyməsi əvvəl sadəcə şəkil idi (basanda heç nə olmurdu) — indi əsl `<button>`-dur, üçbucağın ağırlıq mərkəzi dairənin mərkəzindədir (ikon 42%, əlavə sürüşmə yoxdur — path özü bir az sağa çəkilib; ölçülüb: fərq <1px), hover-də böyüyür və parlayır.
 - **Diqqət (2026-12-04):** YouTube videosu hələ **Private**-dir → saytda "This video is private" görünür. İstifadəçi onu Unlisted və ya Public etməli, "Allow embedding" açıq olmalıdır.
 
 ## Köhnə (v1) qeydlər

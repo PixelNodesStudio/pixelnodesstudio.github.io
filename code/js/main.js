@@ -175,7 +175,8 @@
     if (!game) { featuredBox.replaceChildren(); return; }
     var body = [];
     if (game.badge && pick(game.badge)) body.push(el('p', { class: 'badge', text: pick(game.badge) }));
-    body.push(el('h3', { class: 'featured__title', text: game.title }));
+    // Game titles are names: always English letters, so capitals stay CARD KINGDOM (not KİNGDOM) in AZ
+    body.push(el('h3', { class: 'featured__title', lang: 'en', text: game.title }));
     body.push(el('p', { class: 'featured__text', text: pick(game.description) }));
     var wish = el('a', { class: 'btn btn--primary btn--sm', href: '#', 'data-wishlist': '', 'aria-disabled': 'true' }, [
       icon('steam'), el('span', { text: WISH[lang] })
@@ -211,7 +212,7 @@
       frag.appendChild(el('li', { class: 'game-card', 'data-platforms': (game.platforms || []).join(' ') }, [
         gameImage(game, 'game-card__img'),
         el('div', { class: 'game-card__body' }, [
-          el('h4', { class: 'game-card__title', text: game.title }),
+          el('h4', { class: 'game-card__title', lang: 'en', text: game.title }),
           el('p', { class: 'game-card__text', text: pick(game.description) })
         ]),
         el('div', { class: 'game-card__footer' }, [more])

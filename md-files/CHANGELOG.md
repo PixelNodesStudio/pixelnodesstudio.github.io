@@ -3,6 +3,7 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-12-04 — Oyun adları `lang="en"` (AZ-da da CARD KINGDOM, KİNGDOM yox); treyler play ikonu optik mərkəzə (əlavə sürüşmə silindi, ikon 42%) — `code/js/main.js`, `code/css/style.css`
 - 2026-12-04 — Windows Firewall: Node.js üçün Private şəbəkədə TCP 3000 icazəsi (komanda linki bloklanırdı) — sistem ayarı, repoda fayl yoxdur
 - 2026-12-04 — Komanda üçün şəbəkədə açılan server: `START-LOCAL-TEAM.bat`, `HOST=0.0.0.0` dəstəyi, IP-ləri göstərir — `START-LOCAL-TEAM.bat`, `code/backend/dev-server.js`
 - 2026-12-04 — Treyler: YouTube (klikdən sonra, youtube-nocookie), play düyməsi işlək `<button>` oldu və mərkəzləndi; Privacy/Cookies YouTube bölməsi (EN/AZ) — `code/index.html`, `code/js/main.js`, `code/css/style.css`, `code/content/games.json`, hüquqi səhifələr
