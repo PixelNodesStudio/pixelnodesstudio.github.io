@@ -1,5 +1,5 @@
 # 00 START HERE
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya (redesign başlanğıcı)
+Son yeniləmə: 2026-12-04, nə dəyişdi: sky-background.md əlavə olundu
 Əhatə etdiyi fayllar: bütün `md-files/`
 Xülasə: Bu fayl giriş qapısıdır. Hər sessiyada əvvəlcə bunu, sonra `PROJECT-STATE.md`-ni, sonra yalnız tapşırığa aid md-faylı oxu. Kodun hamısını oxuma.
 
@@ -20,6 +20,7 @@ Xülasə: Bu fayl giriş qapısıdır. Hər sessiyada əvvəlcə bunu, sonra `PR
 | `DECISIONS.md` | Qərarlar, səbəbləri, verilən suallar və cavablar |
 | `HOW-TO-RUN.md` | Windows-da saytı lokalda açmaq (sadə dil) |
 | `PROMPT-redesign.md` | Redesign tapşırığının tam mətni |
+| `md-front/sky-background.md` | Ulduzlu arxa plan (parallax, siçan effekti) və bölmə rəng keçidləri |
 | `md-front/design-system.md` | Rənglər, fontlar, düymə/hover/kursor qaydaları |
 | `md-front/header-nav.md` | Header, sarı indikator, scroll-spy, mobil menyu, dil seçimi |
 | `md-front/home-and-card-kingdom.md` | Home + Card Kingdom hero, video, poster, FFmpeg əmrləri |

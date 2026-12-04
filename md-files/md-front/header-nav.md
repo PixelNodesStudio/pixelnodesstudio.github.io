@@ -1,7 +1,10 @@
 # Header və naviqasiya
-Son yeniləmə: 2026-11-27, nə dəyişdi: menyu fontu Oswald 400, 28px
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: yeni loqo (yalnız bürc) + PIXELNODES yazısı
 Əhatə etdiyi fayllar: `code/index.html` (`<header>`), `code/js/main.js` (bölmə 1 və 3), `code/css/style.css` (bölmə 9, 17)
 Xülasə: Qara header həmişə yuxarıda qalır. Menyunun altında bir sarı xətt basılan/görünən bölməyə sürüşür. Telefonda hamburger menyu.
+
+## v2 dizayn (2026-12-04, branch `redesign/2026-12`, hələ yalnız lokal)
+- Loqo: qara yuvarlaq kvadratda yalnız bürc (`pixelnodes-mark-160.png`, mənbə istifadəçinin göndərdiyi şəkil) + yanında Saira 800 "PIXELNODES" (`lang="en"`, AZ-da I qalır). Header yarımşəffaf qara + blur.
 
 ## Necə işləyir
 - Header `position: fixed`, hündürlük `--header-h`; `main` üstdən eyni qədər boşluq alır; `section[id]` `scroll-margin-top: var(--header-h)`.

@@ -1,8 +1,16 @@
 # Home + Card Kingdom hero
-Son yeniləmə: 2026-11-27, nə dəyişdi: Steam linki qoşuldu
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: Connect bölməsi çıxdı, CK hero əsas giriş oldu, trailer bölməsi
 Əhatə etdiyi fayllar: `code/index.html` (`#home`, `#card-kingdom`), `code/js/main.js` (bölmə 4), `code/css/style.css` (bölmə 10-11), `docs/video/card-kingdom/`, `docs/images/games/card-kingdom/`
 Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli. Aşağıda tam ekran Card Kingdom: trailer videosu fonda, ortada loqo, təsvir, "Wishlist now!".
 
+## v2 dizayn (2026-12-04, branch `redesign/2026-12`, hələ yalnız lokal)
+- "Connect to our worlds" bölməsi **çıxarıldı** (konseptdə yoxdur); bürc şəkli + şüar About-a köçdü. Səhifənin `h1`-i görünməzdir (`.sr-only`, "PixelNodes, a video game studio…").
+- `#home` indi Card Kingdom hero-dur: video fonda, mətn solda (konteyner daxilində), solda və aşağıda tünd keçid (aşağıda qara ulduzlu fona qarışır).
+- Düymələr: **Wishlist now!** (`.btn--primary`: dolu sarı, Steam ikonu, hover-də 4px qalxır + sarı parıltı) və **Watch trailer** (`.btn`: ağ çərçivə, play ikonu, hover-də sarı dolur) → `#trailer`.
+- **Yumru ox** (`.scroll-cue`): aşağı-mərkəzdə, 2.8s-lik yavaş yuxarı-aşağı hərəkət (`cue-float`), basanda `#trailer`-ə. Reduced-motion-da hərəkətsiz.
+- **Trailer bölməsi** (`#trailer`, nav-da Home sayılır): "GAMEPLAY TRAILER" + 16:9 yuvarlaq çərçivə. Hələ video yoxdur: poster (tutqun) + sarı play + "Trailer coming soon". Video gələndə `.trailer__frame` içinə `<video controls class="trailer__video">` (və ya embed) qoyulacaq — yol istifadəçi ilə seçiləcək (bax `md-back/deploy-notes.md`).
+
+## Köhnə (v1) qeydlər
 ## Home ("Connect to our worlds")
 - `h1` (səhifədə tək): "CONNECT TO OUR" ağ + "WORLDS" sarı; alt mətn "Every Connection Creates a World." (PDF-dən).
 - Düymələr `.btn.btn--lift`: Games → `#games`, Get in touch → `#contact` (header kimi sürüşmə, indikator da gedir).

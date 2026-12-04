@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-11-27, nə dəyişdi: canlıya çıxış qərarları
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2 dizayn qərarları
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -41,6 +41,17 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 | Yayım yolu | GitHub özü yığsın | `.github/workflows/deploy.yml` + `code/backend/build.js`; istifadəçi Pages Source-u "GitHub Actions" edir |
 | Canlı form | Hələlik e-poçt proqramı açılsın | `build.js` canlı `config.js`-də `CONTACT_ENDPOINT: ''` edir → mailto; lokalda `/api/contact` qalır |
 | Push kim etsin | Claude etsin, istifadəçi izləsin | Bu yayım üçün push-a açıq icazə (A1 istisnası, yalnız bu tapşırıq üçün) |
+
+## v2 dizayn (2026-12-04) — istifadəçinin istəkləri və mənim qərarlarım
+- Konsept: `website-concept-2.pdf` (istifadəçinin masaüstündə). Bütün bölmələr ona görə quruldu, layout daha dəqiq ölçülərlə (1600px konteyner, vahid boşluqlar).
+- "Connect to our worlds" girişi çıxdı (konseptdə yoxdur), bürc + şüar About-a köçdü.
+- Konseptdəki "COMMING SOON" yazım səhvi "COMING SOON" kimi düzəldildi.
+- Discord: istifadəçinin verdiyi yeni link (discord.gg/2etbrgey5C) həm "Join our Discord", həm də Contact-dakı Discord ikonunda işlənir (köhnə link discord.gg/zfEabCmwTz idi) — bir səhifədə iki fərqli Discord linki olmasın deyə.
+- Follow us-a LinkedIn ikonu əlavə olundu (konseptdə var).
+- Siçan effekti: ulduzlar siçandan dalğa kimi çəkilir + yaxın ulduzlar arasında qızılı xətlər (brendə uyğun "node-lar"), üstəlik nadir axan ulduz.
+- Rənglər: oyunlar bənövşəyi #3b2a73, team/contact qızılı-qəhvəyi #33260a (konseptdən bir az tünd, kart oxunaqlığı üçün).
+- Footer-də köhnə tam loqo qaldı (konseptdə belədir).
+- EN/AZ düyməsi saxlanıldı (konseptdə görünmür).
 
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).

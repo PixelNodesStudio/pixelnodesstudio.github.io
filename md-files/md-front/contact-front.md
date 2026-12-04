@@ -1,8 +1,15 @@
 # Contact (görünüş və brauzer tərəfi)
-Son yeniləmə: 2026-11-27, nə dəyişdi: canlıda mailto rejimi
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: tünd form kartı, sarı Send, Discord yeni link, LinkedIn ikonu
 Əhatə etdiyi fayllar: `code/index.html` (`#contact`), `code/js/main.js` (bölmə 5), `code/js/contact-validation.js`, `code/js/config.js`, `code/css/style.css` (bölmə 14)
 Xülasə: Solda "GET IN TOUCH", qısa mətn, e-poçt, Instagram/Discord; sağda ağ form kartı (Name, Email, Subject, Message, Send). Form səhifəni yeniləmədən göndərir.
 
+## v2 dizayn (2026-12-04, branch `redesign/2026-12`, hələ yalnız lokal)
+- Mətn: "Have a question or want to work with us? Write to us, we reply within 2 business days."
+- Form kartı tünd (`rgba(26,24,22,.94)`), inputlar qara (#0f0f10), ağ etiketlər; Name və Email yan-yana (`.field-row`, mobil tək sütun). Send = `.btn--primary` (dolu sarı, hover qalxma + parıltı).
+- Follow us: Instagram, Discord (**yeni link** https://discord.gg/2etbrgey5C), LinkedIn.
+- Fon: qızılı-qəhvəyi, footer-ə yaxın qaraya keçir.
+
+## v1 qeydləri
 ## Davranış
 - `novalidate` + öz yoxlamamız (`ContactValidation.validate`, serverlə eyni qaydalar): boş/səhv sahədə sahənin altında qırmızı mesaj, `aria-invalid`, ilk səhv sahəyə fokus. Yazmağa başlayanda mesaj silinir.
 - Göndərmə: düymə `disabled` + "Sending…", `fetch(PN_CONFIG.CONTACT_ENDPOINT)` JSON ilə (`name, email, subject, message, website, lang`).

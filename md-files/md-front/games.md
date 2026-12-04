@@ -1,8 +1,15 @@
 # Featured Games
-Son yeniləmə: 2026-11-27, nə dəyişdi: CK Steam linki
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: featured kart + Game jam & prototypes
 Əhatə etdiyi fayllar: `code/index.html` (`#games`), `code/js/main.js` (`renderGames`), `code/css/style.css` (bölmə 12), `code/content/games.json`
 Xülasə: Ağ oyun kartları JSON faylından qurulur. Card Kingdom həmişə birincidir (`order: 0`), sonra köhnə saytın 6 oyunu.
 
+## v2 dizayn (2026-12-04, branch `redesign/2026-12`, hələ yalnız lokal)
+- Başlıq "OUR GAMES". `games.json`-da `group: "featured"` olan oyun (Card Kingdom) böyük kartda: solda şəkil, sağda tünd panel — sarı `badge` ("Coming soon"/"Tezliklə"), Saira başlıq, təsvir, kiçik **Wishlist now!** (`data-wishlist`, Steam linki avtomatik).
+- Altda "GAME JAM & PROTOTYPES" (`.subtitle`) və `group: "jam"` olan 6 köhnə oyun: tünd kartlar, ağ başlıq, boz mətn, sarı "Learn more →".
+- Kartlar yarımşəffaf tünd (`rgba(22,20,30,.9)`) — bənövşəyi fon üstündə.
+- Render: `main.js` → `renderFeatured()` + `renderGames()`.
+
+## v1 qeydləri
 ## Necə işləyir
 - `games.json` → `games[]`; `visible !== false` və `featured !== false` olanlar `order`-ə görə sıralanır.
 - Kart: şəkil (2:1, `object-fit: cover`, `loading="lazy"`, en/hündürlük atributları) → başlıq (qalın) → təsvir (#4d4d4d) → nazik xətt → sağda "Learn more →".

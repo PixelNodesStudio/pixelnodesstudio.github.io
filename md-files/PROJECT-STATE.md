@@ -1,5 +1,5 @@
 # PROJECT STATE
-Son yeniləmə: 2026-11-27, nə dəyişdi: sayt canlıdadır (GitHub Actions)
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2 dizayn lokalda hazırdır
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: PixelNodes studiyasının tək səhifəli saytı (statik HTML/CSS/JS, framework yoxdur) Figma PDF-inə görə yenidən quruldu. Lokalda kiçik Node serveri ilə açılır. Canlı sayta (GitHub Pages, `CNAME` = www.pixelnodesgames.com) heç nə göndərilməyib.
 
@@ -49,6 +49,9 @@ Yoxlanıb (2026-11-27): 62 avtomatik brauzer yoxlaması (Steam, adlar EN/AZ, fon
 
 ## Həll olunanlar (2026-11-27)
 Steam linki; adlar EN/AZ; Gill Sans əvəzinə Saira Extra Condensed (başlıq) + Oswald (menyu); düymələr olduğu kimi qalır; lazımsız fayllar silindi; About AZ tərcüməsi təsdiqləndi; resource/ commit olundu; LinkedIn əlavə olundu.
+
+## v2 dizayn (2026-12-04)
+Lokalda hazırdır, branch `redesign/2026-12` (canlı sayt hələ v1-dir, `main`). Yoxlama: 69 avtomatik test (68 keçdi, 1 test səhvi — video artıq 2-ci hissədə idi), telefon/planşet görünüşü baxılıb. Trailer videosu üçün yol istifadəçidən gözlənilir. Canlıya çıxış: `redesign/2026-12` → `main` merge + push (istifadəçinin icazəsi ilə).
 
 ## Canlıya çıxış (2026-11-27)
 **Sayt canlıdadır** (2026-11-27, 18:15): www.pixelnodesgames.com. Pages Source = GitHub Actions (Claude istifadəçinin icazəsi ilə dəyişdi), custom domain toxunulmayıb. `main` force push olundu (tarixçə yenidən yazılmışdı); sonrakı push-lar adi. Form canlıda mailto. Canlı Lighthouse 100/100/100/100. Canlı yoxlama: 60/62 (2 fərq mailto rejimindən), hüquqi səhifələr hamısı keçdi.

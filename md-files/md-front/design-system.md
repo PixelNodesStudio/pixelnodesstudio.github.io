@@ -1,7 +1,13 @@
 # Design system
-Son yeniləmə: 2026-11-27, nə dəyişdi: brend adı qaydası
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: düymə sistemi, divider, rənglər
 Əhatə etdiyi fayllar: `code/css/style.css` (bölmə 1-8, 17-18), `code/css/fonts.css`
 Xülasə: Bütün rənglər, ölçülər və fontlar CSS dəyişənlərindədir. 1920px enində dəyərlər PDF-in piksel ölçülərinə bərabərdir, `clamp()` kiçik ekranlarda kiçildir.
+
+## v2 dizayn (2026-12-04, branch `redesign/2026-12`, hələ yalnız lokal)
+- **Düymə sistemi:** `.btn--primary` = dolu sarı + qara yazı, hover/focus-da 4px qalxır və sarı parıltı (Wishlist, Send). `.btn` = şəffaf + 2px ağ çərçivə, hover-də sarı dolur (Watch trailer, Join our Discord). İkonlar `<svg><use>` ilə, mətn ayrıca `<span>`-da (dil dəyişəndə ikon itməsin).
+- **Divider** (`.divider`): ortada parıldayan 4 guşəli sarı ulduz, iki tərəfdə kənara doğru sönən sarı xətlər.
+- Konteyner 1600px, gutter clamp(20px, 4.2vw, 80px). Kartlar tünd yarımşəffaf, radius 20px.
+- Ulduzlu fon və rəng keçidləri: `sky-background.md`.
 
 ## Rənglər (`:root`)
 `--color-bg #000` · `--color-bg-alt #0a0a0a` (komanda zolağı, footer) · `--color-accent #FFB700` · `--color-text #FFF` · `--color-text-muted #858585` (nav default, ikinci dərəcəli mətn; qara fonda 5.9:1) · `--color-text-soft #c9c9c9` · `--color-card-dark #1f1f1f` · `--color-icon-btn #3a3a3a` · `--color-card-light #FFF` · `--color-ink #111` / `--color-ink-muted #4d4d4d` (ağ kartda mətn; #858585 ağda istifadə olunmur) · `--color-error #c62828` · `--color-success #1b7a3a`.

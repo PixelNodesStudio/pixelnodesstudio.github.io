@@ -1,7 +1,11 @@
 # Assets
-Son yeniləmə: 2026-11-27, nə dəyişdi: favicon dəsti (kök favicon.ico, 96, 192)
+Son yeniləmə: 2026-12-04, nə dəyişdi: v2: yeni loqo faylları
 Əhatə etdiyi fayllar: `docs/images/`, `docs/fonts/`, `docs/video/`, `resource/` (yalnız oxumaq)
 Xülasə: Saytın işlətdiyi hər şəkil, font və video; haradan gəldiyi və vəziyyəti. `resource/`-dakı orijinallara toxunulmayıb, surətlər `docs/`-dadır.
+
+## v2 assetləri (2026-12-04)
+| `docs/images/brand/pixelnodes-mark.png` (512, qara fon) + `-160.png` | istifadəçinin söhbətdə göndərdiyi şəkil (bürc, qara fonda) | var (header) |
+| `docs/images/brand/pixelnodes-mark-white.png` (512, şəffaf fon) | istifadəçinin göndərdiyi ağ bürc | var (About) |
 
 ## Yeni assetlər
 | Saytdakı yol (`docs/...`) | Mənbə | Vəziyyət |

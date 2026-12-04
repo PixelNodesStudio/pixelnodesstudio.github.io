@@ -3,6 +3,7 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-12-04 — **v2 dizayn (lokal, branch `redesign/2026-12`)**: ulduzlu fon + parallax + siçan bürcü, bölmə rəng keçidləri, yeni header loqosu, CK hero əsas giriş (Watch trailer, üzən ox), trailer bölməsi (video gözləyir), featured + game jam kartları, yeni About, Team + Follow the development, tünd Contact — `code/js/sky.js`, `code/index.html`, `code/css/style.css`, `code/js/main.js`, `code/content/*.json`, `docs/images/brand/pixelnodes-mark*`
 - 2026-11-27 — Favicon: kökdə /favicon.ico (16/32/48), 96 və 192px PNG, bütün səhifələrdə link-lər; Google axtarışındakı köhnə ikonun yenilənməsi üçün — `code/favicon.ico`, `docs/images/brand/`, `code/index.html`, hüquqi səhifələr, `code/404.html`
 - 2026-11-27 — **Sayt canlıya çıxdı**: `main` force push, Pages Source → GitHub Actions, workflow uğurlu; canlı Lighthouse 100×4 — GitHub
 - 2026-11-27 — Canlıya çıxış hazırlığı: `build.js` (code/+docs/ → dist/), GitHub Actions yayımı, `npm run build`; canlı form mailto rejimi; Privacy Policy formun real işləməsinə uyğunlaşdı — `.github/workflows/deploy.yml`, `code/backend/build.js`, `code/js/config.js`, `code/js/main.js`, `code/privacy-policy/`, `package.json`
