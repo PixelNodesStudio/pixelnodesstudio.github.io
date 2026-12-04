@@ -3,6 +3,7 @@ Son yeniləmə: 2026-11-26, nə dəyişdi: redesign jurnalı başladı
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Ən yeni yuxarıda. Hər dəyişiklik bir sətir: tarix — nə — harada.
 
+- 2026-12-04 — Windows Firewall: Node.js üçün Private şəbəkədə TCP 3000 icazəsi (komanda linki bloklanırdı) — sistem ayarı, repoda fayl yoxdur
 - 2026-12-04 — Komanda üçün şəbəkədə açılan server: `START-LOCAL-TEAM.bat`, `HOST=0.0.0.0` dəstəyi, IP-ləri göstərir — `START-LOCAL-TEAM.bat`, `code/backend/dev-server.js`
 - 2026-12-04 — Treyler: YouTube (klikdən sonra, youtube-nocookie), play düyməsi işlək `<button>` oldu və mərkəzləndi; Privacy/Cookies YouTube bölməsi (EN/AZ) — `code/index.html`, `code/js/main.js`, `code/css/style.css`, `code/content/games.json`, hüquqi səhifələr
 - 2026-12-04 — **v2 dizayn (lokal, branch `redesign/2026-12`)**: ulduzlu fon + parallax + siçan bürcü, bölmə rəng keçidləri, yeni header loqosu, CK hero əsas giriş (Watch trailer, üzən ox), trailer bölməsi (video gözləyir), featured + game jam kartları, yeni About, Team + Follow the development, tünd Contact — `code/js/sky.js`, `code/index.html`, `code/css/style.css`, `code/js/main.js`, `code/content/*.json`, `docs/images/brand/pixelnodes-mark*`

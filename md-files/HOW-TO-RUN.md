@@ -20,7 +20,7 @@ Saytı açan kiçik proqram üçün **Node.js** lazımdır (pulsuzdur). Bu komp�
 2. Qara pəncərədə "Komanda ucun ... bu linkler:" altında `http://192.168....:3000` kimi link görünəcək. Onu komandaya göndər.
 3. Windows "Allow access" (İcazə ver) pəncərəsi çıxarsa, bas.
 4. Komanda bu linki öz brauzerində açır (sənin kompüterin açıq və pəncərə bağlı olmamalıdır).
-Açılmırsa: Windows Ayarlar → Network & Internet → Ethernet (və ya Wi-Fi) → Network profile type: **Private** seç, sonra faylı yenidən aç.
+Açılmırsa: Windows Ayarlar → Network & Internet → Ethernet (və ya Wi-Fi) → Network profile type: **Private** seç, sonra faylı yenidən aç. Bu kompüterdə Firewall icazəsi artıq əlavə olunub ("PixelNodes local site (team preview)"). Kompüterin IP-si dəyişə bilər (router verir) — hər dəfə qara pəncərədəki linkə bax.
 
 ## Dayandırmaq
 Qara pəncərəni bağla. Bu qədər.
