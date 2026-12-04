@@ -21,6 +21,9 @@ Diqqət: Source hələ "Deploy from a branch" ikən yeni `main` push olunsa, say
 - Yayımdan sonra bəzi CDN serverləri köhnə səhifəni ~10 dəqiqə saxlaya bilər (max-age 600).
 - Gələcək dərs: Source-u həmişə push-dan ƏVVƏL yoxla (Settings → Pages-də "GitHub Actions" yazılmalıdır).
 
+## v2 yayımı (2026-12-04)
+`redesign/2026-12` → `main` fast-forward, adi push (force lazım olmadı), Actions uğurlu (~10 dəq. növbə). Canlı yoxlama: treyler/hüquqi səhifələr/404-lər keçdi; ana səhifənin tam testi və Lighthouse yavaş internet (~35KB/s) səbəbindən vaxt limitinə düşdü.
+
 ## Əlaqə formu canlıda
 İstifadəçi seçimi (2026-11-27): **hələlik e-poçt proqramı açılsın** (mailto). Sayt serversiz işləyir; mesaj ziyarətçinin öz e-poçt hesabından gedir. Privacy Policy buna uyğun yazılıb.
 Sonra xidmət qoşmaq istəsək:
