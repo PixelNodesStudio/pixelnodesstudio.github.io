@@ -6,12 +6,13 @@
  *     everything else -> code/
  * - Never serves code/backend/ or hidden files (.env, .git ...).
  * - POST /api/contact -> contact-handler.js (dry-run by default, no real e-mail).
- * - Listens on 127.0.0.1 only (not reachable from the network).
+ * - Listens on 127.0.0.1 only by default; HOST=0.0.0.0 shares it on the local network (team preview).
  * Docs: md-files/md-back/dev-server.md, md-files/md-back/contact-form.md
  */
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const { handleContact, createRateLimiter } = require('./contact-handler.js');
 const { escapeHtml } = require('../js/contact-validation.js');
 
@@ -29,7 +30,9 @@ const LOG_FILE = path.join(LOG_DIR, 'messages.log');
 
 loadEnv(path.join(ROOT, '.env'));
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = '127.0.0.1';
+// 127.0.0.1 = only this computer (default, START-LOCAL.bat).
+// HOST=0.0.0.0 = also other computers on the same network (START-LOCAL-TEAM.bat).
+const HOST = process.env.HOST === '0.0.0.0' ? '0.0.0.0' : '127.0.0.1';
 const MODE = (process.env.CONTACT_MODE || 'dry-run').toLowerCase();
 
 const MIME = {
@@ -265,6 +268,16 @@ function openBrowser() {
 server.listen(PORT, HOST, () => {
   console.log('');
   console.log(`  PixelNodes local site is running: http://localhost:${PORT}`);
+  if (HOST === '0.0.0.0') {
+    const lan = [];
+    Object.values(os.networkInterfaces()).forEach((list) => (list || []).forEach((a) => {
+      if (a.family === 'IPv4' && !a.internal) lan.push(a.address);
+    }));
+    console.log('');
+    console.log('  Komanda ucun (eyni sebekede, Ethernet/Wi-Fi) bu linkler:');
+    lan.forEach((ip) => console.log(`    http://${ip}:${PORT}`));
+    if (!lan.length) console.log('    (sebeke adresi tapilmadi)');
+  }
   console.log('  Sayt lokalda isleyir. Dayandirmaq ucun bu pencereni bagla.');
   console.log('');
   openBrowser();

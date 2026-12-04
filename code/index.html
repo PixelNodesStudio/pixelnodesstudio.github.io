@@ -126,7 +126,8 @@
       </a>
     </section>
 
-    <!-- GAMEPLAY TRAILER (video is added later, see md-files/md-front/home-and-card-kingdom.md) -->
+    <!-- GAMEPLAY TRAILER: YouTube video, loaded only after the visitor presses play (privacy, speed).
+         The video id lives in code/content/games.json (card-kingdom.trailerYoutubeId). Docs: md-files/md-front/home-and-card-kingdom.md -->
     <section id="trailer" class="trailer section" aria-labelledby="trailer-title" data-nav-section="home" data-bg="#000000">
       <div class="container">
         <h2 id="trailer-title" class="title">
@@ -136,8 +137,11 @@
         <div class="trailer__frame" data-trailer>
           <img class="trailer__poster" src="/images/games/card-kingdom/hero-poster-1920.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
           <div class="trailer__overlay">
-            <span class="trailer__play" aria-hidden="true"><svg focusable="false"><use href="#i-play"/></svg></span>
-            <p class="trailer__soon" data-en="Trailer coming soon" data-az="Treyler tezliklə">Trailer coming soon</p>
+            <button class="trailer__play" type="button" data-trailer-play disabled aria-label="Play the Card Kingdom gameplay trailer" data-en-label="Play the Card Kingdom gameplay trailer" data-az-label="Card Kingdom oyun treylerini oynat">
+              <svg aria-hidden="true" focusable="false"><use href="#i-play"/></svg>
+            </button>
+            <p class="trailer__soon" data-trailer-soon data-en="Trailer coming soon" data-az="Treyler tezliklə">Trailer coming soon</p>
+            <p class="trailer__note" data-trailer-note hidden data-en="Plays from YouTube (privacy-enhanced mode). YouTube's privacy policy applies." data-az="Video YouTube-dan oynadılır (məxfilik rejimi). YouTube-un məxfilik siyasəti tətbiq olunur.">Plays from YouTube (privacy-enhanced mode). YouTube's privacy policy applies.</p>
           </div>
         </div>
       </div>

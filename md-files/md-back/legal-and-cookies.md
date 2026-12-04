@@ -1,5 +1,5 @@
 # Hüquqi səhifələr və cookie
-Son yeniləmə: 2026-11-27, nə dəyişdi: hüquqi səhifələr EN + AZ
+Son yeniləmə: 2026-12-04, nə dəyişdi: YouTube treyleri əlavə olundu
 Əhatə etdiyi fayllar: `code/privacy-policy/index.html`, `code/terms-of-service/index.html`, `code/cookies-policy/index.html`, `code/sitemap.xml`
 Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın həqiqətən etdiyini yazır. Hüquqşünas yoxlamalıdır; hüquqi qərar tələb edən yerlər boş saxlanılıb.
 
@@ -8,6 +8,9 @@ Xülasə: Üç hüquqi səhifənin QARALAMASI hazırdır. Onlar yalnız saytın 
 - Üçüncü tərəf yükləmələri: **yoxdur** (köhnə saytdakı Google Fonts və particles.js CDN çıxarıldı; fontlar özümüzdə). Avtomatik test bunu təsdiqləyir ("no third-party requests").
 - Brauzerdə saxlanan: yalnız `localStorage['pn-lang']` (dil seçimi, düyməyə basanda). Funksionaldır → razılıq banneri lazım deyil, Cookies Policy-də cədvəldə yazılıb.
 - Nəticə: **cookie banner əlavə olunmadı.** Gələcəkdə analitika əlavə olunsa, banner (Accept/Decline, razılıqsız skript yüklənməsin) lazım olacaq.
+
+## YouTube (2026-12-04)
+Treyler YouTube-dan klik-sonra-yüklə (facade) + `youtube-nocookie.com` ilə. Klikdən əvvəl heç bir YouTube sorğusu yoxdur (avtomatik test). Privacy (EN/AZ) "Gameplay trailer (YouTube)" bölməsi, Cookies (EN/AZ) "YouTube trailer" bölməsi əlavə olundu; "we do not use cookies" → "our website does not set cookies itself". Play düyməsinin altında qısa qeyd var. Cookie banner hələ yoxdur — TODO(legal): klik + qeyd AB üçün kifayət edirmi, hüquqşünas təsdiqləsin.
 
 ## Rekvizitlər
 "Pixelnodes Studio" MMC, pixelnodesofficial@gmail.com.

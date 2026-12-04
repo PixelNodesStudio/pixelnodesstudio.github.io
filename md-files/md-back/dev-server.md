@@ -1,5 +1,5 @@
 # Lokal server
-Son yeniləmə: 2026-11-26, nə dəyişdi: ilk versiya
+Son yeniləmə: 2026-12-04, nə dəyişdi: HOST=0.0.0.0 ilə şəbəkədə paylaşma
 Əhatə etdiyi fayllar: `code/backend/dev-server.js`, `START-LOCAL.bat`, `package.json`, `.claude/launch.json` (yalnız Claude alətləri üçün, gitignore)
 Xülasə: Kiçik Node serveri saytı canlıdakı kimi ünvanlarla göstərir, amma faylları yeni qovluqlardan götürür. Yalnız bu kompüterdən açılır.
 
@@ -13,8 +13,11 @@ Xülasə: Kiçik Node serveri saytı canlıdakı kimi ünvanlarla göstərir, am
 | `/api/contact` (POST) | `contact-handler.js` |
 Qadağan: `/backend/*`, nöqtə ilə başlayan hər hissə (`.env`, `.git`), `..` ilə qovluqdan çıxış → 404. Qovluq → `index.html` (sonda `/` yoxdursa 301). Tapılmayan → `code/404.html`.
 
+## Komanda üçün şəbəkədə paylaşma (2026-12-04)
+`START-LOCAL-TEAM.bat` = `HOST=0.0.0.0` ilə eyni server: eyni şəbəkədəki kompüterlər `http://<bu PC-nin IP>:3000` ilə açır (server açılanda IP-ləri yazır, məs. http://192.168.1.74:3000). Standart `START-LOCAL.bat` yenə yalnız bu kompüterdir. Qadağalar (backend, gizli fayllar, `..`) şəbəkədə də işləyir (yoxlanıb). Windows Firewall: ilk dəfə "Allow access" lazımdır; şəbəkə profili "Public" olsa digər kompüterlər bloklana bilər (2026-12-04-də bu PC-nin Ethernet profili Public idi).
+
 ## Xüsusiyyətlər
-- `127.0.0.1:3000` (PORT dəyişəni). Şəbəkəyə açıq deyil.
+- Standart `127.0.0.1:3000` (PORT dəyişəni) — şəbəkəyə açıq deyil; `HOST=0.0.0.0` olanda şəbəkəyə açıq.
 - `.env` öz kiçik oxuyucusu ilə oxunur (asılılıq yoxdur).
 - `Cache-Control: no-cache` (dəyişikliklər dərhal görünür), `X-Content-Type-Options: nosniff`.
 - `OPEN_BROWSER=1` olanda brauzeri açır; port məşğuldursa yenə brauzeri açır və xəbər verir.

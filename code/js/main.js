@@ -293,11 +293,46 @@
     }
   }
 
+  // Gameplay trailer: a YouTube "facade". Nothing loads from YouTube until the visitor presses play;
+  // then the player is embedded from youtube-nocookie.com (privacy-enhanced mode).
+  var trailerFrame = $('[data-trailer]');
+  function renderTrailer() {
+    if (!trailerFrame || !content.games || trailerFrame.getAttribute('data-playing') === 'true') return;
+    var ck = (content.games.games || []).filter(function (g) { return g.id === 'card-kingdom'; })[0];
+    var id = ck && /^[A-Za-z0-9_-]{11}$/.test(ck.trailerYoutubeId || '') ? ck.trailerYoutubeId : '';
+    var btn = $('[data-trailer-play]', trailerFrame);
+    var soon = $('[data-trailer-soon]', trailerFrame);
+    var note = $('[data-trailer-note]', trailerFrame);
+    trailerFrame.setAttribute('data-youtube-id', id);
+    if (btn) btn.disabled = !id;
+    if (soon) soon.hidden = !!id;
+    if (note) note.hidden = !id;
+  }
+  if (trailerFrame) {
+    trailerFrame.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-trailer-play]');
+      var id = trailerFrame.getAttribute('data-youtube-id');
+      if (!btn || btn.disabled || !id) return;
+      var iframe = el('iframe', {
+        class: 'trailer__video',
+        src: 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&hl=' + lang,
+        title: lang === 'az' ? 'Card Kingdom oyun treyleri' : 'Card Kingdom gameplay trailer',
+        allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share',
+        allowfullscreen: '',
+        referrerpolicy: 'strict-origin-when-cross-origin'
+      });
+      trailerFrame.setAttribute('data-playing', 'true');
+      trailerFrame.replaceChildren(iframe);
+      iframe.focus();
+    });
+  }
+
   function renderAll() {
     renderGames();
     renderWishlist();
     renderTeam();
     renderAbout();
+    renderTrailer();
     protectBrand(document.body);
   }
   onLangChange.push(renderAll);

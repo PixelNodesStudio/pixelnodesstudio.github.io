@@ -1,5 +1,5 @@
 {
-  "_help": "Oyunlar. 'group': 'featured' = böyük kart (Card Kingdom), 'jam' = Game jam & prototypes kartları. Kiçik 'order' əvvəl göstərilir. 'visible': false gizlədir. 'badge' kartdakı sarı etiketdir (məs. Coming soon). 'url' boş olsa 'Learn more' deaktiv görünür. Ətraflı: md-files/md-back/content-data.md",
+  "_help": "Oyunlar. 'group': 'featured' = böyük kart (Card Kingdom), 'jam' = Game jam & prototypes kartları. Kiçik 'order' əvvəl göstərilir. 'visible': false gizlədir. 'badge' kartdakı sarı etiketdir (məs. Coming soon). 'url' boş olsa 'Learn more' deaktiv görünür. Ətraflı: md-files/md-back/content-data.md 'trailerYoutubeId' = Gameplay trailer bölməsindəki YouTube videosunun kodu (youtu.be/KOD).",
   "games": [
     {
       "id": "card-kingdom",
@@ -22,6 +22,7 @@
       "imageHeight": 367,
       "steamUrl": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
       "url": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
+      "trailerYoutubeId": "9pjha0FE4EY",
       "platforms": [
         "pc"
       ]

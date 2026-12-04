@@ -1,5 +1,5 @@
 # DECISIONS
-Son yeniləmə: 2026-12-04, nə dəyişdi: v2 dizayn qərarları
+Son yeniləmə: 2026-12-04, nə dəyişdi: YouTube treyleri, komanda serveri
 Əhatə etdiyi fayllar: bütün repo
 Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə verilən sual və onun cavabı.
 
@@ -52,6 +52,10 @@ Xülasə: Verilən qərarlar və səbəbləri. "Soruşuldu" = istifadəçiyə ve
 - Rənglər: oyunlar bənövşəyi #3b2a73, team/contact qızılı-qəhvəyi #33260a (konseptdən bir az tünd, kart oxunaqlığı üçün).
 - Footer-də köhnə tam loqo qaldı (konseptdə belədir).
 - EN/AZ düyməsi saxlanıldı (konseptdə görünmür).
+
+## 2026-12-04 (ikinci tur)
+- Treyler: istifadəçi **YouTube** seçdi (https://youtu.be/9pjha0FE4EY). Mən klikdən sonra yüklənən (facade) + youtube-nocookie variantını seçdim: sayt sürətli qalır, play basılmayana qədər YouTube-a heç nə getmir, cookie banner hələ lazım olmur (hüquqi təsdiq TODO).
+- Komanda üçün: standart server təhlükəsiz qalsın deyə (yalnız bu PC) ayrıca `START-LOCAL-TEAM.bat` yaradıldı.
 
 ## Özüm verdiyim qərarlar
 - **Stack dəyişmədi**: statik HTML/CSS/JS, framework yoxdur. Yalnız lokal Node server (asılılıq: nodemailer, yalnız SMTP rejimi üçün).

@@ -1,5 +1,5 @@
 # Home + Card Kingdom hero
-Son yeniləmə: 2026-12-04, nə dəyişdi: v2: Connect bölməsi çıxdı, CK hero əsas giriş oldu, trailer bölməsi
+Son yeniləmə: 2026-12-04, nə dəyişdi: trailer: YouTube (klikdən sonra yüklənir)
 Əhatə etdiyi fayllar: `code/index.html` (`#home`, `#card-kingdom`), `code/js/main.js` (bölmə 4), `code/css/style.css` (bölmə 10-11), `docs/video/card-kingdom/`, `docs/images/games/card-kingdom/`
 Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli. Aşağıda tam ekran Card Kingdom: trailer videosu fonda, ortada loqo, təsvir, "Wishlist now!".
 
@@ -8,7 +8,9 @@ Xülasə: Sayt açılanda "CONNECT TO OUR WORLDS" + iki düymə + bürc şəkli.
 - `#home` indi Card Kingdom hero-dur: video fonda, mətn solda (konteyner daxilində), solda və aşağıda tünd keçid (aşağıda qara ulduzlu fona qarışır).
 - Düymələr: **Wishlist now!** (`.btn--primary`: dolu sarı, Steam ikonu, hover-də 4px qalxır + sarı parıltı) və **Watch trailer** (`.btn`: ağ çərçivə, play ikonu, hover-də sarı dolur) → `#trailer`.
 - **Yumru ox** (`.scroll-cue`): aşağı-mərkəzdə, 2.8s-lik yavaş yuxarı-aşağı hərəkət (`cue-float`), basanda `#trailer`-ə. Reduced-motion-da hərəkətsiz.
-- **Trailer bölməsi** (`#trailer`, nav-da Home sayılır): "GAMEPLAY TRAILER" + 16:9 yuvarlaq çərçivə. Hələ video yoxdur: poster (tutqun) + sarı play + "Trailer coming soon". Video gələndə `.trailer__frame` içinə `<video controls class="trailer__video">` (və ya embed) qoyulacaq — yol istifadəçi ilə seçiləcək (bax `md-back/deploy-notes.md`).
+- **Trailer bölməsi** (`#trailer`, nav-da Home sayılır): "GAMEPLAY TRAILER" + 16:9 yuvarlaq çərçivə. Video **YouTube**-dadır (istifadəçi seçimi, 2026-12-04): kod `games.json` → `card-kingdom.trailerYoutubeId` (`9pjha0FE4EY`). "Facade": əvvəl yalnız bizim poster + sarı play düyməsi + kiçik qeyd ("Plays from YouTube…"); YouTube-a heç bir sorğu getmir. Play basılanda `youtube-nocookie.com/embed/ID?autoplay=1&rel=0` iframe yaranır. ID boşdursa düymə deaktiv, "Trailer coming soon" görünür. Kod: `main.js` → `renderTrailer()` + klik handler.
+- Play düyməsi əvvəl sadəcə şəkil idi (basanda heç nə olmurdu) — indi əsl `<button>`-dur, üçbucaq vizual olaraq mərkəzə çəkilib, hover-də böyüyür və parlayır.
+- **Diqqət (2026-12-04):** YouTube videosu hələ **Private**-dir → saytda "This video is private" görünür. İstifadəçi onu Unlisted və ya Public etməli, "Allow embedding" açıq olmalıdır.
 
 ## Köhnə (v1) qeydlər
 ## Home ("Connect to our worlds")

@@ -1,5 +1,5 @@
 # HOW TO RUN (saytı öz kompüterində açmaq)
-Son yeniləmə: 2026-11-27, nə dəyişdi: build əmri
+Son yeniləmə: 2026-12-04, nə dəyişdi: komanda üçün START-LOCAL-TEAM.bat
 Əhatə etdiyi fayllar: `START-LOCAL.bat`, `package.json`, `code/backend/dev-server.js`
 Xülasə: Saytı açmaq üçün bir faylı iki dəfə klikləmək kifayətdir. Sayt yalnız sənin kompüterində açılır, internetə heç nə getmir.
 
@@ -14,6 +14,13 @@ Saytı açan kiçik proqram üçün **Node.js** lazımdır (pulsuzdur). Bu komp�
 2. **START-LOCAL.bat** faylına iki dəfə kliklə.
 3. Qara pəncərə açılır. İlk dəfə bir dəqiqə gözlə (lazımi paketlər qurulur).
 4. Brauzer özü açılır: **http://localhost:3000**. Açılmasa, bu ünvanı brauzerə özün yaz.
+
+## Komandaya göstərmək (eyni şəbəkədə)
+1. **START-LOCAL-TEAM.bat** faylına iki dəfə kliklə.
+2. Qara pəncərədə "Komanda ucun ... bu linkler:" altında `http://192.168....:3000` kimi link görünəcək. Onu komandaya göndər.
+3. Windows "Allow access" (İcazə ver) pəncərəsi çıxarsa, bas.
+4. Komanda bu linki öz brauzerində açır (sənin kompüterin açıq və pəncərə bağlı olmamalıdır).
+Açılmırsa: Windows Ayarlar → Network & Internet → Ethernet (və ya Wi-Fi) → Network profile type: **Private** seç, sonra faylı yenidən aç.
 
 ## Dayandırmaq
 Qara pəncərəni bağla. Bu qədər.

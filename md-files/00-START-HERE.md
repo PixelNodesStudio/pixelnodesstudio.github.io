@@ -18,7 +18,7 @@ Xülasə: Bu fayl giriş qapısıdır. Hər sessiyada əvvəlcə bunu, sonra `PR
 | `PROJECT-STATE.md` | Qovluq xəritəsi, hazırkı vəziyyət, açıq məsələlər, istifadəçidən gözlənilən materiallar, dizayndan əvvəlki vəziyyət |
 | `CHANGELOG.md` | Qısa jurnal, ən yeni yuxarıda |
 | `DECISIONS.md` | Qərarlar, səbəbləri, verilən suallar və cavablar |
-| `HOW-TO-RUN.md` | Windows-da saytı lokalda açmaq (sadə dil) |
+| `HOW-TO-RUN.md` (+ komanda üçün START-LOCAL-TEAM.bat) | Windows-da saytı lokalda açmaq (sadə dil) |
 | `PROMPT-redesign.md` | Redesign tapşırığının tam mətni |
 | `md-front/sky-background.md` | Ulduzlu arxa plan (parallax, siçan effekti) və bölmə rəng keçidləri |
 | `md-front/design-system.md` | Rənglər, fontlar, düymə/hover/kursor qaydaları |
