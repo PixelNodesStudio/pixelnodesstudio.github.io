@@ -143,72 +143,103 @@
   }
 
   var gamesGrid = $('[data-games-grid]');
-  function renderGames() {
-    if (!gamesGrid || !content.games) return;
-    var labels = { en: 'Learn more', az: 'Ətraflı' };
-    var frag = document.createDocumentFragment();
-    visibleSorted(content.games.games)
-      .filter(function (g) { return g.featured !== false; })
-      .forEach(function (game) {
-        var link = isSafeUrl(game.url) ? game.url : (isSafeUrl(game.steamUrl) ? game.steamUrl : '');
-        var img = el('img', {
-          class: 'game-card__img',
-          src: game.image,
-          alt: game.title,
-          width: game.imageWidth || 600,
-          height: game.imageHeight || 300,
-          loading: 'lazy',
-          decoding: 'async'
-        });
-        if (game.imageFallback) {
-          img.addEventListener('error', function onErr() {
-            img.removeEventListener('error', onErr);
-            img.src = game.imageFallback;
-          });
-        }
-        var more;
-        if (link) {
-          more = el('a', { class: 'learn-more', href: link, target: '_blank', rel: 'noopener noreferrer' }, [
-            el('span', { text: labels[lang] }),
-            el('span', { class: 'sr-only', text: (lang === 'az' ? ' — ' : ' about ') + game.title }),
-            icon('arrow')
-          ]);
-        } else {
-          // No link: show a disabled label instead of a broken link
-          more = el('span', { class: 'learn-more is-disabled', 'aria-disabled': 'true', title: lang === 'az' ? 'Link tezliklə' : 'Link coming soon' }, [
-            el('span', { text: labels[lang] }), icon('arrow')
-          ]);
-        }
-        frag.appendChild(el('li', { class: 'game-card', 'data-platforms': (game.platforms || []).join(' ') }, [
-          img,
-          el('div', { class: 'game-card__body' }, [
-            el('h3', { class: 'game-card__title', text: game.title }),
-            el('p', { class: 'game-card__text', text: pick(game.description) })
-          ]),
-          el('div', { class: 'game-card__footer' }, [more])
-        ]));
+  var featuredBox = $('[data-featured-game]');
+  var LEARN = { en: 'Learn more', az: 'Ətraflı' };
+  var WISH = { en: 'Wishlist now!', az: 'İstək siyahısına əlavə et' };
+
+  function gameImage(game, cls) {
+    var img = el('img', {
+      class: cls,
+      src: game.image,
+      alt: game.title,
+      width: game.imageWidth || 600,
+      height: game.imageHeight || 300,
+      loading: 'lazy',
+      decoding: 'async'
+    });
+    if (game.imageFallback) {
+      img.addEventListener('error', function onErr() {
+        img.removeEventListener('error', onErr);
+        img.src = game.imageFallback;
       });
+    }
+    return img;
+  }
+
+  function gameLink(game) {
+    return isSafeUrl(game.url) ? game.url : (isSafeUrl(game.steamUrl) ? game.steamUrl : '');
+  }
+
+  function renderFeatured(game) {
+    if (!featuredBox) return;
+    if (!game) { featuredBox.replaceChildren(); return; }
+    var body = [];
+    if (game.badge && pick(game.badge)) body.push(el('p', { class: 'badge', text: pick(game.badge) }));
+    body.push(el('h3', { class: 'featured__title', text: game.title }));
+    body.push(el('p', { class: 'featured__text', text: pick(game.description) }));
+    var wish = el('a', { class: 'btn btn--primary btn--sm', href: '#', 'data-wishlist': '', 'aria-disabled': 'true' }, [
+      icon('steam'), el('span', { text: WISH[lang] })
+    ]);
+    body.push(el('div', { class: 'featured__actions' }, [wish]));
+    featuredBox.replaceChildren(el('article', { class: 'featured' }, [
+      el('div', { class: 'featured__media' }, [gameImage(game, 'featured__img')]),
+      el('div', { class: 'featured__body' }, body)
+    ]));
+  }
+
+  function renderGames() {
+    if (!content.games) return;
+    var list = visibleSorted(content.games.games).filter(function (g) { return g.featured !== false; });
+    renderFeatured(list.filter(function (g) { return g.group === 'featured'; })[0]);
+    if (!gamesGrid) return;
+    var frag = document.createDocumentFragment();
+    list.filter(function (g) { return g.group !== 'featured'; }).forEach(function (game) {
+      var link = gameLink(game);
+      var more;
+      if (link) {
+        more = el('a', { class: 'learn-more', href: link, target: '_blank', rel: 'noopener noreferrer' }, [
+          el('span', { text: LEARN[lang] }),
+          el('span', { class: 'sr-only', text: (lang === 'az' ? ' — ' : ' about ') + game.title }),
+          icon('arrow')
+        ]);
+      } else {
+        // No link: show a disabled label instead of a broken link
+        more = el('span', { class: 'learn-more is-disabled', 'aria-disabled': 'true', title: lang === 'az' ? 'Link tezliklə' : 'Link coming soon' }, [
+          el('span', { text: LEARN[lang] }), icon('arrow')
+        ]);
+      }
+      frag.appendChild(el('li', { class: 'game-card', 'data-platforms': (game.platforms || []).join(' ') }, [
+        gameImage(game, 'game-card__img'),
+        el('div', { class: 'game-card__body' }, [
+          el('h4', { class: 'game-card__title', text: game.title }),
+          el('p', { class: 'game-card__text', text: pick(game.description) })
+        ]),
+        el('div', { class: 'game-card__footer' }, [more])
+      ]));
+    });
     gamesGrid.replaceChildren(frag);
   }
 
   function renderWishlist() {
-    var btn = $('[data-wishlist]');
-    if (!btn || !content.games) return;
+    if (!content.games) return;
     var ck = (content.games.games || []).filter(function (g) { return g.id === 'card-kingdom'; })[0];
     var url = ck && isSafeUrl(ck.steamUrl) ? ck.steamUrl : '';
-    if (url) {
-      btn.setAttribute('href', url);
-      btn.setAttribute('target', '_blank');
-      btn.setAttribute('rel', 'noopener noreferrer');
-      btn.removeAttribute('aria-disabled');
-      btn.removeAttribute('tabindex');
-    } else {
-      // No Steam link in games.json: keep the button visibly disabled
-      btn.setAttribute('aria-disabled', 'true');
-      btn.removeAttribute('href');
-      btn.setAttribute('role', 'link');
-      btn.setAttribute('tabindex', '-1');
-    }
+    $all('[data-wishlist]').forEach(function (btn) {
+      if (url) {
+        btn.setAttribute('href', url);
+        btn.setAttribute('target', '_blank');
+        btn.setAttribute('rel', 'noopener noreferrer');
+        btn.removeAttribute('aria-disabled');
+        btn.removeAttribute('tabindex');
+        btn.removeAttribute('role');
+      } else {
+        // No Steam link in games.json: keep the button visibly disabled
+        btn.setAttribute('aria-disabled', 'true');
+        btn.removeAttribute('href');
+        btn.setAttribute('role', 'link');
+        btn.setAttribute('tabindex', '-1');
+      }
+    });
   }
 
   var teamGrid = $('[data-team-grid]');
@@ -251,7 +282,10 @@
     if (!data) return;
     $all('[data-about]').forEach(function (node) {
       var key = node.getAttribute('data-about');
-      if (typeof data[key] === 'string' && data[key]) node.textContent = data[key];
+      if (typeof data[key] === 'string') {
+        node.textContent = data[key];
+        node.hidden = data[key] === '';
+      }
     });
     var box = $('[data-about-paragraphs]');
     if (box && Array.isArray(data.paragraphs)) {
@@ -269,7 +303,7 @@
   onLangChange.push(renderAll);
 
   var contentReady = Promise.all([
-    gamesGrid || $('[data-wishlist]') ? loadJson('/content/games.json').then(function (d) { content.games = d; }) : null,
+    gamesGrid || featuredBox || $('[data-wishlist]') ? loadJson('/content/games.json').then(function (d) { content.games = d; }) : null,
     teamGrid ? loadJson('/content/team.json').then(function (d) { content.team = d; }) : null,
     $('[data-about]') ? loadJson('/content/about.json').then(function (d) { content.about = d; }) : null
   ]).then(renderAll).catch(function (err) {

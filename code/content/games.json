@@ -1,15 +1,20 @@
 {
-  "_help": "Oyunlar siyahısı. Kiçik 'order' rəqəmi əvvəl göstərilir (Card Kingdom = 0). 'visible': false oyunu gizlədir. 'url' boş olsa 'Learn more' düyməsi deaktiv görünür. Ətraflı: md-files/md-back/content-data.md",
+  "_help": "Oyunlar. 'group': 'featured' = böyük kart (Card Kingdom), 'jam' = Game jam & prototypes kartları. Kiçik 'order' əvvəl göstərilir. 'visible': false gizlədir. 'badge' kartdakı sarı etiketdir (məs. Coming soon). 'url' boş olsa 'Learn more' deaktiv görünür. Ətraflı: md-files/md-back/content-data.md",
   "games": [
     {
       "id": "card-kingdom",
       "order": 0,
+      "group": "featured",
       "featured": true,
       "visible": true,
+      "badge": {
+        "en": "Coming soon",
+        "az": "Tezliklə"
+      },
       "title": "Card Kingdom",
       "description": {
         "en": "Stack cards, merge them and grow your kingdom during the day, and protect your land against waves of bandits at night. A survival micro-RTS card game that takes you from survival to ruler of the island.",
-        "az": ""
+        "az": "Gündüz kartları üst-üstə qoy, birləşdir və krallığını böyüt, gecə isə torpağını quldur dalğalarından qoru. Səni sağ qalmaqdan adanın hökmdarlığına aparan survival micro-RTS kart oyunu."
       },
       "image": "/images/games/card-kingdom/cover.webp",
       "imageFallback": "/images/games/card-kingdom/cover.jpg",
@@ -17,11 +22,14 @@
       "imageHeight": 367,
       "steamUrl": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
       "url": "https://store.steampowered.com/app/4115910/Card_Kingdom/",
-      "platforms": ["pc"]
+      "platforms": [
+        "pc"
+      ]
     },
     {
       "id": "legend-of-the-simurg",
       "order": 1,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Legend of the Simurg",
@@ -35,11 +43,15 @@
       "imageHeight": 550,
       "steamUrl": "https://store.steampowered.com/app/3796670/Simurg_Efsanesi/",
       "url": "https://store.steampowered.com/app/3796670/Simurg_Efsanesi/",
-      "platforms": ["pc", "console"]
+      "platforms": [
+        "pc",
+        "console"
+      ]
     },
     {
       "id": "rhythm-of-the-rain",
       "order": 2,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Rhythm of The Rain",
@@ -51,11 +63,14 @@
       "imageWidth": 315,
       "imageHeight": 250,
       "url": "https://pixelnodesstudio.itch.io/rhythm-of-the-rain",
-      "platforms": ["pc"]
+      "platforms": [
+        "pc"
+      ]
     },
     {
       "id": "error-404-still-working",
       "order": 3,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Error 404: Still working",
@@ -67,11 +82,14 @@
       "imageWidth": 315,
       "imageHeight": 250,
       "url": "https://pixelnodesstudio.itch.io/error-404-still-working",
-      "platforms": ["pc"]
+      "platforms": [
+        "pc"
+      ]
     },
     {
       "id": "tower-of-seven",
       "order": 4,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Tower of Seven",
@@ -83,11 +101,15 @@
       "imageWidth": 315,
       "imageHeight": 250,
       "url": "https://pixelnodesstudio.itch.io/tower-of-seven",
-      "platforms": ["pc", "mobile"]
+      "platforms": [
+        "pc",
+        "mobile"
+      ]
     },
     {
       "id": "snake-on-the-line",
       "order": 5,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Snake On The Line",
@@ -99,11 +121,14 @@
       "imageWidth": 315,
       "imageHeight": 250,
       "url": "https://pixelnodesstudio.itch.io/snake-on-the-line",
-      "platforms": ["pc"]
+      "platforms": [
+        "pc"
+      ]
     },
     {
       "id": "truth-or-dare",
       "order": 6,
+      "group": "jam",
       "featured": true,
       "visible": true,
       "title": "Truth or Dare",
@@ -116,7 +141,9 @@
       "imageWidth": 960,
       "imageHeight": 550,
       "url": "https://play.google.com/store/apps/details?id=com.smthGames.DC&pli=1",
-      "platforms": ["mobile"]
+      "platforms": [
+        "mobile"
+      ]
     }
   ]
 }

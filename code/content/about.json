@@ -1,32 +1,28 @@
 {
-  "_help": "About bölməsinin mətni. 'en' ingiliscə, 'az' azərbaycanca. Hər abzas 'paragraphs' siyahısında ayrıca sətirdir. Ətraflı: md-files/md-back/content-data.md",
-  "_source": "EN mətn dizayn PDF-indən (resource/pixel-nodes-website.pdf) götürülüb. AZ mətn Claude tərəfindən tərcümə olunub, TODO(copy): yoxlanmalıdır.",
+  "_help": "About və Team bölmələrinin mətnləri. 'en' ingiliscə, 'az' azərbaycanca. Hər abzas 'paragraphs' siyahısında ayrıca sətirdir. Ətraflı: md-files/md-back/content-data.md",
+  "_source": "EN mətn website-concept-2.pdf-dən (2026-12-04), istifadəçinin dəqiq cümlələri. AZ tərcümə Claude-undur.",
   "en": {
-    "titleAccent": "PixelNodes",
-    "titleRest": "Team",
-    "tagline": "Connect. Create. Expand.",
-    "heading": "About us",
-    "statement": "PixelNodes is a video game studio located in Baku, Azerbaijan.",
-    "lead": "PixelNodes is a video game studio founded in 2025, based in Baku, Azerbaijan.",
+    "titleAccent": "About",
+    "titleRest": "us",
     "paragraphs": [
-      "We believe that creativity thrives through connection. Every idea, every perspective, and every collaboration creates a new node in an ever-expanding network of possibilities.",
-      "At PixelNodes, we bring these connections together to transform ideas into interactive worlds and unique gaming experiences. Our ambition is to create games that resonate with players worldwide and establish our presence in the global gaming industry.",
-      "Every connection creates another node. Every node creates another world."
+      "PixelNodes is a video game studio based in Baku, Azerbaijan.",
+      "We've been building games together since September 2024, and we focus on unique strategy games that play differently from what you've seen before."
     ],
-    "teamIntro": "Creative minds and talented individuals who bring our visions to life"
+    "sloganStart": "Every connection creates a",
+    "sloganAccent": "world",
+    "teamTitle": "Team",
+    "teamIntro": "Creative minds who bring our visions to life"
   },
   "az": {
-    "titleAccent": "PixelNodes",
-    "titleRest": "komandası",
-    "tagline": "Bağlan. Yarat. Genişlən.",
-    "heading": "Haqqımızda",
-    "statement": "PixelNodes Bakıda, Azərbaycanda yerləşən video oyun studiyasıdır.",
-    "lead": "PixelNodes 2025-ci ildə qurulmuş, Bakıda, Azərbaycanda fəaliyyət göstərən video oyun studiyasıdır.",
+    "titleAccent": "Haqqımızda",
+    "titleRest": "",
     "paragraphs": [
-      "Biz inanırıq ki, yaradıcılıq bağlantılar sayəsində çiçəklənir. Hər ideya, hər baxış və hər əməkdaşlıq sonsuz genişlənən imkanlar şəbəkəsində yeni bir düyün yaradır.",
-      "PixelNodes-da biz bu bağlantıları bir araya gətirərək ideyaları interaktiv dünyalara və bənzərsiz oyun təcrübələrinə çeviririk. Məqsədimiz bütün dünyada oyunçulara toxunan oyunlar yaratmaq və qlobal oyun sənayesində öz yerimizi tutmaqdır.",
-      "Hər bağlantı yeni bir düyün yaradır. Hər düyün yeni bir dünya yaradır."
+      "PixelNodes Bakıda, Azərbaycanda yerləşən video oyun studiyasıdır.",
+      "2024-cü ilin sentyabrından bəri birlikdə oyunlar yaradırıq və əvvəllər gördüklərinizdən fərqli oynanan, bənzərsiz strategiya oyunlarına fokuslanırıq."
     ],
-    "teamIntro": "Vizyonlarımızı həyata keçirən yaradıcı və istedadlı insanlar"
+    "sloganStart": "Hər bağlantı bir",
+    "sloganAccent": "dünya yaradır",
+    "teamTitle": "Komanda",
+    "teamIntro": "Vizyonlarımızı həyata keçirən yaradıcı insanlar"
   }
 }
